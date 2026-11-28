@@ -33,7 +33,7 @@ misreading.
 - Not a manifesto. It does not argue that co-ops are better; it shows one
   working and lets the reader decide.
 - Not a satire of the village. The village is treated with affection.
-- Not a satire of the bank either — Wolseley is earnest, not villainous.
+- Not a satire of the bank either — Wolesley is earnest, not villainous.
 - Not a socialist triumph or a capitalist critique. The book deliberately
   refuses to land on either side. Keep that ambiguity.
 - Not preachy about climate, community, or mutual aid. Show, don't tell.
@@ -95,7 +95,7 @@ requires the author's approval.
 
 | # | Section | Kicker | Function |
 |---|---------|--------|----------|
-| — | prologue | Prologue | Frame: viral misreading. Introduces Wolseley. |
+| — | prologue | Prologue | Frame: viral misreading. Introduces Wolesley. |
 | 1 | the-lettuce | Chapter One | Inciting incident: lettuce, Mabel, Ines, the bucket. |
 | 2 | the-money | Chapter Two | Mrs Kavanagh; Odd Jobs co-op; the one-way valve. |
 | 3 | not-convinced | Chapter Three | McKenna, O'Driscoll; the supermarket letter. |
@@ -107,7 +107,7 @@ requires the author's approval.
 | 9 | the-visitors | Chapter Nine | Scaling questions; Hob signs; Aoife stung. |
 | 10 | next-village | Chapter Ten | Drumroe; a different set of problems. |
 | 11 | delivery-note | Chapter Eleven | The private delivery note; scaling ≠ copying. |
-| — | epilogue | Epilogue | Wolesley's report ("It is a shed."). |
+| — | epilogue | Epilogue | /home/matty/Downloads/08-supply-chain.html's report ("It is a shed."). |
 | ◆ | appendix | (none) | Concepts glossary. |
 
 Three interludes sit between sections, outside the `<section>` structure:
