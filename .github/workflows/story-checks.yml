@@ -1,0 +1,46 @@
+name: Story checks
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "story/**"
+      - "template.html"
+      - "tools/build.py"
+      - "tools/check_story.py"
+      - ".github/workflows/story-checks.yml"
+  pull_request:
+    paths:
+      - "story/**"
+      - "template.html"
+      - "tools/build.py"
+      - "tools/check_story.py"
+      - ".github/workflows/story-checks.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: story-checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-check:
+    name: Build and validate story
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Build generated website
+        run: python3 tools/build.py
+
+      - name: Validate generated chapter sections
+        run: python3 tools/check_story.py
