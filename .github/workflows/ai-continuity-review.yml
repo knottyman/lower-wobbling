@@ -62,6 +62,7 @@ jobs:
           python-version: "3.x"
 
       - name: Validate source files
+        id: source-validation
         env:
           SOURCE_DIR: ${{ steps.source.outputs.source_dir || steps.manual-source.outputs.source_dir }}
         run: |
@@ -69,6 +70,8 @@ jobs:
           python tools/review_continuity.py --repo-root "${SOURCE_DIR}" --dry-run
 
       - name: Run AI continuity review
+        id: ai-review
+        continue-on-error: true
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5.5' }}
@@ -93,6 +96,15 @@ jobs:
           python tools/review_continuity.py "${ARGS[@]}"
           cat continuity-report.md >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Note non-blocking AI review failure
+        if: steps.ai-review.outcome == 'failure'
+        run: |
+          {
+            echo "## AI continuity review encountered an error"
+            echo
+            echo "The AI review is advisory and did not block this pull request. Check the step log for details."
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Upload continuity report
         if: hashFiles('continuity-report.md') != ''
         uses: actions/upload-artifact@v4
@@ -104,6 +116,7 @@ jobs:
 
       - name: Add or update pull request report
         if: github.event_name == 'pull_request_target' && hashFiles('continuity-report.md') != ''
+        continue-on-error: true
         uses: actions/github-script@v7
         with:
           script: |
