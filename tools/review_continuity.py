@@ -140,13 +140,18 @@ def main() -> int:
     parser.add_argument("--repo-root", type=Path, default=Path("."))
     parser.add_argument("--diff-file", type=Path)
     parser.add_argument("--output", type=Path, default=Path("continuity-report.md"))
+    parser.add_argument("--dry-run", action="store_true", help="Validate and count source files without calling the API")
     args = parser.parse_args()
+    root = args.repo_root.resolve()
+    story, included = collect_sources(root)
+    if args.dry_run:
+        fragment_count = sum(1 for path in included if path.startswith(("story/chapters/", "story/interludes/")))
+        print(f"Source validation passed: {fragment_count} story fragments and {len(included)} total source files ({len(story)} characters).")
+        return 0
     api_key = os.environ.get("OPENAI_API_KEY", "").strip()
     if not api_key:
         print("OPENAI_API_KEY is not set. Add it as a repository Actions secret.", file=sys.stderr)
         return 2
-    root = args.repo_root.resolve()
-    story, included = collect_sources(root)
     diff = ""
     if args.diff_file and args.diff_file.is_file():
         diff = args.diff_file.read_text(encoding="utf-8", errors="replace")
