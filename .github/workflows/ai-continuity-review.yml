@@ -9,6 +9,8 @@ on:
       - "CHAPTER_GUIDE.md"
       - "editorial/**"
       - "story/manifest.json"
+      - "tools/review_continuity.py"
+      - ".github/workflows/ai-continuity-review.yml"
   workflow_dispatch:
 
 permissions:
@@ -58,6 +60,13 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+
+      - name: Validate source files
+        env:
+          SOURCE_DIR: ${{ steps.source.outputs.source_dir || steps.manual-source.outputs.source_dir }}
+        run: |
+          set -euo pipefail
+          python tools/review_continuity.py --repo-root "${SOURCE_DIR}" --dry-run
 
       - name: Run AI continuity review
         env:
