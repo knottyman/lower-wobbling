@@ -1,9 +1,9 @@
 # GitHub Actions — story checks
 
 The `Story checks` workflow runs automatically for pull requests and pushes to
-`main` when story fragments, the manifest, website template or build/check
-scripts change. It can also be started manually from the repository's Actions
-tab using **Run workflow**.
+`main` when story fragments, the manifest, editorial documents, website
+template or build/check scripts change. It can also be started manually from
+the repository's Actions tab using **Run workflow**.
 
 ## What it checks
 
@@ -13,6 +13,11 @@ tab using **Run workflow**.
 3. Confirms chapter IDs are unique in the manifest.
 4. Confirms every expected chapter section appears exactly once in the
    generated page.
+
+Changes under `editorial/` also trigger these same build and chapter
+integrity checks. This is a useful regression check alongside editorial
+changes, but it does **not** lint Markdown or assess the accuracy, consistency
+or quality of editorial documents themselves.
 
 The workflow builds in GitHub's temporary runner. It does not commit or push
 the generated file, edit prose, or alter canon.
