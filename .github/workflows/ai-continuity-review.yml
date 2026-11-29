@@ -1,0 +1,155 @@
+name: AI narrative continuity review
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - "story/**"
+      - "STORY.md"
+      - "CHAPTER_GUIDE.md"
+      - "editorial/**"
+      - "story/manifest.json"
+      - "tools/review_continuity.py"
+      - ".github/workflows/ai-continuity-review.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: ai-continuity-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    name: Review whole-story continuity
+    runs-on: ubuntu-latest
+    steps:
+      # For pull_request_target, run only trusted workflow/script code from the
+      # base branch. PR source files are archived as data and are never executed.
+      - name: Check out trusted base
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+
+      - name: Prepare pull request source
+        id: source
+        if: github.event_name == 'pull_request_target'
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          PR_REF="refs/remotes/pr/${PR_NUMBER}"
+          git fetch --no-tags origin "refs/pull/${PR_NUMBER}/head:${PR_REF}"
+          mkdir -p pr-source
+          git archive "${PR_REF}" story STORY.md CHAPTER_GUIDE.md editorial | tar -x -C pr-source
+          git diff --no-ext-diff --unified=5 "${BASE_SHA}...${PR_REF}" -- story/ STORY.md CHAPTER_GUIDE.md editorial/ > pr-change.diff
+          echo "source_dir=pr-source" >> "$GITHUB_OUTPUT"
+          echo "diff_file=pr-change.diff" >> "$GITHUB_OUTPUT"
+
+      - name: Prepare manual baseline source
+        id: manual-source
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          echo "source_dir=." >> "$GITHUB_OUTPUT"
+          echo "diff_file=" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Validate source files
+        id: source-validation
+        env:
+          SOURCE_DIR: ${{ steps.source.outputs.source_dir || steps.manual-source.outputs.source_dir }}
+        run: |
+          set -euo pipefail
+          python tools/review_continuity.py --repo-root "${SOURCE_DIR}" --dry-run
+
+      - name: Run AI continuity review
+        id: ai-review
+        continue-on-error: true
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5.5' }}
+          SOURCE_DIR: ${{ steps.source.outputs.source_dir || steps.manual-source.outputs.source_dir }}
+          DIFF_FILE: ${{ steps.source.outputs.diff_file || steps.manual-source.outputs.diff_file }}
+        run: |
+          set -euo pipefail
+          if [ -z "${OPENAI_API_KEY}" ]; then
+            {
+              echo "## AI continuity review not run"
+              echo
+              echo "Add an Actions repository secret named OPENAI_API_KEY to enable this workflow."
+              echo "No manuscript content was sent to an AI API."
+            } >> "$GITHUB_STEP_SUMMARY"
+            echo "OPENAI_API_KEY is not configured; review skipped."
+            exit 0
+          fi
+          ARGS=(--repo-root "${SOURCE_DIR}" --output continuity-report.md)
+          if [ -n "${DIFF_FILE}" ]; then
+            ARGS+=(--diff-file "${DIFF_FILE}")
+          fi
+          python tools/review_continuity.py "${ARGS[@]}"
+          cat continuity-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Note non-blocking AI review failure
+        if: steps.ai-review.outcome == 'failure'
+        run: |
+          {
+            echo "## AI continuity review encountered an error"
+            echo
+            echo "The AI review is advisory and did not block this pull request. Check the step log for details."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload continuity report
+        if: hashFiles('continuity-report.md') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-narrative-continuity-review
+          path: continuity-report.md
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Add or update pull request report
+        if: github.event_name == 'pull_request_target' && hashFiles('continuity-report.md') != ''
+        continue-on-error: true
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const marker = '<!-- ai-narrative-continuity-review -->';
+            let report = fs.readFileSync('continuity-report.md', 'utf8');
+            const max = 60000;
+            if (report.length > max) {
+              report = report.slice(0, max) + '\n\n_Report truncated in the PR comment. Download the workflow artifact for the complete review._';
+            }
+            const body = marker + '\n' + report;
+            const issue_number = context.issue.number;
+            const { data: comments } = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number,
+              per_page: 100
+            });
+            const previous = comments.find(comment =>
+              comment.user.type === 'Bot' && comment.body.includes(marker)
+            );
+            if (previous) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: previous.id,
+                body
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number,
+                body
+              });
+            }
