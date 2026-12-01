@@ -6,11 +6,11 @@
 
 ## The reserve, reviewed
 
-By the following autumn, the chapel had acquired a freezer.
+By the following autumn, the village hall had a freezer in the storeroom off the main room. The hall stood near the church, between Sam's Shed and Stella's.
 
-It was second-hand, white, and made a noise like a small aircraft preparing to leave. Sam had collected it in the van with Gerard and Hob, and they had got it down the chapel steps by a method that involved two ropes, a plank and a great deal of language. It had been running ever since.
+It was second-hand, white, and made a noise like a small aircraft preparing to leave. Sam had collected it in the van with Gerard and Hob, and they had got it through the hall's side door by a method that involved two ropes, a plank and a great deal of language. It had been running ever since.
 
-The roots from the neighbouring growers had come in too. They were stored in crates in the cool room, with the potatoes on one side and the carrots on the other, because Gerard said that if you mixed them you would spend the winter looking for things.
+The roots from the neighbouring growers had come in too. They were stacked in crates along one wall, with the potatoes on one side and the carrots on the other, because Gerard said that if you mixed them you would spend the winter looking for things.
 
 The reserve was working. This was generally agreed.
 
@@ -130,7 +130,7 @@ Gerard made a face. "I'm not putting down five minutes for looking at a freezer.
 
 That settled something, though not everything.
 
-Ines opened the design notes. The original storage arrangement had been adapted from a plan shared by a growers' group. They had changed the shelving and the crate layout to fit the chapel room. The Notebook recorded the materials and the changes, but the maintenance notes were still in the margin of a paper copy.
+Ines opened the design notes. The original storage arrangement had been adapted from a plan shared by a growers' group. They had changed the shelving and the crate layout to fit the hall storeroom. The Notebook recorded the materials and the changes, but the maintenance notes were still in the margin of a paper copy.
 
 "We should put the changes back with the plan," she said. "Not just keep them here. The next group that uses it should know what we changed and why."
 
@@ -243,6 +243,7 @@ The freezer started up again. It was still making the noise of a small aircraft,
 2. Decide whether this is the right workload issue, or whether the reserve review should expose a different central problem.
 3. Decide whether the tablet stock sheet is a plausible next step in the village's technology, or whether the records should remain paper-based at this point.
 4. Confirm whether the reserve layout was adapted from a shared design, or change that detail. This is also an assumption introduced for the draft.
-5. Decide whether the scene belongs between Chapters Eight and Nine or elsewhere.
+5. Confirm the village hall storeroom as the reserve's location; the draft places the hall near the church, between Sam's Shed and Stella's.
+6. Decide whether the scene belongs between Chapters Eight and Nine or elsewhere.
 
 No chapter prose or canon has been changed in this draft.
