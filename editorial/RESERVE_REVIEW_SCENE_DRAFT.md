@@ -242,6 +242,7 @@ The freezer started up again. It was still making the noise of a small aircraft,
 1. Confirm or change the working assumptions about the freezer, roots and chronology.
 2. Decide whether this is the right workload issue, or whether the reserve review should expose a different central problem.
 3. Decide whether the tablet stock sheet is a plausible next step in the village's technology, or whether the records should remain paper-based at this point.
-4. Decide whether the scene belongs between Chapters Eight and Nine or elsewhere.
+4. Confirm whether the reserve layout was adapted from a shared design, or change that detail. This is also an assumption introduced for the draft.
+5. Decide whether the scene belongs between Chapters Eight and Nine or elsewhere.
 
 No chapter prose or canon has been changed in this draft.
