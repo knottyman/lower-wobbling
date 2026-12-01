@@ -1,70 +1,114 @@
-# Scene brief: The surplus has nowhere to go
+# Scene brief: The reserve, reviewed
 
-> **Status: proposal, not canon.** This brief proposes a possible next story development. It does not authorise chapter prose, establish a new facility, or change the story bible.
+> **Status: proposal, not canon.** This brief replaces the earlier proposal to discover a need for shared food storage. Chapter Six already establishes the reserve decision; this brief explores a possible later review of how those arrangements have worked. It does not authorise chapter prose or change the story bible.
 
 ## Dramatic purpose
 
-Move Ballywobble beyond growing food and sharing tools. The village has become better at producing food, but production is only one part of making it reliably available. A good harvest can still become waste if storage, preservation, labour and access are not coordinated.
+Show Ballywobble using feedback to improve a real, ongoing system. The villagers have already recognised the need for a reserve, arranged to buy a second-hand freezer for the cold store, agreed with neighbouring growers that some of the following year's roots would be laid by, and begun building a proper reserve.
 
-The project should make the five INTEGRAL systems matter because the villagers have a practical problem that their current arrangements cannot comfortably handle.
+The next useful story step is not another meeting to decide whether storage is needed. It is to look back after the arrangements have been in use long enough to produce evidence. What did they expect? What actually happened? Which parts worked, which did not, and what should change?
 
-## The triggering problem
+This should make the INTEGRAL systems more legible through their connected use: monitoring and review feed back into decisions, designs and organised work. The review is not a lecture or a victory lap. It should reveal that a useful solution can create new demands and that the system can learn from them.
 
-During a period of strong production, the greenhouse and growers produce more of a perishable crop than the existing larder and households can use immediately. The surplus is not a disaster and nobody behaves foolishly; the difficulty is that harvesting, collecting, storing and processing do not happen at the same pace.
+## Existing canon and continuity limits
 
-Some produce is used quickly, some is taken home, and some is at risk of going to waste. The existing larder is already doing useful work, but it was not designed for this volume or for long-term preservation.
+The following points are already established:
 
-Keep the trigger ordinary and specific. A full shelf, a delivery arriving when nobody is there to receive it, or a box that has to be dealt with before the next day is more convincing than a speech about food security.
+- In Chapter Six, after the winter storm, the group counts the chapel larder. There are jars and food for several weeks, but supplies are uneven: some things are plentiful while others are down to the last tin.
+- Gerard argues for a reserve and raises a cold store or root cellar as possibilities. The group adjusts its planting plan, arranges to buy a second-hand freezer for the cold store, and agrees with two neighbouring growers that a share of the next year's roots will be laid by.
+- Chapter Six says they began to build a proper reserve. It does **not** explicitly confirm that the freezer arrived, was installed or entered service, nor does it show the agreed roots being delivered.
+- Chapter Eight describes the chapel shelves holding jars of preserved fruit, bags of dried herbs and a sack of potatoes. It does not establish the freezer's status or the full operating arrangements.
 
-**Author decision still needed:** choose the crop, season and exact incident after checking the chapter timeline and what the existing larder is already said to hold.
+Do not silently turn an arrangement into a completed installation. Before prose is written, the author should decide what has happened between the existing scenes and the review. The review premise assumes the reserve has been operating for a while, but the specific implementation details remain open.
 
-## The scene
+## The review situation
 
-A small group is looking at what happened and deciding whether the surplus problem deserves a shared project. The first decision is not “build a cold store”. It is whether to investigate the need and compare possible responses.
+A small group meets to examine the reserve after a period of use. The review begins with records and observations, not a fresh proposal to build a facility.
 
-Possible participants:
-- **Mabel** keeps the discussion tied to what households actually need and what people can sustain.
-- **Sam** asks what equipment, power, repairs and routine work any option would require.
-- **Mrs Kavanagh** wants the costs and records kept distinct: the Ledger is not a cash account, and outside purchases still go through Odd Jobs.
-- **Ines** finds relevant designs or examples and helps make the alternatives comparable, but does not arrive with the answer.
-- **Gerard** asks what happens when the equipment fails or the harvest is poor.
-- **O'Driscoll** may be consulted for parts, equipment or practical supply knowledge, without becoming a Shed member.
+The evidence might cover:
+- what was stored, when, and in what quantities;
+- what was taken out and whether it was used;
+- what was preserved successfully and what was lost or spoiled;
+- whether the freezer and other storage space were used as expected;
+- energy, materials, purchases and repair needs;
+- the work involved in receiving, sorting, preserving, checking and distributing food;
+- whether access matched what households actually needed.
 
-Do not force all of them into one meeting if the scene becomes crowded. The people with relevant knowledge should enter naturally.
+Keep the evidence proportionate to the scale of the Shed. A few useful records, an overlooked gap and a disagreement about what the figures mean will be more convincing than a perfect dashboard or a comprehensive data set. Do not invent exact figures until the crop, season, period of operation and storage arrangements have been chosen.
+
+## Possible scene movement
+
+1. **Start with a discrepancy.** Something in the records or in the room does not match the group's expectation. Perhaps one kind of food was used quickly while another remained untouched; perhaps the freezer was useful but took more checking or energy than expected. Choose one central discrepancy rather than piling on problems.
+2. **Let the records be questioned.** Mrs Kavanagh can distinguish what is actually recorded from what people merely remember. The Ledger is not a cash account; purchases, electricity and other external costs remain in euros through Odd Jobs. The Notebook's design/resource information is distinct from the Ledger's contribution records.
+3. **Let practical experience challenge the numbers.** Sam may notice a maintenance or workload issue; Gerard may compare the reserve with the uncertainty of a poor harvest; Mabel may ask whether the food was available when people needed it. Nobody should be made foolish just to make the review work.
+4. **Ines connects evidence to possible changes.** She can help find relevant shared designs, documented experience or tools for comparing options. Her questions should expose assumptions, including assumptions she made herself. She listens and can revise her view; she does not arrive with the answer.
+5. **Feed the findings back into the system.** The group identifies which changes need a decision, which belong in the design information, and which require a different work arrangement or responsibility. Record the review and agree who will bring the revised proposal or information back.
+6. **End with an adjustment, not a declaration of success.** The reserve remains useful, but the next version is informed by what happened. Leave some questions unresolved.
+
+Do not force every character into the same scene. Bring in people because their knowledge or responsibilities matter to the particular issue.
 
 ## What the five systems contribute
 
-- **CDS — Collaborative Decision System:** the group makes the actual question clear, compares more than one response, records concerns and distinguishes an objection from a preference. The Board supports the decision; it does not make it.
-- **OAD — Open Access Design:** the group looks for existing designs or documented experience before inventing its own. It compares suitability, materials, energy, repairability and local conditions. A design is a starting point, not an instruction to copy.
-- **COS — Cooperative Organization System:** the group considers the whole work: obtaining materials, preparing a space, installation, collection, processing, cleaning, checks and maintenance. The opening day is not the end of the job.
-- **ITC — Integral Time Credits:** contribution and access arrangements must follow the agreed model. Do not treat the current Ledger as a complete implementation of ITC, invent a conversion to money, or make essentials conditional on someone's ability to contribute.
-- **FRS — Feedback & Review System:** the project should have a way to compare expected and actual results: capacity used, food preserved or lost, energy and other resources consumed, access and workload. The findings must be capable of changing the design or organisation.
+- **FRS — Feedback & Review System:** the central activity in this scene. The group compares intended and actual outcomes, makes gaps visible, and sends findings to the people or processes able to respond. Feedback should lead somewhere: a revised decision, design, task arrangement or later check.
+- **CDS — Collaborative Decision System:** the review identifies what actually needs a decision. Relevant people can examine the evidence, raise concerns, compare alternatives and use the established Board and consent process where appropriate. The Board supports the decision; it does not make it. Keep the two established gauge modes intact.
+- **OAD — Open Access Design:** experience is captured in reusable design knowledge, and the group can compare its results with designs and experience already available through shared resources. Improvements should be available for others to inspect and adapt, not treated as private expertise or a one-off notebook discovery. Do not imply the complete shared design library already exists unless the story establishes it.
+- **COS — Cooperative Organization System:** the review examines the work around the facility, not just the equipment. Receiving, sorting, preserving, stock checks, cleaning, maintenance and distribution need clear, workable coordination. The people who volunteered to build or set it up should not automatically inherit every recurring task.
+- **ITC — Integral Time Credits:** contribution and access can be considered alongside the work and needs, but do not collapse the Ledger into the reserve's cash accounts or treat the current Ledger as a complete implementation of ITC. Credits do not convert to euros, and access to essentials must not become conditional on someone's ability to contribute.
 
-The scene need not demonstrate every part in full. It should establish the connected questions that later scenes can follow through.
+The systems should be visible as a connected cycle: review identifies a problem; the appropriate decision process considers a response; design knowledge and organised work are updated; contribution and resource information remain distinct but available; later monitoring shows whether the change helped.
+
+## Character functions
+
+- **Mabel:** keeps the discussion grounded in whether the reserve serves actual household needs and whether the proposed work is sustainable.
+- **Mrs Kavanagh:** insists on reliable records and clear distinctions between the Ledger, the cooperative's euro accounts and other resource information.
+- **Sam:** notices equipment, maintenance, power and the practical work that continues after installation.
+- **Gerard:** thinks about resilience, shortages and what happens when the harvest or equipment does not behave as hoped.
+- **Ines:** finds and connects information, asks useful questions and helps turn experience into revised shared knowledge. She is curious, not omniscient.
+- **Donal:** could contribute as a second record-keeper if that fits the chronology and his established role, but should not be added merely to populate the scene.
+- **O'Driscoll:** may be consulted for supply or repair knowledge if the chosen issue needs it. He remains an independent shopkeeper, not a Shed member.
+
+## Useful tensions
+
+Choose one or two, grounded in the eventual details:
+
+- A storage option worked technically but demanded more recurring labour than expected.
+- The group stored what was plentiful rather than what households most needed later.
+- A record is accurate but incomplete because nobody recorded a particular kind of work or loss.
+- The freezer reduced one kind of waste while introducing energy, maintenance or reliability questions.
+- The people most available for routine checks are becoming the default people for every task.
+- A neighbouring grower's experience differs from Ballywobble's, prompting adaptation rather than simple copying.
+- People disagree about whether the reserve is too large, too small or simply uneven.
+
+Avoid making the freezer a failure just to manufacture drama. A more interesting outcome is that it solves part of the original problem while revealing other things worth improving.
 
 ## What the reader should understand
 
-1. More production does not automatically mean more useful food.
-2. A design has consequences beyond its initial construction.
-3. The group is learning to connect decisions, design knowledge, organised work, contribution/access records and review.
-4. The technology can make information and participation easier to coordinate, while people still make and revise the decisions.
-5. The work creates ongoing responsibilities; it does not abolish them.
+1. The reserve was not a one-off construction project; it is an ongoing part of local production and distribution.
+2. The group checks actual outcomes rather than assuming a decision worked because it was agreed.
+3. Evidence can be incomplete and still useful, provided its limits are acknowledged.
+4. Feedback can change decisions, designs and the organisation of work.
+5. Shared design knowledge can be improved and reused, while other places still adapt it to their own conditions.
+6. Contribution records, access arrangements and external financial costs are related but distinct.
+7. The technology and shared information make coordination and learning easier; they do not remove the need for judgement, participation or responsibility.
 
-## Tensions and unresolved outcomes
+## Author decisions still needed
 
-- A simple, cheap option may be less reliable or more labour-intensive.
-- A technically impressive option may be difficult to maintain locally or expensive to run.
-- People may agree that the problem exists but disagree about its scale or the best response.
-- The same few people may be available for the build and then be expected to carry the recurring work.
-- The group may discover that a smaller or distributed solution is better than one central facility.
+Before drafting prose, settle only the details the scene actually needs:
 
-End with an agreed next step, not a triumphant decision to build. For example, a small group could gather local requirements, inspect existing options and return with comparable proposals. The precise next step is for the author to choose.
+- Where the review sits in the existing chronology.
+- Whether the second-hand freezer arrived and was installed; if so, when it began operating.
+- Whether the neighbouring growers supplied roots, and what storage arrangement was actually used.
+- How long the reserve has been operating before the review.
+- The crop, season and one central discrepancy that gives the review its dramatic focus.
+- Which records and shared software/design resources are available at this point in the story. Do not give the villagers capabilities that have not been established.
 
 ## Guardrails
 
-- This is not a second-greenhouse plot and should not repeat Chapter Four's build sequence.
-- Do not turn the scene into a tour of five acronyms or a demonstration of a finished software platform.
-- Do not imply Ballywobble already has a fully integrated INTEGRAL node.
-- Do not make food safety, energy use, maintenance or outside purchases disappear.
+- Do not repeat Chapter Six's discovery that the village needs a reserve.
+- Do not treat the freezer's arrival, installation or use as established canon until the author chooses those details.
+- Do not turn the review into a tour of five acronyms or a lecture about INTEGRAL.
+- Do not reduce the framework to generic systems thinking or a cosy food-sharing project. Show the actual CDS, OAD, ITC, COS and FRS functions through what people do.
+- Do not imply Ballywobble already has a fully implemented INTEGRAL node.
+- Do not make food safety, energy, maintenance, workload, access or outside purchases disappear.
 - Do not make Ines the inventor, chair, operator and explainer of the whole process.
-- Keep the outcome open until the practical requirements and the villagers' constraints have been explored.
+- Keep the outcome practical and provisional. The point is that the system can learn and change.
