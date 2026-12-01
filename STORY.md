@@ -104,9 +104,10 @@ requires the author's approval.
 | 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument. |
 | 7 | the-ladders | Chapter Seven | O'Driscoll's fear; the shelves. |
 | 8 | supply-chain | Chapter Eight | O'Driscoll becomes a supplier; the valve holds. |
-| 9 | the-visitors | Chapter Nine | Scaling questions; Hob signs; Aoife stung. |
-| 10 | next-village | Chapter Ten | Drumroe; a different set of problems. |
-| 11 | delivery-note | Chapter Eleven | The private delivery note; scaling ≠ copying. |
+| 9 | the-reserve | Chapter Nine | The village hall reserve is reviewed; recurring work becomes visible and is organised. |
+| 10 | the-visitors | Chapter Ten | Scaling questions; Hob signs; Aoife stung. |
+| 11 | next-village | Chapter Eleven | Drumroe; a different set of problems. |
+| 12 | delivery-note | Chapter Twelve | The private delivery note; scaling ≠ copying. |
 | — | epilogue | Epilogue | /home/matty/Downloads/08-supply-chain.html's report ("It is a shed."). |
 | ◆ | appendix | (none) | Concepts glossary. |
 
@@ -121,7 +122,7 @@ Three interludes sit between sections, outside the `<section>` structure:
 | i5 | after epilogue | r/cork thread | The thread outlives the story; HealyPass comes round; Barry doesn't. |
 
 Interludes i1–i3 and i5 are marked up as `<div class="noticeboard">` or
-`<div class="thread">`. Interlude i4 is described in prose inside ch9
+`<div class="thread">`. Interlude i4 is described in prose inside ch10
 (Aoife brings a printout) rather than rendered as a thread block; the
 printout text is the *title* of the thread and the fact that Aoife is
 named. Do not convert i4 into a full `.thread` block without the author's
@@ -333,7 +334,7 @@ be reflected in the prose, not just the interludes):
    ch9 and ch10.)
 3. After i4 ("Aoife is the face"): Aoife trains Piotr and Tunde to share
    the contact role. She keeps making flyers but stops being the only
-   name on them. (Referenced in ch9.)
+   name on them. (Referenced in ch10.)
 4. After i4 (the paranoid misreading of the Ledger): the Shed pins a
    plain-language explainer beside the ownership note. Two paragraphs. It
    says what the Ledger is, what it isn't, and that anyone can read it on
@@ -412,23 +413,27 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 - Ch8: O'Driscoll becomes the most reliable supplier. "Best quarter in
   five years." The one-off expert appears in a thread around here
   (referenced only; not a full interlude).
-- Ch9: visitors; Andrew's first visit; Hob signs (after Gerard talks to
+- Ch9: the village hall reserve has been operating for a while. The freezer
+  and roots are in use; the review exposes recurring work that had been
+  carried informally by Gerard. The group adds named responsibility,
+  backup and training to the Rota, and records the local design changes.
+- Ch10: visitors; Andrew's first visit; Hob signs (after Gerard talks to
   him); Aoife is stung by the "she's 34" thread (i4) and shares the
   contact role; the Ledger explainer is pinned up.
-- Ch10: Drumroe; Mary; Niamh; the first Saturday.
-- Ch11: the private delivery note; scaling ≠ copying.
+- Ch11: Drumroe; Mary; Niamh; the first Saturday.
+- Ch12: the private delivery note; scaling ≠ copying.
 - Epilogue: Wolesley files the report; the internet moves on; the
   second greenhouse is proposed; the final r/cork thread (i5) shows
   HealyPass defending the Shed, Barry still suspicious, Mary signing off.
   Mabel: "You can only outlast them."
 
 Continuity anchors: the greenhouse is built *after* ch4 and produces by
-ch6. Hob signs in ch9, *after* declining in ch5. O'Driscoll supplies in
+ch6. Hob signs in ch10, *after* declining in ch5. O'Driscoll supplies in
 ch8, *after* confrontation in ch3. Gerard gives things away in ch6, *after*
-hoarding in ch1–3, and talks to Hob in ch9. Donal starts training on the
+hoarding in ch1–3, and talks to Hob in ch10. Donal starts training on the
 Ledger *after* ch6, not before. Aoife shares the contact role *after* i4,
 not before. The ownership note exists from between ch4 and ch5 onward.
-The Ledger explainer exists from ch9 onward.
+The Ledger explainer exists from ch10 onward.
 
 ## Recurring motifs (use sparingly; they are seasoning, not structure)
 
