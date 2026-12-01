@@ -118,7 +118,7 @@ Three interludes sit between sections, outside the `<section>` structure:
 | i1 | between ch1 and ch2 | village noticeboard | Establishes Barry G.; the village's own crank. |
 | i2 | between ch4 and ch5 | r/cork thread | First r/cork appearance; the "who owns the greenhouse?" criticism; produces the ownership note. |
 | i3 | between ch6 and ch7 | r/cork thread | The "who audits the Ledger?" criticism; produces Donal as second record-keeper. |
-| i4 | inside ch9 (after Hob signs) | r/cork thread (screenshot, described) | The Aoife sting; produces shared contact role and the Ledger explainer. |
+| i4 | inside ch10 (after Hob signs) | r/cork thread (screenshot, described) | The Aoife sting; produces shared contact role and the Ledger explainer. |
 | i5 | after epilogue | r/cork thread | The thread outlives the story; HealyPass comes round; Barry doesn't. |
 
 Interludes i1–i3 and i5 are marked up as `<div class="noticeboard">` or
@@ -182,7 +182,7 @@ shouldn't promise what we haven't got."
 Refuses the Ledger for two years because he has seen debt poison families.
 His arc: declines → watches → signs, quietly, when Gerard talks to him.
 He is the story's moral centre and must never become a spokesman. He
-signs in ch9, not before. He reads the Ledger every week after signing,
+signs in ch10, not before. He reads the Ledger every week after signing,
 the way he reads manuals.
 
 **Mrs Kavanagh** (retired accountant; red pen; ledger with paper roll).
@@ -215,7 +215,7 @@ interesting is good." She does not quit. She does not break down. She
 changes something structural and stays.
 
 **Piotr** (builder, Polish). Quiet competence. Fixes the beds. Becomes a
-fixture. Also, after ch9, shares the contact phone with Aoife and Tunde.
+fixture. Also, after ch10, shares the contact phone with Aoife and Tunde.
 Never a plot engine; his presence is the point.
 
 **Tunde** (Nigerian nurse, community hospital). Quiet competence. Fan,
@@ -224,18 +224,18 @@ as Piotr: the story's answer to the chorus's fear.
 
 **Donal** (Skibbereen, 19–20, sustainable agriculture student). The next
 generation and the second record-keeper. Appears in ch4; returns after
-ch6 to learn the Ledger from Ines; is referenced in ch9 and the epilogue
+ch6 to learn the Ledger from Ines; is referenced in ch10 and the epilogue
 as one of the two people who can bring the Ledger to the chapel. His
 function is structural, not ornamental — he is the answer to "what
 happens when Ines goes to college?"
 
 **Mary O'Shea** (Drumroe, retired community nurse). The next village's
 Mabel-equivalent, but different: her problem is delivery, not production.
-She appears in ch10–11 and posts as `u/Mary_O_Shea_Drumroe` in the
+She appears in ch11–12 and posts as `u/Mary_O_Shea_Drumroe` in the
 epilogue thread.
 
 **Andrew** (Drumroe, ex-local-government). Wants a system, a rota, a
-responsible person. The comic foil in chs 10–11. He is not wrong; he is
+responsible person. The comic foil in chs 11–12. He is not wrong; he is
 just early.
 
 **Niamh Walsh** (Drumroe grower). "I said a few." Guards against the
@@ -299,7 +299,7 @@ If an interlude has only jokes at the posters' expense, cut it.
   slightly too clever, and she regrets it. She never wins an argument
   online. Arc: reads → drafts → posts once → gets piled on → stops →
   reads again, calmer.
-- `u/Mary_O_Shea_Drumroe` — the next village's Mary. Appears late (ch10
+- `u/Mary_O_Shea_Drumroe` — the next village's Mary. Appears late (ch11
   onward). Asks practical questions in the middle of ideological threads.
   Ignores the ideological posts entirely. Arc: asks one practical
   question → returns in the epilogue with "we're doing it differently
@@ -331,7 +331,7 @@ be reflected in the prose, not just the interludes):
    is the point. (Referenced in ch5.)
 2. After i3 ("who audits the Ledger? what happens when Ines leaves?"):
    Ines begins training Donal as a second record-keeper. (Referenced in
-   ch9 and ch10.)
+   ch10 and ch11.)
 3. After i4 ("Aoife is the face"): Aoife trains Piotr and Tunde to share
    the contact role. She keeps making flyers but stops being the only
    name on them. (Referenced in ch10.)
