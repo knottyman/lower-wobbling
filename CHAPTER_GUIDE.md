@@ -103,8 +103,8 @@ her into a lecturer or a stand-in for any real-world commentator.
 
 These are flags for the author, not permission for an agent to rewrite canon.
 
-1. **Interlude inventory:** `STORY.md` describes five online/village moments, including the Aoife thread inside chapter 10 and a final thread after the epilogue. The manifest contains four separate interlude fragments; chapter 9 describes Aoife's thread in prose. Keep this distinction in mind when editing or moving interludes.
-2. **Chapter 10/11 hand-off:** both chapters contain a closing reflection about Drumroe having different problems and scaling meaning adaptation. Check whether the repetition is intentional before removing or changing either instance.
+1. **Interlude inventory:** `STORY.md` describes five online/village moments, including the Aoife thread inside chapter 10 and a final thread after the epilogue. The manifest contains four separate interlude fragments; chapter 10 describes Aoife's thread in prose. Keep this distinction in mind when editing or moving interludes.
+2. **Chapter 11/12 hand-off:** both chapters contain a closing reflection about Drumroe having different problems and scaling meaning adaptation. Check whether the repetition is intentional before removing or changing either instance.
 3. **Open ending:** the second greenhouse is proposed but not resolved. Drumroe's trial is ongoing. Do not supply a neat outcome.
 4. **Story bible wins:** if this guide and `STORY.md` differ, follow `STORY.md` for canon and flag the discrepancy to the author rather than silently choosing.
 
