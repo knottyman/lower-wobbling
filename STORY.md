@@ -101,8 +101,8 @@ requires the author's approval.
 | 3 | not-convinced | Chapter Three | McKenna, O'Driscoll; the supermarket letter. |
 | 4 | the-greenhouse | Chapter Four | The gathering, the Board, the Rota, the build. **Both gauge modes demonstrated here.** |
 | 5 | the-ledger | Chapter Five | The Ledger explained; Hob declines. |
-| 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument. |
-| 7 | the-ladders | Chapter Seven | O'Driscoll's fear; the shelves. |
+| 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument; the village hall storeroom becomes the food reserve. |
+| 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the village hall reserve. |
 | 8 | supply-chain | Chapter Eight | O'Driscoll becomes a supplier; the valve holds. |
 | 9 | the-reserve | Chapter Nine | The village hall reserve is reviewed; recurring work becomes visible and is organised. |
 | 10 | the-visitors | Chapter Ten | Scaling questions; Hob signs; Aoife stung. |
