@@ -36,6 +36,7 @@ Use that document when developing scenes involving decision-making (CDS), open d
 | 7 — The Man Who Owned the Ladders | Sam speaks with O'Driscoll about the effect shared tools are having on his business. O'Driscoll gives the Shed old shelves for the village hall storeroom. | It is not reconciliation, but it is a first practical accommodation between the Shed and a threatened local business. |
 | 8 — The Supply Chain | Odd Jobs becomes a regular customer of O'Driscoll's shop, paying in euros. O'Driscoll recognises that the Shed's demand is helping his business and eventually offers expert advice on greenhouse glass. | O'Driscoll becomes a supplier and occasional adviser without joining the Shed. The one-way valve is shown working in practice. |
 | 9 — The Reserve, Reviewed | The village hall reserve has been operating for a while. A review finds that Gerard has quietly carried the recurring maintenance work. The group adds a named weekly checker, backup and training, and records changes to the shared storage design. | FRS feedback leads to changes in the Rota, the Notebook and the Board proposal; food access remains separate from Ledger contribution. |
+| Interlude — Mabel's Birthday | Mabel turns 72. Twenty-four people celebrate at Stella's; the attendees share the cost and Stella's is paid in full. A later discussion considers how shared social occasions could be included in resource planning without creating an open-ended promise or relying on unpaid hospitality. | Adds social and cultural life to the village's practical considerations: enjoyment has real resource costs, and hospitality must be properly recognised and paid. |
 | 10 — The Visitors | Visitors ask whether Ballywobble's model can scale. Gerard understands Hob's reservations about the Ledger and talks to him; Hob eventually signs. An online thread stings Aoife, who shares the public contact role with Piotr and Tunde. A plain-language Ledger explainer is pinned up. | The group responds to criticism by changing its arrangements, not by winning an argument. Hob's decision and Aoife's change must happen here, not earlier. |
 | 11 — The Next Village | Andrew returns with a practical problem from Drumroe. Mary O'Shea wants to connect local growers with people who would appreciate food deliveries, without labelling recipients or trapping volunteers. The first Saturday trial reveals real coordination and privacy problems. | The story tests transfer to a different place. Drumroe's problem is distribution and consent, not simply reproducing Ballywobble's greenhouse. |
 | 12 — The Private Delivery Note | The Drumroe group reviews the trial, improves the rota and agrees that delivery details need to be handled privately. Andrew's planning is useful, but the arrangement remains a trial shaped by what people actually offer. | The next step is adaptation, not copying. Keep the privacy and volunteer-boundary concerns alive. |
@@ -51,6 +52,7 @@ Use that document when developing scenes involving decision-making (CDS), open d
 - **Hob's position and decision:** `STORY.md` → “Characters” and “Timeline”; chapters 5 and 9.
 - **O'Driscoll's arc:** `STORY.md` → “Characters”; chapters 3, 7 and 8.
 - **Gerard's arc:** `STORY.md` → “Characters” and “Timeline”; chapters 6 and 9.
+- **Social and cultural life / hospitality:** birthday interlude after chapter 9; see also `editorial/INTEGRAL_IN_STORY.md` for the five-system context.
 - **Drumroe and the question of scaling:** chapters 9–11.
 - **Online chorus:** `STORY.md` → “The online chorus”; read only the relevant interlude and the related chapter.
 
@@ -60,7 +62,7 @@ These are the visual details agreed so far. Add further specifics only
 when the author settles them; do not fill gaps with stock-character
 assumptions.
 
-- **Mabel:** 71, but her age is not the first thing people notice. She has
+- **Mabel:** 72 after the birthday interlude, but her age is not the first thing people notice. She has
   short, practical grey hair, alert eyes and purposeful movements. Her
   clothes are comfortable and practical, with a little individuality.
   Her humour is dry and straight-faced; she does not signal when she is
