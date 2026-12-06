@@ -137,6 +137,12 @@
       "path": "story/chapters/09-the-reserve.html"
     },
     {
+      "id": "interlude-05",
+      "kind": "interlude",
+      "title": "Mabel's Birthday",
+      "path": "story/interludes/interlude-05-mabel-birthday.html"
+    },
+    {
       "id": "ch10",
       "kind": "chapter",
       "title": "The Visitors",
