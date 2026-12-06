@@ -74,6 +74,15 @@ standards and cooperation without a central authority taking over. The
 framework is intended to grow voluntarily, beginning alongside the existing
 economy.
 
+Social and cultural life belongs within this cycle too; it is not a sixth
+system or a luxury to be considered only after practical needs are met.
+Shared meals, celebrations and hospitality use real resources and people's
+time, so they should be visible in planning and review. Providers must be
+properly compensated where payment is due; participation remains voluntary;
+and no one earns access to a celebration through Ledger contributions.
+The village can make room for enjoyment without promising unlimited events
+or quietly transferring their costs to the people who host them.
+
 **The current Shed is an early and partial arrangement, not a fully
 implemented INTEGRAL node.** The Board has some family resemblance to the
 CDS; Ines's Notebook is a foothold for shared design knowledge; the Ledger
@@ -111,7 +120,8 @@ requires the author's approval.
 | — | epilogue | Epilogue | /home/matty/Downloads/08-supply-chain.html's report ("It is a shed."). |
 | ◆ | appendix | (none) | Concepts glossary. |
 
-Four interludes sit between sections, outside the main chapter sequence:
+Five interludes are rendered as separate fragments; the Aoife thread (i4)
+remains embedded in Chapter Ten rather than appearing as a separate block:
 
 | # | Location | Type | Function |
 |---|----------|------|----------|
