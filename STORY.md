@@ -111,7 +111,7 @@ requires the author's approval.
 | — | epilogue | Epilogue | /home/matty/Downloads/08-supply-chain.html's report ("It is a shed."). |
 | ◆ | appendix | (none) | Concepts glossary. |
 
-Three interludes sit between sections, outside the `<section>` structure:
+Four interludes sit between sections, outside the main chapter sequence:
 
 | # | Location | Type | Function |
 |---|----------|------|----------|
@@ -119,7 +119,8 @@ Three interludes sit between sections, outside the `<section>` structure:
 | i2 | between ch4 and ch5 | r/cork thread | First r/cork appearance; the "who owns the greenhouse?" criticism; produces the ownership note. |
 | i3 | between ch6 and ch7 | r/cork thread | The "who audits the Ledger?" criticism; produces Donal as second record-keeper. |
 | i4 | inside ch10 (after Hob signs) | r/cork thread (screenshot, described) | The Aoife sting; produces shared contact role and the Ledger explainer. |
-| i5 | after epilogue | r/cork thread | The thread outlives the story; HealyPass comes round; Barry doesn't. |
+| i5 | after ch9, before ch10 | birthday supper | Mabel's 72nd birthday at Stella's; the village confronts the real costs of hospitality and begins considering social and cultural occasions as part of its shared resource planning. |
+| i6 | after epilogue | r/cork thread | The thread outlives the story; HealyPass comes round; Barry doesn't. |
 
 Interludes i1–i3 and i5 are marked up as `<div class="noticeboard">` or
 `<div class="thread">`. Interlude i4 is described in prose inside ch10
@@ -131,7 +132,7 @@ it with her.
 
 ## Characters
 
-**Mabel Brennan** (71, widow, lifelong Ballywobble). The engine. Dislikes
+**Mabel Brennan** (72 by the birthday interlude; widow, lifelong Ballywobble). The engine. Dislikes
 meetings, "stakeholders", petitions. Difficult to stop once she decides
 something is daft. Speaks in short declaratives. Dry. Never sentimental
 aloud. She has short, practical grey hair, alert eyes and purposeful
@@ -417,13 +418,18 @@ Roughly two years, plus a prologue frame and an epilogue frame.
   and roots are in use; the review exposes recurring work that had been
   carried informally by Gerard. The group adds named responsibility,
   backup and training to the Rota, and records the local design changes.
+- Interlude i5: Mabel turns 72. Her birthday dinner at Stella's is paid for
+  collectively by those attending; Stella's receives its full agreed price.
+  A later discussion considers a modest, visible allowance for shared
+  social and cultural occasions, without making attendance compulsory or
+  treating hospitality as unpaid work.
 - Ch10: visitors; Andrew's first visit; Hob signs (after Gerard talks to
   him); Aoife is stung by the "she's 34" thread (i4) and shares the
   contact role; the Ledger explainer is pinned up.
 - Ch11: Drumroe; Mary; Niamh; the first Saturday.
 - Ch12: the private delivery note; scaling ≠ copying.
 - Epilogue: Wolesley files the report; the internet moves on; the
-  second greenhouse is proposed; the final r/cork thread (i5) shows
+  second greenhouse is proposed; the final r/cork thread (i6) shows
   HealyPass defending the Shed, Barry still suspicious, Mary signing off.
   Mabel: "You can only outlast them."
 
@@ -433,7 +439,7 @@ ch8, *after* confrontation in ch3. Gerard gives things away in ch6, *after*
 hoarding in ch1–3, and talks to Hob in ch10. Donal starts training on the
 Ledger *after* ch6, not before. Aoife shares the contact role *after* i4,
 not before. The ownership note exists from between ch4 and ch5 onward.
-The Ledger explainer exists from ch10 onward.
+The Ledger explainer exists from ch10 onward. Mabel turns 72 in the birthday interlude between ch9 and ch10.
 
 ## Recurring motifs (use sparingly; they are seasoning, not structure)
 
