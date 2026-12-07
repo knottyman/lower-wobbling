@@ -46,6 +46,8 @@ The guide says the CDS allows people to submit proposals, concerns and objection
 
 The villagers' existing **Board** and its two-mode annoyance gauge are established story canon. They can be treated as an early, local decision-making practice with some family resemblance to the CDS, **not as proof that Ballywobble already has the complete CDS described in the guide**. Preserve the existing gauge rules in `STORY.md`; do not add new modes or quietly replace its consent process.
 
+The approved practical implementation is recorded in [`BOARD_AND_GAUGE.md`](BOARD_AND_GAUGE.md). In brief, the Board is an ordinary local web application; people enter proposals and concerns, and the facilitator operates the discussion-status control. A timer can prompt a check, but a person confirms whether the discussion remains stuck. There is no speech recognition, emotion detection or automatic decision-making. The gauge only prompts a change in discussion format; the consent check remains a separate human decision process.
+
 ### 2. OAD — Open Access Design
 
 **Purpose in the framework:** shared, continually improved designs and practical knowledge.
