@@ -4,6 +4,7 @@
 - STORY.md is canon for plot, characters, timeline, themes and open decisions.
 - CHAPTER_GUIDE.md is a navigation aid and concise chapter summary; it does not override canon.
 - editorial/INTEGRAL_IN_STORY.md is the framework reference for INTEGRAL principles and their possible story applications. It does not override STORY.md or establish new canon.
+- editorial/BOARD_AND_GAUGE.md records the approved practical implementation of the Board and annoyance gauge; STORY.md remains the concise canon authority.
 - editorial/VOICE_AND_DIALOGUE_GUIDANCE.md records the agreed editorial direction for character knowledge, voice, dialogue rhythm and humour. Use it alongside STORY.md; it does not authorise changes to plot canon.
 - story/manifest.json defines reading order.
 - story/chapters/*.html and story/interludes/*.html are editable story source.
