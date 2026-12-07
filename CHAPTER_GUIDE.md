@@ -48,6 +48,7 @@ Use that document when developing scenes involving decision-making (CDS), open d
 - **How the Ledger works:** `STORY.md` → “Key concepts”; chapters 1, 2 and 5.
 - **Why money and credits must stay separate:** `STORY.md` → “Key concepts”; chapters 2 and 8.
 - **Decision-making / the Board:** `STORY.md` → “Key concepts”; chapter 4; framework context in `editorial/INTEGRAL_IN_STORY.md` (CDS).
+- **How the Board and annoyance gauge work in practice:** `editorial/BOARD_AND_GAUGE.md`; `STORY.md` remains the canon authority.
 - **The five INTEGRAL systems and how they connect:** `editorial/INTEGRAL_IN_STORY.md`; use `STORY.md` for established village canon.
 - **Hob's position and decision:** `STORY.md` → “Characters” and “Timeline”; chapters 5 and 9.
 - **O'Driscoll's arc:** `STORY.md` → “Characters”; chapters 3, 7 and 8.
