@@ -9,3 +9,5 @@
 - Documented the Board as an ordinary local web application with human-entered proposals and concerns, a facilitator-operated discussion gauge, and a timer used only as a prompt for human review.
 - Clarified that conflict mode and consent mode are separate, and that the gauge neither detects emotions nor makes decisions.
 - Added `editorial/BOARD_AND_GAUGE.md` and linked it from the story bible, chapter guide, agent guidance and INTEGRAL editorial reference.
+
+- Revised Chapter Four so Mabel visibly operates the discussion gauge, a one-minute reminder prompts her checks without changing the status automatically, and the consent/objection markers are entered and cleared by people.
