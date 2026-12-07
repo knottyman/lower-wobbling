@@ -370,25 +370,41 @@ be reflected in the prose, not just the interludes):
 - **The annoyance gauge** — the little readout on the Board tablet. It
   has **two modes** and both are canon:
   - **Conflict mode** (during discussion): reads *ANNOYED / VERY ANNOYED
-    / EXTREMELY ANNOYED*. Its function is to trigger a change of format
-    (break into smaller groups, report back). It is not a vote and not a
-    scoreboard. When it climbs, the facilitator changes *how* people are
-    talking, not *what* they are deciding.
+    / EXTREMELY ANNOYED*. These labels describe the state of the discussion
+    process, not the feelings of individual people. The facilitator judges
+    when discussion is stuck and marks that status on the Board. A simple
+    timer prompts a later check; the facilitator confirms whether the
+    discussion remains stuck and whether the gauge should rise. The timer
+    does not make the judgement or advance the gauge by itself. When it
+    climbs, the facilitator changes *how* people are talking, not *what*
+    they are deciding: break into smaller groups, take a pause, or gather
+    missing information.
   - **Consent mode** (at a decision): reads *AGREED*, or shows a block
     if someone has a principled objection. The facilitator asks "any
     principled objections?"; an opinion is something you'd like changed,
     an objection is something you can't live with; an objection stops the
     proposal and it is amended. Nobody wins; everyone can live with it.
+    This check is separate from the conflict gauge: the gauge does not
+    calculate consent or score participants' responses.
   - Both modes are demonstrated in ch4: conflict mode during the
-    argument (the gauge climbs, Mabel breaks the room into groups), and
-    consent mode after the groups report back (Ines puts the proposal on
-    the Board, O'Driscoll asks the difference between an opinion and an
-    objection, the gauge reads AGREED).
+    argument (the facilitator has marked the discussion as stuck; the
+    gauge rises at successive checks, and Mabel breaks the room into
+    groups), and consent mode after the groups report back (Ines puts the
+    proposal on the Board, O'Driscoll asks the difference between an
+    opinion and an objection, the gauge reads AGREED).
+  - The Board is ordinary, maintainable technology: a small web
+    application on a tablet or computer, displaying proposals, recorded
+    concerns, amendments, status and decisions. People enter the
+    information. It does not use microphones, cameras, AI or emotion
+    detection. The facilitator operates the status control and can
+    explain or revise the judgement.
   - **Teach it through dialogue, never explanation.** O'Driscoll is the
     instrument: he is confused, he asks the practical question, Ines
     answers it plainly. Do not add a scene where a character explains
     sociocracy to the reader. Do not add a third mode, a numerical scale,
     or a colour code. It is a crude thermometer that works; keep it crude.
+  - See [`editorial/BOARD_AND_GAUGE.md`](editorial/BOARD_AND_GAUGE.md)
+    for the practical implementation note.
 - **The Rota** — "the nearest thing Ballywobble had to a manager, and it
   wasn't a person. It was a list." Load-bearing joke. Don't explain it.
 - **The Notebook** — Ines's design notebook: materials, energy, labour,
