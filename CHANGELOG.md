@@ -18,3 +18,4 @@
 - Added restrained, seasonally grounded food details across Chapters Four, Six, Nine and Eleven: early spring leaves, later summer fruiting crops, outdoor roots, stored produce and variable grower supply.
 - Corrected the May greenhouse harvest so tomatoes are still growing in pots; the first tomato and cucumber harvest arrives later in summer. Clarified that the freezer holds peas, beans and soft fruit while roots are stored in crates.
 - Added the food-production and seasonality rules to the story bible and updated the chapter guide.
+- Made the April shoulder-season gap and the village's continued dependence on outside staples explicit; added winter cabbage and leeks to Drumroe's seasonal supply.
