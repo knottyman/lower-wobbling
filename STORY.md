@@ -92,6 +92,27 @@ villagers' practical reviews are beginnings of feedback and monitoring.
 These distinctions matter. Do not silently retrofit the full framework
 onto established story mechanisms.
 
+## Food production and seasonality
+
+The village's food production must remain grounded in the Irish growing
+calendar and in the limits of its land, labour and storage. The greenhouse
+extends the season; it does not produce every crop all year or make the
+village self-sufficient.
+
+- The first May harvest is lettuce, spinach, radishes, spring onions and
+  herbs. Tomato and cucumber harvests begin later in the summer.
+- Outdoor beds and neighbouring growers provide crops such as early
+  potatoes, beetroot, carrots and parsnips. The reserve stores roots in
+  crates; the freezer is for blanched peas, beans and soft fruit.
+- Supply varies with the season, weather and what individual growers can
+  spare. The spring gap, storage losses, labour and distribution remain
+  practical constraints.
+- Do not turn the story into a crop catalogue. Mention particular foods
+  when they matter to a planting decision, harvest, meal, reserve or
+  distribution problem. The longer-term network may eventually coordinate
+  a much wider food system, but the village's current production is modest
+  and partial.
+
 The detailed editorial reference is
 [`editorial/INTEGRAL_IN_STORY.md`](editorial/INTEGRAL_IN_STORY.md). It is
 based on the author's supplied plain-English guide to the technical paper;
