@@ -15,3 +15,6 @@
 ## 2026-12-08
 - Removed the duplicated closing reflection from Chapter Twelve, keeping it in Chapter Eleven where it follows Drumroe's first delivery trial.
 - Removed the now-resolved Chapter 11/12 repetition flag from the chapter guide.
+- Added restrained, seasonally grounded food details across Chapters Four, Six, Nine and Eleven: early spring leaves, later summer fruiting crops, outdoor roots, stored produce and variable grower supply.
+- Corrected the May greenhouse harvest so tomatoes are still growing in pots; the first tomato and cucumber harvest arrives later in summer. Clarified that the freezer holds peas, beans and soft fruit while roots are stored in crates.
+- Added the food-production and seasonality rules to the story bible and updated the chapter guide.
