@@ -11,3 +11,7 @@
 - Added `editorial/BOARD_AND_GAUGE.md` and linked it from the story bible, chapter guide, agent guidance and INTEGRAL editorial reference.
 
 - Revised Chapter Four so Mabel visibly operates the discussion gauge, a one-minute reminder prompts her checks without changing the status automatically, and the consent/objection markers are entered and cleared by people.
+
+## 2026-12-08
+- Removed the duplicated closing reflection from Chapter Twelve, keeping it in Chapter Eleven where it follows Drumroe's first delivery trial.
+- Removed the now-resolved Chapter 11/12 repetition flag from the chapter guide.
