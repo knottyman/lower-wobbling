@@ -19,3 +19,10 @@
 - Corrected the May greenhouse harvest so tomatoes are still growing in pots; the first tomato and cucumber harvest arrives later in summer. Clarified that the freezer holds peas, beans and soft fruit while roots are stored in crates.
 - Added the food-production and seasonality rules to the story bible and updated the chapter guide.
 - Made the April shoulder-season gap and the village's continued dependence on outside staples explicit; added winter cabbage and leeks to Drumroe's seasonal supply.
+
+## 2026-12-09
+- Added a restrained, character-led discussion of a regional data-centre proposal to Chapter Ten, including questions about electricity, water, jobs and independent scrutiny.
+- Added a brief Drumroe conversation about AI and office work, keeping the distribution story central and leaving the employment question unresolved.
+- Left the data-centre consultation open in the epilogue rather than resolving the debate.
+- Added canon guidance on AI, data centres and shared infrastructure: useful technology does not remove physical constraints, and INTEGRAL's contribution is transparency, collaborative decision-making, resource coordination and feedback—not automatic answers.
+- Updated the chapter guide to preserve these story intentions.
