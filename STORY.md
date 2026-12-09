@@ -92,6 +92,27 @@ villagers' practical reviews are beginnings of feedback and monitoring.
 These distinctions matter. Do not silently retrofit the full framework
 onto established story mechanisms.
 
+## Food production and seasonality
+
+The village's food production must remain grounded in the Irish growing
+calendar and in the limits of its land, labour and storage. The greenhouse
+extends the season; it does not produce every crop all year or make the
+village self-sufficient.
+
+- The first May harvest is lettuce, spinach, radishes, spring onions and
+  herbs. Tomato and cucumber harvests begin later in the summer.
+- Outdoor beds and neighbouring growers provide crops such as early
+  potatoes, beetroot, carrots and parsnips. The reserve stores roots in
+  crates; the freezer is for blanched peas, beans and soft fruit.
+- Supply varies with the season, weather and what individual growers can
+  spare. The spring gap, storage losses, labour and distribution remain
+  practical constraints.
+- Do not turn the story into a crop catalogue. Mention particular foods
+  when they matter to a planting decision, harvest, meal, reserve or
+  distribution problem. The longer-term network may eventually coordinate
+  a much wider food system, but the village's current production is modest
+  and partial.
+
 The detailed editorial reference is
 [`editorial/INTEGRAL_IN_STORY.md`](editorial/INTEGRAL_IN_STORY.md). It is
 based on the author's supplied plain-English guide to the technical paper;
@@ -99,6 +120,22 @@ consult it when developing scenes involving the five systems, technology,
 resource coordination or federation. `STORY.md` remains the authority for
 canon. Any change to established mechanics or unresolved story decisions
 requires the author's approval.
+
+## Technology, AI and shared infrastructure
+
+The story should neither treat AI as a cure-all nor as an inevitable threat. Technology can reduce repetitive work, improve coordination and make useful services possible; it also depends on physical infrastructure, energy, water, materials and human decisions about ownership and priorities.
+
+When data centres or other large infrastructure appear:
+- Treat concerns about electricity, water, grid capacity, local environmental effects and employment as legitimate questions, not fear or ignorance.
+- Distinguish the usefulness of computing from whether a particular facility, location, scale and resource demand are justified.
+- Ask who benefits, who carries the costs, what work remains after construction, what alternatives exist, and who independently checks actual performance.
+- Do not assume a renewable-energy claim settles questions of timing, grid capacity or local impact. Do not assume water use is harmless because a national average looks small.
+- Do not imply that INTEGRAL makes resource constraints disappear. Its potential contribution is transparent information, collaborative decisions, coordinated resource planning and feedback that can trigger changes.
+- Keep the framework accurate: CDS can structure how proposals, concerns, objections and decisions are handled; OAD can make designs and performance information open to scrutiny; COS can coordinate people and resources; FRS can compare actual outcomes with what was promised. Ballywobble's current arrangements are only early, partial analogues, not a fully implemented system.
+- AI may help analyse options or coordinate demand, but it must not silently decide whose needs take priority. Technical systems can inform choices; people affected by those choices must be able to examine and shape them.
+- Treat employment as more than a question of whether a task can be automated. Ask who owns the technology, who receives the productivity gains, whether work is transformed or removed, and whether people have a say in that transition.
+
+Do not turn this into a separate data-centre thriller or a speech about the future. Keep the discussion brief, character-led and unresolved. Ines can see the potential; Sam can question who pays and who benefits; Mabel can insist on plain answers. All three must have a point. The village's response is to ask better questions and seek evidence, not to pretend that one meeting can settle a national infrastructure decision.
 
 ## Structure
 
@@ -114,10 +151,10 @@ requires the author's approval.
 | 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the village hall reserve. |
 | 8 | supply-chain | Chapter Eight | O'Driscoll becomes a supplier; the valve holds. |
 | 9 | the-reserve | Chapter Nine | The village hall reserve is reviewed; recurring work becomes visible and is organised. |
-| 10 | the-visitors | Chapter Ten | Scaling questions; Hob signs; Aoife stung. |
-| 11 | next-village | Chapter Eleven | Drumroe; a different set of problems. |
+| 10 | the-visitors | Chapter Ten | Scaling questions; a regional data-centre proposal raises questions about energy, water and jobs; Hob signs; Aoife stung. |
+| 11 | next-village | Chapter Eleven | Drumroe; delivery coordination; a brief concern about AI and the future of office work. |
 | 12 | delivery-note | Chapter Twelve | The private delivery note; scaling ≠ copying. |
-| — | epilogue | Epilogue | /home/matty/Downloads/08-supply-chain.html's report ("It is a shed."). |
+| — | epilogue | Epilogue | Wolesley's report ("It is a shed."); the regional data-centre debate remains open. |
 | ◆ | appendix | (none) | Concepts glossary. |
 
 Five interludes are rendered as separate fragments; the Aoife thread (i4)
