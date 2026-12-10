@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10
+- Expanded the existing Drumroe conversation about AI and office work: a local accounts worker is asked to check invoice automation, but is uncertain what it means for her future hours.
+- Grounded the concern in household costs and clarified that time saved by automation does not decide who receives the benefit.
+- Added continuity guidance that the Ledger and local cooperation cannot replace wages or resolve wider employment insecurity; updated the chapter guide.
+
 ## 2026-12-06
 - Added the Mabel's Birthday interlude between Chapter Nine and Chapter Ten.
 - Established that shared celebrations and hospitality have real resource costs, providers are paid fairly, participation is voluntary, and social and cultural life belongs within the five-system planning cycle rather than becoming a sixth system.
