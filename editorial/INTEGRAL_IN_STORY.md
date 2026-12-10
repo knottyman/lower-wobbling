@@ -147,6 +147,19 @@ This fits the existing story distinction between the Shed and **Ballywobble Odd 
 
 ## Technology: what it makes possible
 
+The five-system architecture is part of INTEGRAL; it is not something the
+Ballywobble villagers invent. The framework's author is developing software
+around that architecture. Its practical purpose includes making it easier
+for communities to create and maintain nodes that use the framework. This
+should be visible in the story: local people discover how to organise their
+own activities, but they do not design the underlying five-system structure.
+
+The software is still being developed during the story. Do not portray the
+complete platform, a complete node-creation workflow or mature federation
+features as already operational. The software supports structure and
+mechanical coordination; local governance, judgement, consent and
+configuration remain with the people affected.
+
 The guide's software section describes tools to support all five systems. In plain terms, the software needs to support:
 - proposals and participation in decisions;
 - a searchable, version-controlled design library linked to production information;

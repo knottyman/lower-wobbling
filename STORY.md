@@ -51,6 +51,13 @@ lives. The book should not become a manifesto or a technical manual, but it
 must not shrink that ambition into a generic story about people sharing
 vegetables and tools. The villagers can draw on existing systems knowledge
 and modern technology; they do not have to reinvent everything from scratch.
+The underlying five-system architecture belongs to INTEGRAL, not to the
+villagers' local experiments. The framework's author is developing software
+around that architecture, with the practical purpose of making it easier for
+communities to create and maintain nodes. The software is still in
+development during the story. Ballywobble's Board, Notebook, Ledger, Rota
+and local records remain partial, locally shaped arrangements; the villagers
+decide what their community needs and how to use the tools available.
 
 The five connected systems are:
 - **CDS — Collaborative Decision System:** proposals, concerns, degrees of
@@ -203,7 +210,9 @@ notice it happening. That is how she comes across, not a sign that she
 knows everything. Her charm is part of her presence, not her whole
 personality. She has dark brown, naturally wavy, shoulder-length hair
 and brown eyes. Reads forums (the Integral Site), watches and listens widely,
-writes things down, designs the Ledger and the Board. She encounters
+writes things down, helps shape the local Ledger and Board, and connects
+village questions to the wider INTEGRAL framework. She does not invent the
+five-system architecture or build its core software. She encounters
 forceful systems critiques but is selective rather than a disciple: keep
 distinct what she consumes, what she believes, and what she puts into
 practice. Her defining habit is asking incisive questions that expose
@@ -448,8 +457,11 @@ be reflected in the prose, not just the interludes):
   wasn't a person. It was a list." Load-bearing joke. Don't explain it.
 - **The Notebook** — Ines's design notebook: materials, energy, labour,
   environmental cost. Distinct from the Ledger. Don't merge them.
-- **The Integral Site** — the online forum Ines uses. Never named in
-  dialogue as anything grander. It is just a forum.
+- **The Integral Site** — the online forum and project space Ines uses to
+  read about INTEGRAL, discuss ideas and find shared designs. It is not the
+  node software itself. The framework's author is developing that software
+  around the five-system architecture to help communities create and maintain
+  nodes; it is not complete or in use by Ballywobble during the story.
 - **The one-way valve** — the rule that makes the whole thing work.
   Any edit that lets credits buy euros (or vice versa) breaks the story.
 - **"It is a shed."** — Wolesley's finding. The story's thesis in
@@ -581,9 +593,9 @@ The Ledger explainer exists from ch10 onward. Mabel turns 72 in the birthday int
 ## Appendix (concepts glossary)
 
 The appendix in the text is a table of concepts (Ledger, Rota, Board,
-one-way valve, Notebook, Integral Site, etc.). Keep it consistent with
-this bible. If you add a concept to the story, add it to the appendix
-*and* to this bible.
+one-way valve, Notebook, Integral Site, the five INTEGRAL systems, software,
+nodes and federation). Keep it consistent with this bible. If you add a
+concept to the story, add it to the appendix *and* to this bible.
 
 The appendix should also mention the gauge, if it is expanded: the real
 analogue is consent-based decision-making (sociocracy, consent rounds,
