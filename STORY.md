@@ -593,9 +593,9 @@ The Ledger explainer exists from ch10 onward. Mabel turns 72 in the birthday int
 ## Appendix (concepts glossary)
 
 The appendix in the text is a table of concepts (Ledger, Rota, Board,
-one-way valve, Notebook, Integral Site, etc.). Keep it consistent with
-this bible. If you add a concept to the story, add it to the appendix
-*and* to this bible.
+one-way valve, Notebook, Integral Site, the five INTEGRAL systems, software,
+nodes and federation). Keep it consistent with this bible. If you add a
+concept to the story, add it to the appendix *and* to this bible.
 
 The appendix should also mention the gauge, if it is expanded: the real
 analogue is consent-based decision-making (sociocracy, consent rounds,
