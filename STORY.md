@@ -51,6 +51,13 @@ lives. The book should not become a manifesto or a technical manual, but it
 must not shrink that ambition into a generic story about people sharing
 vegetables and tools. The villagers can draw on existing systems knowledge
 and modern technology; they do not have to reinvent everything from scratch.
+The underlying five-system architecture belongs to INTEGRAL, not to the
+villagers' local experiments. The framework's author is developing software
+around that architecture, with the practical purpose of making it easier for
+communities to create and maintain nodes. The software is still in
+development during the story. Ballywobble's Board, Notebook, Ledger, Rota
+and local records remain partial, locally shaped arrangements; the villagers
+decide what their community needs and how to use the tools available.
 
 The five connected systems are:
 - **CDS — Collaborative Decision System:** proposals, concerns, degrees of
