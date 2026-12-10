@@ -210,7 +210,9 @@ notice it happening. That is how she comes across, not a sign that she
 knows everything. Her charm is part of her presence, not her whole
 personality. She has dark brown, naturally wavy, shoulder-length hair
 and brown eyes. Reads forums (the Integral Site), watches and listens widely,
-writes things down, designs the Ledger and the Board. She encounters
+writes things down, helps shape the local Ledger and Board, and connects
+village questions to the wider INTEGRAL framework. She does not invent the
+five-system architecture or build its core software. She encounters
 forceful systems critiques but is selective rather than a disciple: keep
 distinct what she consumes, what she believes, and what she puts into
 practice. Her defining habit is asking incisive questions that expose
