@@ -457,8 +457,11 @@ be reflected in the prose, not just the interludes):
   wasn't a person. It was a list." Load-bearing joke. Don't explain it.
 - **The Notebook** — Ines's design notebook: materials, energy, labour,
   environmental cost. Distinct from the Ledger. Don't merge them.
-- **The Integral Site** — the online forum Ines uses. Never named in
-  dialogue as anything grander. It is just a forum.
+- **The Integral Site** — the online forum and project space Ines uses to
+  read about INTEGRAL, discuss ideas and find shared designs. It is not the
+  node software itself. The framework's author is developing that software
+  around the five-system architecture to help communities create and maintain
+  nodes; it is not complete or in use by Ballywobble during the story.
 - **The one-way valve** — the rule that makes the whole thing work.
   Any edit that lets credits buy euros (or vice versa) breaks the story.
 - **"It is a shed."** — Wolesley's finding. The story's thesis in
