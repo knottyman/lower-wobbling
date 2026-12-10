@@ -1,6 +1,13 @@
 # Changelog
 
 ## 2026-12-10
+- Revised the story's INTEGRAL thread so the five-system architecture is clearly pre-existing and is not presented as something invented by the villagers.
+- Established that the framework's author is developing software around the architecture to help communities create and maintain nodes; the software remains in development during the story.
+- Clarified across the chapters that the Board, Notebook, Ledger, Rota and local records are partial practices, not complete implementations of CDS, OAD, ITC, COS or FRS.
+- Strengthened the storm and reserve scenes as an informal feedback-and-review cycle, and clarified that Drumroe adapts locally rather than copying Ballywobble.
+- Added the five systems, software, nodes and federation to the appendix glossary; updated the story bible and chapter guide.
+
+## 2026-12-10
 - Expanded the existing Drumroe conversation about AI and office work: a local accounts worker is asked to check invoice automation, but is uncertain what it means for her future hours.
 - Grounded the concern in household costs and clarified that time saved by automation does not decide who receives the benefit.
 - Added continuity guidance that the Ledger and local cooperation cannot replace wages or resolve wider employment insecurity; updated the chapter guide.
