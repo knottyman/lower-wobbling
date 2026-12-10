@@ -32,7 +32,7 @@ The largest opportunities are not basic character contradictions. They are:
 ### Checks for author
 
 1. **Ines's age — likely intentional misinformation, verify.** `STORY.md` and chapter 1 establish Ines as 20. The third r/cork interlude has Barry say, "She's eighteen." This is probably an inaccurate online claim consistent with the chorus, but it is worth confirming it is deliberate rather than a stale age.
-2. **Wolesley's name — potential factual inconsistency.** The prologue introduces "Mr. Reginald Pennyfeather"; most chapters call him "Mr Wolesley"; the epilogue says "Mr Pennyfeather". `STORY.md` lists "Mr Reginald Wolesley". The sources do not establish whether these are two surnames, an alias, or an accidental name change. This needs an author decision.
+2. **Wolesley's name — resolved.** `STORY.md` establishes his full name as Mr Reginald Wolesley. The prologue and epilogue have now been aligned with that canon; Pennyfeather was a stale naming error, not an alias.
 3. **McKenna/McKenna's possessive and O'Driscoll:** the shopkeeper in chapters 1, 3 and 6 is Mr McKenna; the hardware shop owner is Mr O'Driscoll. They are distinct characters and should remain so. No conflation found.
 4. **Aoife's public contact role:** chapter 9 changes it from one person to three. Later prose should retain shared responsibility; avoid reverting to Aoife as sole contact without a reason.
 5. **Donal's age/course:** chapter 4 says nineteen or twenty and studying in Clonakilty; the bible says 19–20 and sustainable agriculture. No material contradiction found.
@@ -117,13 +117,13 @@ This is not a defect in the current chapters; the village is explicitly early an
 2. **Concept appendix:** the appendix gives analogues such as sociocracy, holacracy, time banking, LETS and life-cycle assessment. These are comparisons, not exact equivalents to the five INTEGRAL systems. Consider whether the appendix needs one sentence making that distinction explicit; do not add without approval.
 3. **Online chronology:** interlude headers use relative labels ("4 months ago", "2 months ago", "2 years later") while chapters use seasons/years. The labels may be platform-relative, but a reader cannot easily map them to the story timeline. Check whether this ambiguity is intentional.
 4. **Ines's age claim:** Barry's "eighteen" may be deliberately inaccurate, but the story bible says 20. Retain only if the misinformation is intentional.
-5. **Name continuity:** Wolesley/Pennyfeather issue above is the clearest potential continuity error.
+5. **Name continuity:** resolved in the Wolesley correction PR; keep the canonical name Mr Reginald Wolesley in all future prose.
 
 ## F. Priority list for author decisions
 
 | Priority | Finding | Suggested decision |
 |---|---|---|
-| High | Wolesley/Pennyfeather name discrepancy | Confirm one canonical full name and whether the other is a deliberate error |
+| Resolved | Wolesley/Pennyfeather name discrepancy | Mr Reginald Wolesley is canonical; prologue and epilogue corrected |
 | High | Wolesley visit/report chronology | Establish a short chronology before any rearrangement |
 | Medium | Chapter 10/11 repeated reflection | Confirm refrain or revise one occurrence |
 | Medium | Ines age claim in Barry thread | Confirm intentional misinformation |
