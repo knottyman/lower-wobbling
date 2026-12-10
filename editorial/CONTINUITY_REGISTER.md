@@ -68,7 +68,7 @@ The chapter 9 screenshot/thread about Aoife is embedded in chapter prose, not a 
 | Mrs Kavanagh | Retired accountant; red pen, paper-roll calculator, exacting | Maintains financial/accounting boundaries and rigorous records | Keep her precise, not merely obstructive; euro account separate from Ledger |
 | Gerard O'Callaghan | Retired agricultural contractor; three sheds; initially suspicious and anxious about reserves | Storm/reserve discussion changes his role; contributes materials and talks to Hob | His suspicion should remain understandable; he says he thought it was his idea |
 | Mr O'Driscoll | Hardware shop owner, 26 years; threatened by Shed activity | From wary incumbent to supplier/adviser; still outside the membership | Never make him a member; his livelihood/mortgage concerns remain real |
-| Mr Reginald Wolesley / Pennyfeather | Bank Risk Assessment Officer; earnest, not villainous | Tries to classify the cooperative; report concludes "It is a shed." | Name form varies between Wolesley and Pennyfeather in prose; story bible identifies full name. Check intended naming convention |
+| Mr Reginald Wolesley | Bank Risk Assessment Officer; earnest, not villainous | Tries to classify the cooperative; report concludes "It is a shed." | Canonical name is Mr Reginald Wolesley throughout. |
 | Aoife | 34, marketing diploma; made flyer and became public contact | Stung by being treated as sole face; shares contact role with Piotr and Tunde | Contact responsibility is shared after ch9; she stays involved |
 | Piotr | Builder; Polish; quiet competence | Helps build and maintain; shares contact phone after ch9 | Keep understated; not a plot engine |
 | Tunde | Nurse at community hospital; quiet competence | Shares public contact role after ch9 | Keep role and contact sharing consistent |
@@ -132,8 +132,7 @@ The framework terminology below follows `editorial/INTEGRAL_IN_STORY.md`, which 
 
 1. **Chapter 10/11 repeated ending:** the reflection beginning "On the drive home, Ines thought about the three weeks ahead" is repeated almost verbatim. Confirm whether deliberate before changing.
 2. **Ines's age in online misinformation:** canon says 20; interlude 3 has Barry claim she is 18. This may be intentional misinformation; do not silently correct.
-3. **Wolesley naming:** "Mr Reginald Pennyfeather" in prologue, "Mr Wolesley" elsewhere, and "Pennyfeather" in epilogue. Confirm whether Wolesley is surname and Pennyfeather is another form/alias or a naming error.
-4. **Timeline framing:** chapter 4 contains a "two years later" Wolesley passage inside the earlier greenhouse-build narrative; chapter 5 opens with Wolesley present; chapter 6 describes his later visit; later chapters refer to second year and two years later. Clarify visit chronology if revising structure.
+3. **Timeline framing:** chapter 4 contains a "two years later" Wolesley passage inside the earlier greenhouse-build narrative; chapter 5 opens with Wolesley present; chapter 6 describes his later visit; later chapters refer to second year and two years later. Clarify visit chronology if revising structure.
 5. **Interlude inventory:** four standalone interlude fragments in manifest; Aoife thread is described as a printout within chapter 9; final thread is after epilogue. Preserve this distinction.
 6. **Ledger terminology:** early "hour of credit" language and later adjusted/access values coexist. Keep local Ledger mechanics distinct from full ITC.
 7. **Appendix analogues:** sociocracy, holacracy, LETS, mutual credit and other analogies are explanatory comparisons, not declarations that the village implements those systems.
