@@ -1,3 +1,8 @@
+## 2026-12-11
+- Clarified that the early lettuce surplus comes from only a handful of households, with most Shed members contributing in other ways; quantities remain small and irregular.
+- Corrected the bucket-growing timeline so the first lettuces do not appear within a week of sowing.
+- Added the early growing scale to the story bible and chapter guide.
+
 # Changelog
 
 ## 2026-12-10
