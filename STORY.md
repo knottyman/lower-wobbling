@@ -281,9 +281,13 @@ changes something structural and stays.
 fixture. Also, after ch10, shares the contact phone with Aoife and Tunde.
 Never a plot engine; his presence is the point.
 
-**Tunde** (Nigerian nurse, community hospital). Quiet competence. Fan,
-splicing, tea. Shares the contact role with Aoife and Piotr. Same function
-as Piotr: the story's answer to the chorus's fear.
+**Tunde** (Nigerian, lives in Ballywobble; nurse at the community
+hospital). An ordinary member of the village who wants to feel connected.
+Quiet competence: fan repair, splicing, tea, and showing up. He is not a
+spokesperson for migrants or a representative of anyone but himself. Like
+Piotr, his place in the story is established through ordinary participation
+and relationships, not speeches. He shares the contact role with Aoife
+and Piotr.
 
 **Donal** (Skibbereen, 19–20, sustainable agriculture student). The next
 generation and the second record-keeper. Appears in ch4; returns after
