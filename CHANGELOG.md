@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-11
+- Added an opening story blurb to the website, between the village image and the contents list, to introduce the novel's premise and INTEGRAL themes before the prologue.
+
 ## 2026-12-10
 - Revised the story's INTEGRAL thread so the five-system architecture is clearly pre-existing and is not presented as something invented by the villagers.
 - Established that the framework's author is developing software around the architecture to help communities create and maintain nodes; the software remains in development during the story.
