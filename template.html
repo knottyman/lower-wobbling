@@ -107,6 +107,29 @@
     text-wrap: balance;
   }
 
+  /* ---------- opening story blurb ---------- */
+
+  .about-story {
+    max-width: 34rem;
+    margin: 0 auto 4.5rem;
+    padding: 0 0 2.5rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .about-story h2 {
+    font-size: clamp(1.35rem, 1.15rem + 0.7vw, 1.65rem);
+    line-height: 1.3;
+    margin: 0 0 1.5rem;
+  }
+
+  .about-story p {
+    margin: 0 0 1rem;
+  }
+
+  .about-story p:last-child {
+    margin-bottom: 0;
+  }
+
   /* ---------- table of contents ---------- */
 
   nav.toc {
@@ -430,6 +453,25 @@
   <div class="hero-image">
     <img src="images/road-to-village.jpg" alt="A misty road leading into a rolling green valley with thatched cottages.">
   </div>
+
+  <section class="about-story" aria-labelledby="about-story-heading">
+    <p class="kicker">About the story</p>
+    <h2 id="about-story-heading">What if we stopped organising the world around money, and started organising it around people?</h2>
+
+    <p>In the quiet West Cork village of Ballywobble, Mabel Brennan has had enough. The price of lettuce has gone up again, and the stuff in the local shop isn't even particularly good.</p>
+
+    <p>It starts with a bucket, a few seeds and an unlikely partnership with Ines, a young woman who believes that the world could work rather differently. Before long, a handful of villagers are sharing tools, repairing things, growing food and finding new ways to help one another.</p>
+
+    <p>But good intentions don't pay bills. Local businesses feel threatened. Old habits die hard. Resources are limited, people disagree, and not everyone is convinced that a different way of doing things is possible.</p>
+
+    <p>As the small experiment grows, the villagers begin to explore a much bigger idea: could technology, science and cooperation help us organise society around meeting human needs, rather than competing for money and resources?</p>
+
+    <p><em>The Greenhouse at Ballywobble</em> is a story about ordinary people trying to build something better in an imperfect world. It explores the possibilities of INTEGRAL, a framework for a more sustainable and cooperative society, through the everyday realities of village life.</p>
+
+    <p>It isn't a perfect world. It isn't a blueprint.</p>
+
+    <p>It's a question: <strong>what if we tried?</strong></p>
+  </section>
 
   <nav class="toc" aria-label="Contents">
     <h2>Contents</h2>
