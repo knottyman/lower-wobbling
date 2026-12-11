@@ -1,7 +1,9 @@
 # Changelog
 
 ## 2026-12-11
-- Added an opening story blurb to the website, between the village image and the contents list, to introduce the novel's premise and INTEGRAL themes before the prologue.
+- Clarified that the early lettuce surplus comes from only a handful of households, with most Shed members contributing in other ways; quantities remain small and irregular.
+- Corrected the bucket-growing timeline so the first lettuces do not appear within a week of sowing.
+- Added the early growing scale to the story bible and chapter guide.
 
 ## 2026-12-10
 - Revised the story's INTEGRAL thread so the five-system architecture is clearly pre-existing and is not presented as something invented by the villagers.
