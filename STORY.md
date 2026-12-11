@@ -111,6 +111,10 @@ village self-sufficient.
 - Outdoor beds and neighbouring growers provide crops such as early
   potatoes, beetroot, carrots and parsnips. The reserve stores roots in
   crates; the freezer is for blanched peas, beans and soft fruit.
+- The first lettuce surplus comes from a handful of households, not a
+  village-wide growing scheme. Most Shed members contribute in other ways;
+  only a few grow food, and surplus may be just four or five heads in a good
+  week or nothing at all.
 - Supply varies with the season, weather and what individual growers can
   spare. The spring gap, storage losses, labour and distribution remain
   practical constraints.
