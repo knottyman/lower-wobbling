@@ -484,12 +484,8 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 - Ch1: spring. Bucket → three lettuces → two eaten by slugs.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
-- Ch4: the gathering; greenhouse planned and built. Donal appears. Both
-  gauge modes demonstrated. The first r/cork thread (i2) appears two days
-  after the build.
-- Ch5: the Ledger explained; Hob declines; O'Leary's gutters and the first discussion about renting his lower field for a separate market garden; Gerard
-  reads the Ledger; Hob still declines. Wolesley sees the ownership
-  note on the chapel wall.
+- Ch4: the gathering; O'Leary's possible rental of his lower field is introduced, and the group agrees only to investigate a combined market garden and greenhouse project. Mrs Kavanagh's objection prevents any lease, building work or spending commitment until the costs and terms are known. Donal appears. Both gauge modes are demonstrated. The first r/cork thread (i2) appears two days after the greenhouse build.
+- Ch5: the Ledger explained; Hob declines; the household rounds lead to O'Leary's gutters being repaired. The lower-field proposal is already under investigation, not newly introduced. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note on the chapel wall.
 - Ch6: greenhouse finished March; first harvest May; storm "the first
   winter" (the book's timeline is loose here — the storm is the first
   *winter after* the build, i.e. ~18 months in). The second r/cork thread
@@ -518,8 +514,10 @@ Roughly two years, plus a prologue frame and an epilogue frame.
   HealyPass defending the Shed, Barry still suspicious, Mary signing off.
   Mabel: "You can only outlast them."
 
-Continuity anchors: the greenhouse is built *after* ch4 and produces by
-ch6. Hob signs in ch10, *after* declining in ch5. O'Driscoll supplies in
+Continuity anchors: the combined market-garden and greenhouse proposal is
+investigated in ch4, but O'Leary's field is not rented and no work begins
+until the later terms and suitability are agreed. The greenhouse is built
+*after* ch4 and produces by ch6. Hob signs in ch10, *after* declining in ch5. O'Driscoll supplies in
 ch8, *after* confrontation in ch3. Gerard gives things away in ch6, *after*
 hoarding in ch1–3, and talks to Hob in ch10. Donal starts training on the
 Ledger *after* ch6, not before. Aoife shares the contact role *after* i4,
