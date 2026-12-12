@@ -54,7 +54,7 @@ def main() -> int:
     parser.add_argument(
         "--include-appendix",
         action="store_true",
-        help="include the appendix in the main story total as well as listing it separately",
+        help="also print a combined story-and-appendix total",
     )
     args = parser.parse_args()
 
