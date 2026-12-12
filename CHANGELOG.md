@@ -1,3 +1,7 @@
+# Unreleased
+
+- Removed the implausible supermarket complaint from Chapters Three and Four. Introduced Old Man O'Leary as the possible owner and lessor of a separate lower field for a future market garden in Chapter Five; his letter opens negotiations but is explicitly not a lease or permission to begin work. Updated the story bible, chapter guide and generated website.
+
 # Changelog
 
 ## 2026-12-11
