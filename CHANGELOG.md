@@ -1,6 +1,7 @@
 # Unreleased
 
-- Removed the implausible supermarket complaint from Chapters Three and Four. Introduced Old Man O'Leary as the possible owner and lessor of a separate lower field for a future market garden in Chapter Five; his letter opens negotiations but is explicitly not a lease or permission to begin work. Updated the story bible, chapter guide and generated website.
+- Moved O'Leary's lower-field proposal from Chapter Five into Chapter Four and made it the proposed site for one combined market garden and greenhouse project. Reworked Mrs Kavanagh's objection so it prevents the co-op from committing to a lease, building work or spending before rent, suitability, drainage, insurance and responsibilities are assessed. Chapter Five now retains O'Leary's household visit and gutter repairs without reintroducing the land proposal. Updated the story bible, chapter guide and generated website.
+- Removed the implausible supermarket complaint from Chapters Three and Four; the early household growing remains small-scale and separate from the proposed market garden.
 
 # Changelog
 
