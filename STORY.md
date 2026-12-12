@@ -157,7 +157,7 @@ Do not turn this into a separate data-centre thriller or a speech about the futu
 | — | prologue | Prologue | Frame: viral misreading. Introduces Wolesley. |
 | 1 | the-lettuce | Chapter One | Inciting incident: lettuce, Mabel, Ines, the bucket. |
 | 2 | the-money | Chapter Two | Mrs Kavanagh; Odd Jobs co-op; the one-way valve. |
-| 3 | not-convinced | Chapter Three | McKenna, O'Driscoll; the supermarket letter. |
+| 3 | not-convinced | Chapter Three | McKenna, O'Driscoll; small-scale growing and the cost of shared tools. |
 | 4 | the-greenhouse | Chapter Four | The gathering, the Board, the Rota, the build. **Both gauge modes demonstrated here.** |
 | 5 | the-ledger | Chapter Five | The Ledger explained; Hob declines. |
 | 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument; the village hall storeroom becomes the food reserve. |
@@ -483,11 +483,11 @@ Roughly two years, plus a prologue frame and an epilogue frame.
   (the bank visits ~2 years after the account opened).
 - Ch1: spring. Bucket → three lettuces → two eaten by slugs.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
-- Ch3: McKenna's chiller; O'Driscoll confrontation; supermarket letter.
+- Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
 - Ch4: the gathering; greenhouse planned and built. Donal appears. Both
   gauge modes demonstrated. The first r/cork thread (i2) appears two days
   after the build.
-- Ch5: the Ledger explained; Hob declines; O'Leary's gutters; Gerard
+- Ch5: the Ledger explained; Hob declines; O'Leary's gutters and the first discussion about renting his lower field for a separate market garden; Gerard
   reads the Ledger; Hob still declines. Wolesley sees the ownership
   note on the chapel wall.
 - Ch6: greenhouse finished March; first harvest May; storm "the first
