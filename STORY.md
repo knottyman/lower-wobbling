@@ -307,7 +307,7 @@ and Piotr.
 **Donal** (Skibbereen, 19–20, sustainable agriculture student). The next
 generation and the second record-keeper. Appears in ch4; returns after
 ch6 to learn the Ledger from Ines; is referenced in ch10 and the epilogue
-as one of the two people who can bring the Ledger to the community hall. His
+as one of the two people who can bring the Ledger to Stella's. His
 function is structural, not ornamental — he is the answer to "what
 happens when Ines goes to college?"
 
