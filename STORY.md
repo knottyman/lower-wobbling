@@ -164,10 +164,10 @@ Do not turn this into a separate data-centre thriller or a speech about the futu
 | 3 | not-convinced | Chapter Three | McKenna, O'Driscoll; small-scale growing and the cost of shared tools. |
 | 4 | the-greenhouse | Chapter Four | The gathering, the Board, the Rota, the build. **Both gauge modes demonstrated here.** |
 | 5 | the-ledger | Chapter Five | The Ledger explained; Hob declines. |
-| 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument; the community hall storeroom becomes the food reserve. Later-frame Wolesley visit: the storm record shows what held and what changed. |
-| 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the community hall reserve. Later-frame Wolesley visit: the tool library makes ownership, lending and safety responsibilities visible. |
+| 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument; the parish storeroom, rented by Odd Jobs for storage only, becomes the food reserve. The main hall is booked separately for the one-off storm gathering. Later-frame Wolesley visit: the storm record shows what held and what changed. |
+| 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the rented reserve storeroom. Donal learns the Ledger at the Shed; the ladder accident concerns Sam's main shed roof. Later-frame Wolesley visit: the tool library makes ownership, lending and safety responsibilities visible. |
 | 8 | supply-chain | Chapter Eight | O'Driscoll becomes a supplier; the valve holds. |
-| 9 | the-reserve | Chapter Nine | The community hall reserve is reviewed; recurring work becomes visible and is organised. Wolesley's final visit shows the maintenance rota, backups and separate records being checked together. |
+| 9 | the-reserve | Chapter Nine | The rented storeroom reserve is reviewed; the group meets at Stella's after the stock check. Recurring work becomes visible and is organised. Wolesley's final visit shows the maintenance rota, backups and separate records being checked together. |
 | 10 | the-visitors | Chapter Ten | Scaling questions; a regional data-centre proposal raises questions about energy, water and jobs; Hob signs; Aoife stung. |
 | 11 | next-village | Chapter Eleven | Drumroe; delivery coordination; a brief concern about AI and the future of office work. |
 | 12 | delivery-note | Chapter Twelve | The private delivery note; scaling ≠ copying. |
@@ -519,7 +519,7 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
 - Ch4: the gathering; O'Leary's possible rental of his lower field is introduced, and the group agrees only to investigate a combined market garden and greenhouse project. Mrs Kavanagh's objection prevents any lease, building work or spending commitment until the costs and terms are known. The group prepares designs, costs and transport arrangements, but does not begin work on the field or order building materials. Donal appears. Both gauge modes are demonstrated. The first r/cork thread (i2) appears two days after the greenhouse build.
-- Ch5: the Ledger explained; Hob declines; O'Leary asks for help with his gutters on his own terms, and the repair is carried out without requiring him to join or be counted. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation, not newly introduced. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note on the community hall wall.
+- Ch5: the Ledger explained; Hob declines; O'Leary asks for help with his gutters on his own terms, and the repair is carried out without requiring him to join or be counted. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation, not newly introduced. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note at the rented reserve storeroom.
 - Ch6, "A Year in the Making": the greenhouse is finished in March, produces
   its first harvest in May and continues through the summer. Its first winter
   after that growing season brings the Atlantic storm. The storm record informs
