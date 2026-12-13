@@ -6,6 +6,8 @@
 - editorial/INTEGRAL_IN_STORY.md is the framework reference for INTEGRAL principles and their possible story applications. It does not override STORY.md or establish new canon.
 - editorial/BOARD_AND_GAUGE.md records the approved practical implementation of the Board and annoyance gauge; STORY.md remains the concise canon authority.
 - editorial/VOICE_AND_DIALOGUE_GUIDANCE.md records the agreed editorial direction for character knowledge, voice, dialogue rhythm and humour. Use it alongside STORY.md; it does not authorise changes to plot canon.
+- research/ contains the author-facing evidence library: background research, source links, practical constraints and confidence notes. Research informs plausibility but does not establish story canon.
+- companion/ contains reader-facing supplemental material. It should be accessible and engaging, and must remain consistent with the novel and the underlying research.
 - story/manifest.json defines reading order.
 - story/chapters/*.html and story/interludes/*.html are editable story source.
 - template.html contains website shell, CSS, JavaScript, title block and table of contents.
@@ -18,10 +20,12 @@
 4. Read only relevant headings in STORY.md; do not load the whole bible by default.
 5. Read the relevant parts of editorial/VOICE_AND_DIALOGUE_GUIDANCE.md when writing or revising character dialogue, character knowledge or humour.
 6. If the task touches the INTEGRAL framework, the five systems, technology, resource coordination or federation, read the relevant parts of editorial/INTEGRAL_IN_STORY.md as well.
-7. Read story/manifest.json to identify the target fragment and neighbours.
-8. Read the target chapter and only adjacent material needed for continuity.
-9. Do not read index.html for prose-editing tasks.
-10. Use AI_TASK_TEMPLATE.md as the starting prompt for a focused writing task.
+7. If a task depends on real-world technical, agricultural, economic, legal, environmental or historical plausibility, consult the relevant research note in research/ and verify important claims against its cited primary or authoritative sources. Do not load the whole research library by default.
+8. If asked to create or revise reader-facing supplemental content, consult the matching research note and companion guidance first.
+9. Read story/manifest.json to identify the target fragment and neighbours.
+10. Read the target chapter and only adjacent material needed for continuity.
+11. Do not read index.html for prose-editing tasks.
+12. Use AI_TASK_TEMPLATE.md as the starting prompt for a focused writing task.
 
 ## Editing rules
 - Work on one chapter or interlude per task unless asked otherwise.
@@ -36,6 +40,17 @@
 - Let people discover answers together. Do not make one character the automatic source of every solution.
 - No new exclamation marks in narration. Show the system in use; do not explain it at length.
 - When using INTEGRAL concepts, follow editorial/INTEGRAL_IN_STORY.md and distinguish the framework as described there from the village's partial, existing arrangements. Do not silently turn the Board into a complete CDS, the Notebook into a complete OAD library, or the Ledger into the full ITC model.
+
+## Research and companion rules
+- Keep three layers distinct: research (what reliable sources support), story canon (what happens in the novel), and reader companion (an accessible explanation for readers). Never let a research note silently change canon.
+- Research notes should identify the question, summarise findings in plain language, distinguish established facts from estimates or context-dependent advice, and include dated access/review notes where useful.
+- Prefer Irish sources and relevant local authorities for Irish conditions; use authoritative technical bodies, universities, peer-reviewed research and reputable specialist organisations where appropriate.
+- Link to original sources, not just search-result pages. Record the title, organisation, URL and the specific point supported. Do not invent citations or imply a source says more than it does.
+- Record uncertainty, regional variation, costs, labour, energy, materials, skills, seasonality and other practical limits where relevant. Avoid presenting an illustrative example as a universal rule.
+- Reader companion material should not reproduce long passages from sources. Explain in original language, cite or link to further reading, and avoid presenting the fictional village as proof that a proposal will work everywhere.
+- Do not publish private author notes, unresolved plot decisions or internal continuity discussions as reader-facing content unless the author explicitly approves.
+- When a research finding could affect a scene, explain the implication and propose a continuity change; do not edit the chapter without author agreement.
+- Research and companion work may be added without rebuilding index.html unless the website itself or generated story content is changed.
 
 ## Protected canon
 Do not alter without explicit author approval:
@@ -57,4 +72,4 @@ Do not run old tools/split.py or tools/reassemble.py; they belong to the previou
 - Run the build.
 - Check generated HTML contains all chapter section IDs.
 - Report changed files and continuity implications.
-- Add a concise CHANGELOG.md entry for substantive story changes.
+- Add a concise CHANGELOG.md entry for substantive story changes or meaningful project-structure changes.
