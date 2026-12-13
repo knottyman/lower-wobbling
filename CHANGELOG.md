@@ -63,3 +63,12 @@
 - Updated the generated index.html, story bible, chapter guide and continuity register to preserve the detail.
 
 - Chapter Four: introduce James O'Driscoll by name and make Mabel's welcome firm but hospitable; he accepts the offered chair rather than being told to sit down or leave.
+
+
+## 2026-12-13 — Greenhouse funding and materials
+
+- Added a short account of paid Odd Jobs work during the winter, including work in neighbouring villages, and clarified that these euro earnings—not Ledger credits—built the greenhouse fund.
+- Clarified that the Shed helped people develop practical skills and work alongside experienced people, without implying that everyone became a qualified tradesperson.
+- Explained that Odd Jobs ordered the greenhouse glass and other materials through O'Driscoll, paid his invoices from its co-operative bank account, and collected the glass from the next valley using Sam's and Gerard's trailers.
+- Kept Chapter Four's Monday preparations as planning and organisation only; no field work, orders or construction begin before the lease and O'Leary's separate written permission.
+- Regenerated the Chapter Six section in `index.html` from the canonical chapter source.
