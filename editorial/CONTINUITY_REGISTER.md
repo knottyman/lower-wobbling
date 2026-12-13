@@ -19,7 +19,10 @@ After a substantive story change, update only the affected entries and record th
 ### Established
 - The story is set in Ballywobble, a small West Cork village.
 - The practical starting point is Mabel's dissatisfaction with poor, expensive imported lettuce. A bucket experiment leads to raised beds, a shared Shed, a greenhouse and wider cooperative arrangements.
-- Ballywobble Odd Jobs is a registered, euro-facing cooperative. It invoices for outside work, pays taxes and buys goods/services the village cannot supply itself.
+- Ballywobble Odd Jobs is the registered, euro-facing cooperative. It invoices for outside work, receives and records payments, pays suppliers and outside costs, holds leases and owns assets bought in its name. It holds O'Leary's field lease and owns the greenhouse and freezer.
+- The Shed is the informal community workshop and volunteer network, not a second legal organisation. It organises repairs, tool-sharing, practical help and participation in projects; it does not hold the bank account or own assets simply because they are stored at the workshop.
+- The market garden and greenhouse are operated by Odd Jobs, with practical work and volunteer participation organised through the Shed. The village hall reserve is organised by the Shed; equipment and ongoing euro costs are handled by Odd Jobs.
+- Odd Jobs sells seed packets at cost price. Stella's may display and sell them as a convenient outlet, but café takings, seed-sale proceeds and voluntary contributions to the growing fund are recorded separately.
 - The Ledger records local contributions/access in credits. It is not money, cannot be exchanged for euros, and cannot be lent or transferred. Credits fade.
 - The Shed's arrangements grow voluntarily alongside the existing economy. The village has not abolished money or become a self-sufficient closed system.
 - The story should show the five INTEGRAL systems through practical use without becoming a manifesto or textbook. Ballywobble's current mechanisms are early/partial arrangements, not a completed INTEGRAL node.
