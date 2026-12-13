@@ -1,6 +1,6 @@
 # Unreleased
 
-- Removed the household rounds from Chapter Five. O'Leary now asks for gutter help himself and remains free not to join or be counted; the later feedback scene is a voluntary review by people already doing greenhouse work. Added a clear canon and agent-guidance principle that help and feedback must respect people's choice not to participate, and updated the chapter guide.
+- Added an author-facing research library and a separate reader-facing companion area. Established guidance in AGENTS.md and WORKFLOW.md so agents keep research evidence, fictional canon and public supplemental content distinct. Added an initial Irish winter-growing research note and a reader companion topic, with source links and practical limitations.
 - Clarified that Chapter Four's work is preparation and costing only: no field work or building-material orders begin before Odd Jobs has the lease and O'Leary's separate written permission. Chapter Six now makes clear that construction starts only after both are in place.
 - Clarified the relationship between the Shed and Ballywobble Odd Jobs throughout the story and reference documents: the Shed is the informal workshop and volunteer network; Odd Jobs is the registered co-operative that holds leases, owns project assets and handles euro transactions. Made clear that Odd Jobs operates the market garden and greenhouse with practical participation organised through the Shed. Added the seed-at-cost display and separate voluntary growing-fund jar at Stella's, corrected the gathering notice so tea is provided, and clarified ownership and payment responsibilities in Chapters Two, Four, Six, Eight and Nine. Updated the generated website.
 - Renamed Chapter Six to “A Year in the Making” and clarified that the storm arrives in the greenhouse's first winter after its first spring and summer. Updated the chapter guide, story timeline and generated website.
@@ -56,7 +56,6 @@
 - Added canon guidance on AI, data centres and shared infrastructure: useful technology does not remove physical constraints, and INTEGRAL's contribution is transparency, collaborative decision-making, resource coordination and feedback—not automatic answers.
 - Updated the chapter guide to preserve these story intentions.
 
-
 ## Gerard's salvaged windows
 
 - Clarified in Chapter Four that Mabel had asked Gerard to look for old windows from his sheds for the greenhouse project's potting area; his reply remains a cautious "I'm considering it."
@@ -65,7 +64,6 @@
 
 - Chapter Four: introduce James O'Driscoll by name and make Mabel's welcome firm but hospitable; he accepts the offered chair rather than being told to sit down or leave.
 
-
 ## 2026-12-13 — Greenhouse funding and materials
 
 - Added a short account of paid Odd Jobs work during the winter, including work in neighbouring villages, and clarified that these euro earnings—not Ledger credits—built the greenhouse fund.
@@ -73,6 +71,5 @@
 - Explained that Odd Jobs ordered the greenhouse glass and other materials through O'Driscoll, paid his invoices from its co-operative bank account, and collected the glass from the next valley using Sam's and Gerard's trailers.
 - Kept Chapter Four's Monday preparations as planning and organisation only; no field work, orders or construction begin before the lease and O'Leary's separate written permission.
 - Regenerated the Chapter Six section in `index.html` from the canonical chapter source.
-
 
 - Chapter Four: introduce O'Driscoll as "Mr O'Driscoll"; Mabel addresses him as James in the following dialogue.
