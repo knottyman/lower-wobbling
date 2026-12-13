@@ -267,13 +267,16 @@ asks the difference between an opinion and an objection, and Ines answers
 him plainly.
 
 **Mr Reginald Wolesley** (bank Risk Assessment Officer). The recurring frame observer.
-Earnest, not villainous. His visits recur through Chapters Five to Nine: he examines
-the Ledger, sees the storm record, inspects the tool library, questions O'Driscoll
-about the cooperative's effect on his shop, and finally examines the reserve's
-maintenance arrangements. Each visit reveals a different practical surprise; his
-understanding develops, but he remains an investigator rather than a convert. His
-report ends "It is a shed." Comic function: he is the reader who wants a system
-and finds one that isn't.
+Earnest, not villainous. A compliance enquiry follows the online claims about
+Ballywobble; because the bank holds the Odd Jobs account, he is sent to establish
+what the cooperative actually does and whether the claims have any bearing on the
+bank's responsibilities. The account itself is ordinary. His visits recur through
+Chapters Five to Nine: he examines the Ledger, sees the storm record, inspects the
+tool library, questions O'Driscoll about the cooperative's effect on his shop, and
+finally examines the reserve's maintenance arrangements. Each visit reveals a
+different practical surprise; his understanding develops, but he remains an
+investigator rather than a convert. His report ends "It is a shed." Comic function:
+he is the reader who wants a system and finds one that isn't.
 
 **Aoife** (34, marketing diploma she never used). The amplifier, then the
 stung one. Makes the flyer; becomes the only named contact; is named in an
@@ -485,7 +488,9 @@ be reflected in the prose, not just the interludes):
 Roughly two years, plus a prologue frame and an epilogue frame.
 
 - Prologue: one Tuesday evening, "two years" before the bank inspection
-  (the bank visits ~2 years after the account opened).
+  (the bank visits ~2 years after the account opened). The viral claims prompt a
+  compliance enquiry; Wolesley is sent because the bank holds the Odd Jobs account,
+  not because the account itself shows suspicious activity.
 - Ch1: spring. Bucket → three lettuces → two eaten by slugs.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
