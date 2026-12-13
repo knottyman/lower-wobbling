@@ -39,6 +39,7 @@
 - Keep character knowledge distinct. Mrs Kavanagh's expertise is accounting and small-business administration, not INTEGRAL. Ines knows more about the framework but is fallible and still learning how it works in practice.
 - Let people discover answers together. Do not make one character the automatic source of every solution.
 - Keep participation genuinely voluntary. Do not introduce routine household rounds, unsolicited welfare visits or checks on people who have not asked for help. Characters may offer help in conversation, but the other person must be free to decline; silence is not consent or evidence that everything is fine. Build feedback from voluntary reports, work people have chosen to do and reviews of outcomes.
+- Trust the reader with characters' reservations. Do not have every villager repeatedly announce that they are not joining, signing up or being counted. Let suspicion of collective activity emerge occasionally through a remark, hesitation or choice; do not make the Shed constantly defend itself. Hob's reluctance to put his name in the Ledger should remain quiet and understated, with his eventual decision in Chapter Ten preserved.
 - No new exclamation marks in narration. Show the system in use; do not explain it at length.
 - When using INTEGRAL concepts, follow editorial/INTEGRAL_IN_STORY.md and distinguish the framework as described there from the village's partial, existing arrangements. Do not silently turn the Board into a complete CDS, the Notebook into a complete OAD library, or the Ledger into the full ITC model.
 
@@ -74,3 +75,12 @@ Do not run old tools/split.py or tools/reassemble.py; they belong to the previou
 - Check generated HTML contains all chapter section IDs.
 - Report changed files and continuity implications.
 - Add a concise CHANGELOG.md entry for substantive story changes or meaningful project-structure changes.
+
+
+## Community spaces and hall use
+Keep the purposes of the village's spaces distinct:
+- The Shed is the workshop, tool library and place for practical work.
+- Stella's is the ordinary place for conversations, social gatherings and group discussions.
+- The community hall storeroom is rented by Odd Jobs from the parish and used for the food reserve only. The rent is paid in euros and must remain visible as an operating cost.
+- Renting the storeroom does not grant use of the main hall. Any larger event there needs a separate booking and payment; the storm gathering is a one-off, not a regular meeting pattern.
+Do not turn the community hall into a second headquarters. Routine meetings, Ledger learning and discussions belong at Stella's or the Shed; stock checks and reserve maintenance belong in the rented storeroom.

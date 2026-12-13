@@ -97,6 +97,13 @@ Do not simply make all dialogue longer. Choose the rhythm that fits the people
 and the moment. A conversation may start awkwardly, wander, become tense, or
 end without a satisfying verbal flourish.
 
+Trust the reader to understand a character's reservations from context. Avoid
+repeated declarations that someone is not joining, signing up or being counted;
+one well-placed hesitation or remark is usually enough. A general suspicion of
+collective activity can sit in the background without every character naming
+it. Hob's reluctance to put his name to the Ledger should be shown quietly,
+without turning him into a spokesman or giving him repeated speeches.
+
 ## Humour
 
 Keep the dry, warm, understated Irish humour. The aim is not to remove wit but
