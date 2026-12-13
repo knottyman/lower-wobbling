@@ -19,7 +19,10 @@ After a substantive story change, update only the affected entries and record th
 ### Established
 - The story is set in Ballywobble, a small West Cork village.
 - The practical starting point is Mabel's dissatisfaction with poor, expensive imported lettuce. A bucket experiment leads to raised beds, a shared Shed, a greenhouse and wider cooperative arrangements.
-- Ballywobble Odd Jobs is a registered, euro-facing cooperative. It invoices for outside work, pays taxes and buys goods/services the village cannot supply itself.
+- Ballywobble Odd Jobs is the registered, euro-facing cooperative. It invoices for outside work, receives and records payments, pays suppliers and outside costs, holds leases and owns assets bought in its name. It holds O'Leary's field lease and owns the greenhouse and freezer.
+- The Shed is the informal community workshop and volunteer network, not a second legal organisation. It organises repairs, tool-sharing, practical help and participation in projects; it does not hold the bank account or own assets simply because they are stored at the workshop.
+- The market garden and greenhouse are operated by Odd Jobs, with practical work and volunteer participation organised through the Shed. The village hall reserve is organised by the Shed; equipment and ongoing euro costs are handled by Odd Jobs.
+- Odd Jobs sells seed packets at cost price. Stella's may display and sell them as a convenient outlet, but café takings, seed-sale proceeds and voluntary contributions to the growing fund are recorded separately.
 - The Ledger records local contributions/access in credits. It is not money, cannot be exchanged for euros, and cannot be lent or transferred. Credits fade.
 - The Shed's arrangements grow voluntarily alongside the existing economy. The village has not abolished money or become a self-sufficient closed system.
 - The story should show the five INTEGRAL systems through practical use without becoming a manifesto or textbook. Ballywobble's current mechanisms are early/partial arrangements, not a completed INTEGRAL node.
@@ -66,7 +69,7 @@ The chapter 9 screenshot/thread about Aoife is embedded in chapter prose, not a 
 | Sam Watts | 42, mechanic, three children; practical, good at work, historically poor at charging enough | Reluctant helper becomes a dependable practical contributor; says not to promise what isn't available | Keep practical competence and limits; don't make him reject all systems/structure |
 | Hob / Robert Hobbs | Older fixer; says little; has seen debt damage families | Initially refuses to be counted in Ledger; later reads it carefully and signs in chapter 9 | Declines in ch5, remains declined through ch6, signs in ch9; never a spokesman |
 | Mrs Kavanagh | Retired accountant; red pen, paper-roll calculator, exacting | Maintains financial/accounting boundaries and rigorous records | Keep her precise, not merely obstructive; euro account separate from Ledger |
-| Gerard O'Callaghan | Retired agricultural contractor; three sheds; initially suspicious and anxious about reserves | Storm/reserve discussion changes his role; contributes materials and talks to Hob | His suspicion should remain understandable; he says he thought it was his idea |
+| Gerard O'Callaghan | Retired agricultural contractor; three sheds; initially suspicious and anxious about reserves | Offers two salvaged windows for the potting area; later contributes reserve materials and talks to Hob | The windows are a small contribution, not greenhouse glazing; proper glazing is bought through O'Driscoll. His suspicion should remain understandable; he says he thought it was his idea |
 | Mr O'Driscoll | Hardware shop owner, 26 years; threatened by Shed activity | From wary incumbent to supplier/adviser; still outside the membership | Never make him a member; his livelihood/mortgage concerns remain real |
 | Mr Reginald Wolesley | Bank Risk Assessment Officer; earnest, not villainous | Tries to classify the cooperative; report concludes "It is a shed." | Canonical name is Mr Reginald Wolesley throughout. |
 | Aoife | 34, marketing diploma; made flyer and became public contact | Stung by being treated as sole face; shares contact role with Piotr and Tunde | Contact responsibility is shared after ch9; she stays involved |
@@ -87,7 +90,7 @@ The chapter 9 screenshot/thread about Aoife is embedded in chapter prose, not a 
 | Ch1 | Lettuce complaint; Mabel and Ines start bucket garden; Sam and Hob help; first idea of recording contributions | Origin of the Shed and Ledger |
 | Ch2 | Mrs Kavanagh establishes euro-facing Odd Jobs and the one-way valve | Ordinary money and local credits remain separate |
 | Ch3 | McKenna fears competition; local business pressures surface; supermarket complaint introduced | Opposition has material reasons |
-| Ch4 | Greenhouse proposed; Board and gauge used; groups revise design; Notebook and Rota support build; Donal introduced | Early CDS/OAD/COS footholds; not full systems |
+| Ch4 | Greenhouse proposed; Board and gauge used; groups revise design; Gerard offers two salvaged windows for the potting area; Notebook and Rota support build; Donal introduced | Early CDS/OAD/COS footholds; not full systems |
 | Ch5 | Wolesley examines Ledger; ownership note shown; Hob refuses to sign; household rounds and O'Leary's gutters show needs/access | Hob's refusal is important and not a defect to erase |
 | Ch6 | First harvest; lettuce access value falls from 9 to 4 minutes; storm damages greenhouse/outdoor beds; reserve discussion; Gerard contributes stores/materials; practical feedback loop shown | Resilience becomes a live issue; storm experience informs future decisions |
 | Ch7 | Ladder fails; Shed buys replacement from O'Driscoll; Sam acknowledges impact on shop; O'Driscoll gives old oak shelves | Relationship is accommodation, not reconciliation |
@@ -148,3 +151,21 @@ For every meaningful story change:
 6. Record findings with exact chapter/scene anchors and classify them as deliberate open thread, possible omission, confirmed inconsistency, or insufficient evidence.
 7. Do not rewrite or resolve a finding without author approval.
 8. After source edits, rebuild `index.html` and verify the build; this register itself does not change story source, so no build is required.
+
+
+## 9. Greenhouse funding and materials (confirmed continuity)
+
+- Chapter Four's Monday is the start of preparation and coordination, not
+  physical work on O'Leary's field. The Rota, costing, site checks and
+  transport planning can proceed, but no orders or construction occur before
+  the lease and O'Leary's separate written permission.
+- Odd Jobs earns euro income through paid repair and maintenance work,
+  including the pub pump, McKenna's chiller and later jobs for neighbouring
+  farms and small businesses. Net funds after materials, insurance and
+  ordinary costs contribute to the greenhouse fund.
+- Ledger credits and volunteer hours are not greenhouse purchasing power.
+- After permissions, Odd Jobs orders the glass and other materials through
+  O'Driscoll and pays his invoices in euros from its bank account. O'Driscoll
+  sources the specialist glass from the next valley; Sam and Gerard collect
+  it on their trailers. Gerard's two salvaged windows remain limited to the
+  sheltered potting area, not the greenhouse's main glazing.

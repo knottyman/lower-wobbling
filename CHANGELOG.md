@@ -1,5 +1,9 @@
 # Unreleased
 
+- Clarified that Chapter Four's work is preparation and costing only: no field work or building-material orders begin before Odd Jobs has the lease and O'Leary's separate written permission. Chapter Six now makes clear that construction starts only after both are in place.
+- Clarified the relationship between the Shed and Ballywobble Odd Jobs throughout the story and reference documents: the Shed is the informal workshop and volunteer network; Odd Jobs is the registered co-operative that holds leases, owns project assets and handles euro transactions. Made clear that Odd Jobs operates the market garden and greenhouse with practical participation organised through the Shed. Added the seed-at-cost display and separate voluntary growing-fund jar at Stella's, corrected the gathering notice so tea is provided, and clarified ownership and payment responsibilities in Chapters Two, Four, Six, Eight and Nine. Updated the generated website.
+- Renamed Chapter Six to “A Year in the Making” and clarified that the storm arrives in the greenhouse's first winter after its first spring and summer. Updated the chapter guide, story timeline and generated website.
+
 - Clarified that Wolesley's investigation is triggered by the online claims and the bank's compliance enquiry, not suspicion about the ordinary Odd Jobs account. His remit is to understand the cooperative and assess whether the claims affect the bank's responsibilities; the later visits are part of that same enquiry.
 - Extended Wolesley's later-present investigation through Chapters Six, Seven and Nine, giving him distinct encounters with the greenhouse feedback record, the tool library's ownership and safety arrangements, and the reserve's maintenance system. Synced the generated page and updated the story guide and continuity notes.
 - Moved O'Leary's lower-field proposal from Chapter Five into Chapter Four and made it the proposed site for one combined market garden and greenhouse project. Reworked Mrs Kavanagh's objection so it prevents the co-op from committing to a lease, building work or spending before rent, suitability, drainage, insurance and responsibilities are assessed. Chapter Five now retains O'Leary's household visit and gutter repairs without reintroducing the land proposal. Updated the story bible, chapter guide and generated website.
@@ -50,3 +54,21 @@
 - Left the data-centre consultation open in the epilogue rather than resolving the debate.
 - Added canon guidance on AI, data centres and shared infrastructure: useful technology does not remove physical constraints, and INTEGRAL's contribution is transparency, collaborative decision-making, resource coordination and feedback—not automatic answers.
 - Updated the chapter guide to preserve these story intentions.
+
+
+## Gerard's salvaged windows
+
+- Clarified in Chapter Four that Mabel had asked Gerard to look for old windows from his sheds for the greenhouse project's potting area; his reply remains a cautious "I'm considering it."
+- In Chapter Six, Gerard supplies two sound timber windows, which Piotr fits into the sheltered potting area. They do not replace the proper greenhouse glazing, purchased separately through O'Driscoll.
+- Updated the generated index.html, story bible, chapter guide and continuity register to preserve the detail.
+
+- Chapter Four: introduce James O'Driscoll by name and make Mabel's welcome firm but hospitable; he accepts the offered chair rather than being told to sit down or leave.
+
+
+## 2026-12-13 — Greenhouse funding and materials
+
+- Added a short account of paid Odd Jobs work during the winter, including work in neighbouring villages, and clarified that these euro earnings—not Ledger credits—built the greenhouse fund.
+- Clarified that the Shed helped people develop practical skills and work alongside experienced people, without implying that everyone became a qualified tradesperson.
+- Explained that Odd Jobs ordered the greenhouse glass and other materials through O'Driscoll, paid his invoices from its co-operative bank account, and collected the glass from the next valley using Sam's and Gerard's trailers.
+- Kept Chapter Four's Monday preparations as planning and organisation only; no field work, orders or construction begin before the lease and O'Leary's separate written permission.
+- Regenerated the Chapter Six section in `index.html` from the canonical chapter source.

@@ -254,8 +254,11 @@ also writes the ownership note after the first r/cork thread. Her arc:
 none — she is a fixed point of rigour, and that is the joke.
 
 **Gerard O'Callaghan** (retired agricultural contractor; three sheds;
-hoarder). The fear. Arc: from suspicion → reserve argument → gives things
-away → talks Hob into signing. "He told everyone it had been his idea."
+hoarder). The fear. Arc: from suspicion → cautiously offers two salvaged
+windows for the greenhouse project's potting area → reserve argument →
+gives stores and materials away → talks Hob into signing. His old windows
+are a small contribution, not a substitute for the greenhouse glazing
+bought through O'Driscoll. "He told everyone it had been his idea."
 
 **Mr O'Driscoll** (hardware shop, 26 years). The threatened incumbent.
 Arc: from "you're giving things away" → supplier → advisor on glass
@@ -419,15 +422,32 @@ be reflected in the prose, not just the interludes):
 
 ## Key concepts (must stay consistent)
 
-- **The Shed** — the physical shed, and by extension the whole informal
-  institution. Capitalised.
+- **The Shed** — the physical workshop and, by extension, the informal
+  community group and network that gathers around it. It organises repairs,
+  tool-sharing, practical help and volunteer activity. It is not a registered
+  legal organisation, does not hold the bank account and does not own assets
+  merely because they are kept in the shed. Capitalised.
+- **The market garden and greenhouse** — a productive project operated by
+  Odd Jobs on O'Leary's leased field. Odd Jobs holds the lease and owns the
+  greenhouse and equipment bought for the project. The Shed organises
+  volunteers, practical work and shared skills; participation is not a
+  condition of access to food.
 - **The Ledger** — the time-credit book. Credits *fade*. They are *not*
   money. They cannot be exchanged for euros. "Not money. Thanks, with
   arithmetic." One-way valve (Mrs Kavanagh's rule): euros can buy things
   from outside; credits circulate only inside; the two never convert.
-- **Odd Jobs** (Ballywobble Odd Jobs) — the registered co-op that invoices
-  in euros, pays tax, and buys what the Shed can't make. This is the
-  *outside-facing* entity. Don't confuse it with the Ledger.
+- **Odd Jobs** (Ballywobble Odd Jobs) — the registered cooperative and
+  legal, euro-facing organisation. It receives and records payments, pays
+  suppliers and outside costs, holds contracts and leases, and owns assets
+  bought in its name. It holds O'Leary's field lease and the greenhouse; it
+  also buys seed packets and sells them at cost. The Shed supplies much of
+  the practical participation and volunteer work, but is not a second legal
+  entity. Don't confuse either organisation with the Ledger.
+  Paid work for households, farms and small businesses brings euros into the
+  co-operative account. Those receipts, supplier costs, insurance and project
+  spending are recorded separately from volunteer time and Ledger credits.
+  The greenhouse is funded from the remaining euro balance, not from hours
+  contributed to the Shed.
 - **The Board** — the digital board for proposals/objections, with the
   annoyance gauge. It is a joke that is also a real facilitation tool.
   Keep both. See the gauge rule below.
@@ -494,14 +514,15 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 - Ch1: spring. Bucket → three lettuces → two eaten by slugs.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
-- Ch4: the gathering; O'Leary's possible rental of his lower field is introduced, and the group agrees only to investigate a combined market garden and greenhouse project. Mrs Kavanagh's objection prevents any lease, building work or spending commitment until the costs and terms are known. Donal appears. Both gauge modes are demonstrated. The first r/cork thread (i2) appears two days after the greenhouse build.
+- Ch4: the gathering; O'Leary's possible rental of his lower field is introduced, and the group agrees only to investigate a combined market garden and greenhouse project. Mrs Kavanagh's objection prevents any lease, building work or spending commitment until the costs and terms are known. The group prepares designs, costs and transport arrangements, but does not begin work on the field or order building materials. Donal appears. Both gauge modes are demonstrated. The first r/cork thread (i2) appears two days after the greenhouse build.
 - Ch5: the Ledger explained; Hob declines; the household rounds lead to O'Leary's gutters being repaired. The lower-field proposal is already under investigation, not newly introduced. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note on the chapel wall.
-- Ch6: greenhouse finished March; first harvest May; storm "the first
-  winter" (the book's timeline is loose here — the storm is the first
-  *winter after* the build, i.e. ~18 months in). The second r/cork thread
-  (i3) appears the morning after the storm. Ines agrees to train Donal as
-  second record-keeper. In the later frame, Wolesley asks to see the
-  greenhouse and learns how the storm record informed changes.
+- Ch6, "A Year in the Making": the greenhouse is finished in March, produces
+  its first harvest in May and continues through the summer. Its first winter
+  after that growing season brings the Atlantic storm. The storm record informs
+  later design changes and review. The second r/cork thread (i3) appears the
+  morning after the storm. Ines agrees to train Donal as second record-keeper.
+  In the later frame, Wolesley asks to see the greenhouse and learns how the
+  storm record informed changes.
 - Ch7: O'Driscoll, the bolts, the shelves. In the later frame, Wolesley
   inspects the tool library and sees that shared access still needs clear
   ownership, lending records and safety checks.
@@ -533,7 +554,10 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 
 Continuity anchors: the combined market-garden and greenhouse proposal is
 investigated in ch4, but O'Leary's field is not rented and no work begins
-until the later terms and suitability are agreed. The greenhouse is built
+until the later terms and suitability are agreed. The lease is held by
+Ballywobble Odd Jobs, not by the Shed or an individual member. The greenhouse
+and project assets bought by the co-op belong to Odd Jobs; the Shed organises
+volunteer participation and practical work. The greenhouse is built
 *after* ch4 and produces by ch6. Hob signs in ch10, *after* declining in ch5. O'Driscoll supplies in
 ch8, *after* confrontation in ch3. Gerard gives things away in ch6, *after*
 hoarding in ch1–3, and talks to Hob in ch10. Donal starts training on the
