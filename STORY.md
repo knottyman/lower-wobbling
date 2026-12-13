@@ -79,7 +79,11 @@ recorded; outcomes are reviewed; and feedback may lead to a revised decision,
 design or work arrangement. Nodes can connect and federate through shared
 standards and cooperation without a central authority taking over. The
 framework is intended to grow voluntarily, beginning alongside the existing
-economy.
+economy. Participation in local help and feedback is voluntary too: people
+may raise a need, offer information or take part in a review, but the group
+does not conduct routine household rounds or treat silence as consent.
+People who choose not to participate are not a problem for the system to
+correct.
 
 Social and cultural life belongs within this cycle too; it is not a sixth
 system or a luxury to be considered only after practical needs are met.
@@ -515,7 +519,7 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
 - Ch4: the gathering; O'Leary's possible rental of his lower field is introduced, and the group agrees only to investigate a combined market garden and greenhouse project. Mrs Kavanagh's objection prevents any lease, building work or spending commitment until the costs and terms are known. The group prepares designs, costs and transport arrangements, but does not begin work on the field or order building materials. Donal appears. Both gauge modes are demonstrated. The first r/cork thread (i2) appears two days after the greenhouse build.
-- Ch5: the Ledger explained; Hob declines; the household rounds lead to O'Leary's gutters being repaired. The lower-field proposal is already under investigation, not newly introduced. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note on the chapel wall.
+- Ch5: the Ledger explained; Hob declines; O'Leary asks for help with his gutters on his own terms, and the repair is carried out without requiring him to join or be counted. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation, not newly introduced. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note on the chapel wall.
 - Ch6, "A Year in the Making": the greenhouse is finished in March, produces
   its first harvest in May and continues through the summer. Its first winter
   after that growing season brings the Atlantic storm. The storm record informs
