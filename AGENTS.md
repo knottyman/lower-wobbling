@@ -34,6 +34,7 @@
 - Vary dialogue rhythm. Short, witty exchanges are useful but should not dominate every conversation; let dialogue breathe when characters need to explain, hesitate, disagree or think something through.
 - Keep character knowledge distinct. Mrs Kavanagh's expertise is accounting and small-business administration, not INTEGRAL. Ines knows more about the framework but is fallible and still learning how it works in practice.
 - Let people discover answers together. Do not make one character the automatic source of every solution.
+- Keep participation genuinely voluntary. Do not introduce routine household rounds, unsolicited welfare visits or checks on people who have not asked for help. Characters may offer help in conversation, but the other person must be free to decline; silence is not consent or evidence that everything is fine. Build feedback from voluntary reports, work people have chosen to do and reviews of outcomes.
 - No new exclamation marks in narration. Show the system in use; do not explain it at length.
 - When using INTEGRAL concepts, follow editorial/INTEGRAL_IN_STORY.md and distinguish the framework as described there from the village's partial, existing arrangements. Do not silently turn the Board into a complete CDS, the Notebook into a complete OAD library, or the Ledger into the full ITC model.
 
