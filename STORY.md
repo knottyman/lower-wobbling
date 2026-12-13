@@ -419,15 +419,27 @@ be reflected in the prose, not just the interludes):
 
 ## Key concepts (must stay consistent)
 
-- **The Shed** — the physical shed, and by extension the whole informal
-  institution. Capitalised.
+- **The Shed** — the physical workshop and, by extension, the informal
+  community group and network that gathers around it. It organises repairs,
+  tool-sharing, practical help and volunteer activity. It is not a registered
+  legal organisation, does not hold the bank account and does not own assets
+  merely because they are kept in the shed. Capitalised.
+- **The market garden and greenhouse** — a productive project operated by
+  Odd Jobs on O'Leary's leased field. Odd Jobs holds the lease and owns the
+  greenhouse and equipment bought for the project. The Shed organises
+  volunteers, practical work and shared skills; participation is not a
+  condition of access to food.
 - **The Ledger** — the time-credit book. Credits *fade*. They are *not*
   money. They cannot be exchanged for euros. "Not money. Thanks, with
   arithmetic." One-way valve (Mrs Kavanagh's rule): euros can buy things
   from outside; credits circulate only inside; the two never convert.
-- **Odd Jobs** (Ballywobble Odd Jobs) — the registered co-op that invoices
-  in euros, pays tax, and buys what the Shed can't make. This is the
-  *outside-facing* entity. Don't confuse it with the Ledger.
+- **Odd Jobs** (Ballywobble Odd Jobs) — the registered cooperative and
+  legal, euro-facing organisation. It receives and records payments, pays
+  suppliers and outside costs, holds contracts and leases, and owns assets
+  bought in its name. It holds O'Leary's field lease and the greenhouse; it
+  also buys seed packets and sells them at cost. The Shed supplies much of
+  the practical participation and volunteer work, but is not a second legal
+  entity. Don't confuse either organisation with the Ledger.
 - **The Board** — the digital board for proposals/objections, with the
   annoyance gauge. It is a joke that is also a real facilitation tool.
   Keep both. See the gauge rule below.
@@ -534,7 +546,10 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 
 Continuity anchors: the combined market-garden and greenhouse proposal is
 investigated in ch4, but O'Leary's field is not rented and no work begins
-until the later terms and suitability are agreed. The greenhouse is built
+until the later terms and suitability are agreed. The lease is held by
+Ballywobble Odd Jobs, not by the Shed or an individual member. The greenhouse
+and project assets bought by the co-op belong to Odd Jobs; the Shed organises
+volunteer participation and practical work. The greenhouse is built
 *after* ch4 and produces by ch6. Hob signs in ch10, *after* declining in ch5. O'Driscoll supplies in
 ch8, *after* confrontation in ch3. Gerard gives things away in ch6, *after*
 hoarding in ch1–3, and talks to Hob in ch10. Donal starts training on the
