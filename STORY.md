@@ -496,12 +496,13 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
 - Ch4: the gathering; O'Leary's possible rental of his lower field is introduced, and the group agrees only to investigate a combined market garden and greenhouse project. Mrs Kavanagh's objection prevents any lease, building work or spending commitment until the costs and terms are known. Donal appears. Both gauge modes are demonstrated. The first r/cork thread (i2) appears two days after the greenhouse build.
 - Ch5: the Ledger explained; Hob declines; the household rounds lead to O'Leary's gutters being repaired. The lower-field proposal is already under investigation, not newly introduced. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note on the chapel wall.
-- Ch6: greenhouse finished March; first harvest May; storm "the first
-  winter" (the book's timeline is loose here — the storm is the first
-  *winter after* the build, i.e. ~18 months in). The second r/cork thread
-  (i3) appears the morning after the storm. Ines agrees to train Donal as
-  second record-keeper. In the later frame, Wolesley asks to see the
-  greenhouse and learns how the storm record informed changes.
+- Ch6, "A Year in the Making": the greenhouse is finished in March, produces
+  its first harvest in May and continues through the summer. Its first winter
+  after that growing season brings the Atlantic storm. The storm record informs
+  later design changes and review. The second r/cork thread (i3) appears the
+  morning after the storm. Ines agrees to train Donal as second record-keeper.
+  In the later frame, Wolesley asks to see the greenhouse and learns how the
+  storm record informed changes.
 - Ch7: O'Driscoll, the bolts, the shelves. In the later frame, Wolesley
   inspects the tool library and sees that shared access still needs clear
   ownership, lending records and safety checks.
