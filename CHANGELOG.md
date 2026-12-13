@@ -1,5 +1,7 @@
 # Unreleased
 
+- Renamed Chapter Six to “A Year in the Making” and clarified that the storm arrives in the greenhouse's first winter after its first spring and summer. Updated the chapter guide, story timeline and generated website.
+
 - Clarified that Wolesley's investigation is triggered by the online claims and the bank's compliance enquiry, not suspicion about the ordinary Odd Jobs account. His remit is to understand the cooperative and assess whether the claims affect the bank's responsibilities; the later visits are part of that same enquiry.
 - Extended Wolesley's later-present investigation through Chapters Six, Seven and Nine, giving him distinct encounters with the greenhouse feedback record, the tool library's ownership and safety arrangements, and the reserve's maintenance system. Synced the generated page and updated the story guide and continuity notes.
 - Moved O'Leary's lower-field proposal from Chapter Five into Chapter Four and made it the proposed site for one combined market garden and greenhouse project. Reworked Mrs Kavanagh's objection so it prevents the co-op from committing to a lease, building work or spending before rent, suitability, drainage, insurance and responsibilities are assessed. Chapter Five now retains O'Leary's household visit and gutter repairs without reintroducing the land proposal. Updated the story bible, chapter guide and generated website.
