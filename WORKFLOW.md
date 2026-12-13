@@ -18,7 +18,13 @@ It records how we work; it does not replace the story canon.
    community technology, resource coordination or federation, also read the
    relevant parts of editorial/INTEGRAL_IN_STORY.md. It is a framework
    reference, not a replacement for story canon.
-7. Ask the author what they want to work on if the next task is not explicit.
+7. When factual plausibility matters, consult the relevant file in research/.
+   Treat it as an evidence guide, not as canon; check its cited sources when a
+   claim is important, contested or likely to have changed.
+8. When developing reader-facing supplemental material, consult
+   companion/README.md and the matching research note. Keep the reader
+   explanation separate from internal author research.
+9. Ask the author what they want to work on if the next task is not explicit.
    Do not assume an old suggestion has been approved.
 
 ## 2. How we collaborate
@@ -69,7 +75,52 @@ Use AI_TASK_TEMPLATE.md when preparing a focused prompt for another agent.
 - Do not invent a character's history, motivation or decision when canon is
   unclear. Flag the gap and ask.
 
-## 4. Keep AI context and cost under control
+## 4. Research and reader companion
+
+The repository now has two complementary resources alongside the novel:
+
+- research/ is the internal research library for the author and agents. It records
+  real-world evidence, practical constraints, source links, uncertainty and
+  possible implications for Ballywobble.
+- companion/ is the reader-facing companion. It explains selected ideas and
+  practical subjects in accessible language, with links for readers who want
+  to investigate further.
+
+Keep the layers separate:
+
+1. Research describes what reliable sources support, including limits and
+   uncertainty.
+2. STORY.md and the chapter files establish what is true in the fictional
+   village. Research does not automatically change the story.
+3. Companion material explains relevant subjects to readers in original
+   language. It is not a chapter summary, an ideological argument or proof
+   that the village's arrangements can be copied unchanged elsewhere.
+
+For new research:
+- Start with a specific question connected to a story detail or a reader topic.
+- Prefer Irish sources for Irish growing, law, policy, climate and local
+  conditions; use authoritative technical sources where relevant.
+- Record source title, organisation, direct URL and what it supports.
+- Separate verified facts from estimates, context-dependent advice and open
+  questions.
+- Note practical constraints: money, labour, skills, energy, materials,
+  ownership, maintenance, seasonality and risk, as relevant.
+- Do not copy substantial source text. Summarise in your own words.
+
+For new companion content:
+- Start from a reviewed research note and check consistency with current canon.
+- Explain the subject for a curious general reader without assuming specialist
+  knowledge.
+- Include what works, what does not, and what depends on local circumstances.
+- Link to reliable further reading.
+- Do not expose private author notes or unresolved story decisions without
+  the author's approval.
+
+Do not create a companion article for every research note automatically. Add
+reader content when it genuinely enriches the book or helps readers explore a
+subject they may be curious about.
+
+## 5. Keep AI context and cost under control
 
 - Never load the whole website or every chapter for an ordinary edit.
 - Use CHAPTER_GUIDE.md for navigation, not as a substitute for canon.
@@ -80,15 +131,18 @@ Use AI_TASK_TEMPLATE.md when preparing a focused prompt for another agent.
   early village arrangement equivalent to a complete INTEGRAL system.
 - Read only relevant STORY.md headings and the target fragment.
 - Read neighbouring chapters only when needed to check a hand-off or callback.
+- Read only the relevant research and companion files for the current task.
 - Ask for an outline or critique before asking for a full new scene.
 - Return summaries and diffs, not full copies of unchanged files.
 - If a task genuinely needs a wider read, explain why before doing it.
 
-## 5. Repository rules
+## 6. Repository rules
 
 - Canon: STORY.md.
 - Chapter summaries/navigation: CHAPTER_GUIDE.md.
 - Character voice and dialogue guidance: editorial/VOICE_AND_DIALOGUE_GUIDANCE.md.
+- Research library: research/.
+- Reader companion: companion/.
 - Ordered source fragments: story/manifest.json.
 - Editable prose: story/chapters/, story/interludes/ and story/structure/.
 - Website shell: template.html.
@@ -97,7 +151,7 @@ Use AI_TASK_TEMPLATE.md when preparing a focused prompt for another agent.
 - Do not use the legacy tools/split.py or tools/reassemble.py workflow.
 - Keep each pull request focused and describe exactly what changed.
 
-## 6. Session handover
+## 7. Session handover
 
 At the end of a substantial session, give the author a short handover containing:
 - What was decided.
@@ -109,7 +163,7 @@ At the end of a substantial session, give the author a short handover containing
 Update this file only when the agreed working process changes. Put story facts
 and plot decisions in STORY.md, not here.
 
-## 7. Current starting point
+## 8. Current starting point
 
 The chapter-based source, chapter guide and AI task template are in main.
 The current editorial framework reference is editorial/INTEGRAL_IN_STORY.md;
@@ -119,7 +173,7 @@ full technical paper or the story canon. The character-voice reference is
 editorial/VOICE_AND_DIALOGUE_GUIDANCE.md. Existing continuity review questions
 remain review questions, not approved edits.
 
-## 8. Multi-agent synchronisation
+## 9. Multi-agent synchronisation
 
 GitHub main is the source of truth for the shared story. A local checkout,
 an agent's workspace and a downloaded ZIP are only copies; they may be behind.
