@@ -164,10 +164,10 @@ Do not turn this into a separate data-centre thriller or a speech about the futu
 | 3 | not-convinced | Chapter Three | McKenna, O'Driscoll; small-scale growing and the cost of shared tools. |
 | 4 | the-greenhouse | Chapter Four | The gathering, the Board, the Rota, the build. **Both gauge modes demonstrated here.** |
 | 5 | the-ledger | Chapter Five | The Ledger explained; Hob declines. |
-| 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument; the village hall storeroom becomes the food reserve. Later-frame Wolesley visit: the storm record shows what held and what changed. |
-| 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the village hall reserve. Later-frame Wolesley visit: the tool library makes ownership, lending and safety responsibilities visible. |
+| 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument; the community hall storeroom becomes the food reserve. Later-frame Wolesley visit: the storm record shows what held and what changed. |
+| 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the community hall reserve. Later-frame Wolesley visit: the tool library makes ownership, lending and safety responsibilities visible. |
 | 8 | supply-chain | Chapter Eight | O'Driscoll becomes a supplier; the valve holds. |
-| 9 | the-reserve | Chapter Nine | The village hall reserve is reviewed; recurring work becomes visible and is organised. Wolesley's final visit shows the maintenance rota, backups and separate records being checked together. |
+| 9 | the-reserve | Chapter Nine | The community hall reserve is reviewed; recurring work becomes visible and is organised. Wolesley's final visit shows the maintenance rota, backups and separate records being checked together. |
 | 10 | the-visitors | Chapter Ten | Scaling questions; a regional data-centre proposal raises questions about energy, water and jobs; Hob signs; Aoife stung. |
 | 11 | next-village | Chapter Eleven | Drumroe; delivery coordination; a brief concern about AI and the future of office work. |
 | 12 | delivery-note | Chapter Twelve | The private delivery note; scaling ≠ copying. |
@@ -535,7 +535,7 @@ Roughly two years, plus a prologue frame and an epilogue frame.
   business; O'Driscoll explains that the cooperative is also a customer.
   The one-off expert appears in a thread around here (referenced only; not
   a full interlude).
-- Ch9: the village hall reserve has been operating for a while. The freezer
+- Ch9: the community hall reserve has been operating for a while. The freezer
   and roots are in use; the review exposes recurring work that had been
   carried informally by Gerard. The group adds named responsibility,
   backup and training to the Rota, and records the local design changes.
