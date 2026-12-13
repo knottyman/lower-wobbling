@@ -151,3 +151,21 @@ For every meaningful story change:
 6. Record findings with exact chapter/scene anchors and classify them as deliberate open thread, possible omission, confirmed inconsistency, or insufficient evidence.
 7. Do not rewrite or resolve a finding without author approval.
 8. After source edits, rebuild `index.html` and verify the build; this register itself does not change story source, so no build is required.
+
+
+## 9. Greenhouse funding and materials (confirmed continuity)
+
+- Chapter Four's Monday is the start of preparation and coordination, not
+  physical work on O'Leary's field. The Rota, costing, site checks and
+  transport planning can proceed, but no orders or construction occur before
+  the lease and O'Leary's separate written permission.
+- Odd Jobs earns euro income through paid repair and maintenance work,
+  including the pub pump, McKenna's chiller and later jobs for neighbouring
+  farms and small businesses. Net funds after materials, insurance and
+  ordinary costs contribute to the greenhouse fund.
+- Ledger credits and volunteer hours are not greenhouse purchasing power.
+- After permissions, Odd Jobs orders the glass and other materials through
+  O'Driscoll and pays his invoices in euros from its bank account. O'Driscoll
+  sources the specialist glass from the next valley; Sam and Gerard collect
+  it on their trailers. Gerard's two salvaged windows remain limited to the
+  sheltered potting area, not the greenhouse's main glazing.
