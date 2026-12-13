@@ -254,8 +254,11 @@ also writes the ownership note after the first r/cork thread. Her arc:
 none — she is a fixed point of rigour, and that is the joke.
 
 **Gerard O'Callaghan** (retired agricultural contractor; three sheds;
-hoarder). The fear. Arc: from suspicion → reserve argument → gives things
-away → talks Hob into signing. "He told everyone it had been his idea."
+hoarder). The fear. Arc: from suspicion → cautiously offers two salvaged
+windows for the greenhouse project's potting area → reserve argument →
+gives stores and materials away → talks Hob into signing. His old windows
+are a small contribution, not a substitute for the greenhouse glazing
+bought through O'Driscoll. "He told everyone it had been his idea."
 
 **Mr O'Driscoll** (hardware shop, 26 years). The threatened incumbent.
 Arc: from "you're giving things away" → supplier → advisor on glass
