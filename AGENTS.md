@@ -63,8 +63,10 @@ Do not alter without explicit author approval:
 - Open threads and unresolved decisions recorded in STORY.md.
 
 ## Build and verification
-After editing story content, run: python3 tools/build.py
-This rebuilds index.html from template.html and the ordered fragments.
+After every change to story source, run: python3 tools/build.py
+This rebuilds index.html from template.html and the ordered fragments. This applies to every PR update, not just the first commit: if a story file changes in a later revision, regenerate index.html again and include the regenerated output in that same PR. Never leave the website output behind the chapter sources.
+
+Before marking a PR ready for review, verify that index.html contains the latest changed prose and that the generated chapter sections are complete.
 For prose-only tasks, do not modify the template, CSS or JavaScript.
 For website tasks, edit template.html, then rebuild.
 Do not run old tools/split.py or tools/reassemble.py; they belong to the previous lossy Markdown workflow.
