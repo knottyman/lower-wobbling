@@ -1,5 +1,6 @@
 # Unreleased
 
+- Clarified the relationship between the Shed and Ballywobble Odd Jobs throughout the story and reference documents: the Shed is the informal workshop and volunteer network; Odd Jobs is the registered co-operative that holds leases, owns project assets and handles euro transactions. Made clear that Odd Jobs operates the market garden and greenhouse with practical participation organised through the Shed. Added the seed-at-cost display and separate voluntary growing-fund jar at Stella's, corrected the gathering notice so tea is provided, and clarified ownership and payment responsibilities in Chapters Two, Four, Six, Eight and Nine. Updated the generated website.
 - Renamed Chapter Six to “A Year in the Making” and clarified that the storm arrives in the greenhouse's first winter after its first spring and summer. Updated the chapter guide, story timeline and generated website.
 
 - Clarified that Wolesley's investigation is triggered by the online claims and the bank's compliance enquiry, not suspicion about the ordinary Odd Jobs account. His remit is to understand the cooperative and assess whether the claims affect the bank's responsibilities; the later visits are part of that same enquiry.
