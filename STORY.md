@@ -535,7 +535,7 @@ Roughly two years, plus a prologue frame and an epilogue frame.
   business; O'Driscoll explains that the cooperative is also a customer.
   The one-off expert appears in a thread around here (referenced only; not
   a full interlude).
-- Ch9: the community hall reserve has been operating for a while. The freezer
+- Ch9: the rented parish storeroom reserve has been operating for a while. The freezer
   and roots are in use; the review exposes recurring work that had been
   carried informally by Gerard. The group adds named responsibility,
   backup and training to the Rota, and records the local design changes.
