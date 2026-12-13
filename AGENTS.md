@@ -74,3 +74,12 @@ Do not run old tools/split.py or tools/reassemble.py; they belong to the previou
 - Check generated HTML contains all chapter section IDs.
 - Report changed files and continuity implications.
 - Add a concise CHANGELOG.md entry for substantive story changes or meaningful project-structure changes.
+
+
+## Community spaces and hall use
+Keep the purposes of the village's spaces distinct:
+- The Shed is the workshop, tool library and place for practical work.
+- Stella's is the ordinary place for conversations, social gatherings and group discussions.
+- The community hall storeroom is rented by Odd Jobs from the parish and used for the food reserve only. The rent is paid in euros and must remain visible as an operating cost.
+- Renting the storeroom does not grant use of the main hall. Any larger event there needs a separate booking and payment; the storm gathering is a one-off, not a regular meeting pattern.
+Do not turn the community hall into a second headquarters. Routine meetings, Ledger learning and discussions belong at Stella's or the Shed; stock checks and reserve maintenance belong in the rented storeroom.
