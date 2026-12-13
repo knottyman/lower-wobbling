@@ -160,10 +160,10 @@ Do not turn this into a separate data-centre thriller or a speech about the futu
 | 3 | not-convinced | Chapter Three | McKenna, O'Driscoll; small-scale growing and the cost of shared tools. |
 | 4 | the-greenhouse | Chapter Four | The gathering, the Board, the Rota, the build. **Both gauge modes demonstrated here.** |
 | 5 | the-ledger | Chapter Five | The Ledger explained; Hob declines. |
-| 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument; the village hall storeroom becomes the food reserve. |
-| 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the village hall reserve. |
+| 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument; the village hall storeroom becomes the food reserve. Later-frame Wolesley visit: the storm record shows what held and what changed. |
+| 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the village hall reserve. Later-frame Wolesley visit: the tool library makes ownership, lending and safety responsibilities visible. |
 | 8 | supply-chain | Chapter Eight | O'Driscoll becomes a supplier; the valve holds. |
-| 9 | the-reserve | Chapter Nine | The village hall reserve is reviewed; recurring work becomes visible and is organised. |
+| 9 | the-reserve | Chapter Nine | The village hall reserve is reviewed; recurring work becomes visible and is organised. Wolesley's final visit shows the maintenance rota, backups and separate records being checked together. |
 | 10 | the-visitors | Chapter Ten | Scaling questions; a regional data-centre proposal raises questions about energy, water and jobs; Hob signs; Aoife stung. |
 | 11 | next-village | Chapter Eleven | Drumroe; delivery coordination; a brief concern about AI and the future of office work. |
 | 12 | delivery-note | Chapter Twelve | The private delivery note; scaling ≠ copying. |
@@ -266,8 +266,16 @@ by which the consent mode of the gauge is taught to the reader (ch4): he
 asks the difference between an opinion and an objection, and Ines answers
 him plainly.
 
-**Mr Reginald Wolesley** (bank Risk Assessment Officer). The frame.
-Earnest, not villainous. His report ends "It is a shed." Comic function:
+**Mr Reginald Wolesley** (bank Risk Assessment Officer). The recurring frame observer.
+Earnest, not villainous. A compliance enquiry follows the online claims about
+Ballywobble; because the bank holds the Odd Jobs account, he is sent to establish
+what the cooperative actually does and whether the claims have any bearing on the
+bank's responsibilities. The account itself is ordinary. His visits recur through
+Chapters Five to Nine: he examines the Ledger, sees the storm record, inspects the
+tool library, questions O'Driscoll about the cooperative's effect on his shop, and
+finally examines the reserve's maintenance arrangements. Each visit reveals a
+different practical surprise; his understanding develops, but he remains an
+investigator rather than a convert. His report ends "It is a shed." Comic function:
 he is the reader who wants a system and finds one that isn't.
 
 **Aoife** (34, marketing diploma she never used). The amplifier, then the
@@ -480,7 +488,9 @@ be reflected in the prose, not just the interludes):
 Roughly two years, plus a prologue frame and an epilogue frame.
 
 - Prologue: one Tuesday evening, "two years" before the bank inspection
-  (the bank visits ~2 years after the account opened).
+  (the bank visits ~2 years after the account opened). The viral claims prompt a
+  compliance enquiry; Wolesley is sent because the bank holds the Odd Jobs account,
+  not because the account itself shows suspicious activity.
 - Ch1: spring. Bucket → three lettuces → two eaten by slugs.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
@@ -490,15 +500,22 @@ Roughly two years, plus a prologue frame and an epilogue frame.
   winter" (the book's timeline is loose here — the storm is the first
   *winter after* the build, i.e. ~18 months in). The second r/cork thread
   (i3) appears the morning after the storm. Ines agrees to train Donal as
-  second record-keeper.
-- Ch7: O'Driscoll, the bolts, the shelves.
+  second record-keeper. In the later frame, Wolesley asks to see the
+  greenhouse and learns how the storm record informed changes.
+- Ch7: O'Driscoll, the bolts, the shelves. In the later frame, Wolesley
+  inspects the tool library and sees that shared access still needs clear
+  ownership, lending records and safety checks.
 - Ch8: O'Driscoll becomes the most reliable supplier. "Best quarter in
-  five years." The one-off expert appears in a thread around here
-  (referenced only; not a full interlude).
+  five years." Wolesley questions him about the effect of the Shed on his
+  business; O'Driscoll explains that the cooperative is also a customer.
+  The one-off expert appears in a thread around here (referenced only; not
+  a full interlude).
 - Ch9: the village hall reserve has been operating for a while. The freezer
   and roots are in use; the review exposes recurring work that had been
   carried informally by Gerard. The group adds named responsibility,
   backup and training to the Rota, and records the local design changes.
+  Wolesley's final visit examines how stock, work and maintenance records
+  are checked against the actual reserve before he files his report.
 - Interlude i5: Mabel turns 72. Her birthday dinner at Stella's is paid for
   collectively by those attending; Stella's receives its full agreed price.
   A later discussion considers a modest, visible allowance for shared
