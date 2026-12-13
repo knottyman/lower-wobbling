@@ -72,3 +72,6 @@
 - Explained that Odd Jobs ordered the greenhouse glass and other materials through O'Driscoll, paid his invoices from its co-operative bank account, and collected the glass from the next valley using Sam's and Gerard's trailers.
 - Kept Chapter Four's Monday preparations as planning and organisation only; no field work, orders or construction begin before the lease and O'Leary's separate written permission.
 - Regenerated the Chapter Six section in `index.html` from the canonical chapter source.
+
+
+- Chapter Four: change James O'Driscoll's introductory reference to "Mr O'Driscoll"; Mabel still addresses him as James in the following dialogue.
