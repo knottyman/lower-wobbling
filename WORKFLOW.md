@@ -147,7 +147,9 @@ subject they may be curious about.
 - Editable prose: story/chapters/, story/interludes/ and story/structure/.
 - Website shell: template.html.
 - Generated website: index.html — never edit it directly.
-- After source edits, run python3 tools/build.py and verify the output.
+- After every story-source edit, run python3 tools/build.py and verify the output.
+- Repeat the build after every subsequent PR update that changes story source; each PR revision must include the matching regenerated index.html. Do not leave index.html stale while a PR is being reviewed.
+- Check that the generated index.html includes the latest revised prose and that story validation passes before asking the author to review.
 - Do not use the legacy tools/split.py or tools/reassemble.py workflow.
 - Keep each pull request focused and describe exactly what changed.
 
