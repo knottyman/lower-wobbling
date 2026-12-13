@@ -61,3 +61,5 @@
 - Clarified in Chapter Four that Mabel had asked Gerard to look for old windows from his sheds for the greenhouse project's potting area; his reply remains a cautious "I'm considering it."
 - In Chapter Six, Gerard supplies two sound timber windows, which Piotr fits into the sheltered potting area. They do not replace the proper greenhouse glazing, purchased separately through O'Driscoll.
 - Updated the generated index.html, story bible, chapter guide and continuity register to preserve the detail.
+
+- Chapter Four: introduce James O'Driscoll by name and make Mabel's welcome firm but hospitable; he accepts the offered chair rather than being told to sit down or leave.
