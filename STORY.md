@@ -407,7 +407,7 @@ once per two chapters.
 be reflected in the prose, not just the interludes):
 
 1. After i2 ("who owns the greenhouse?"): Mrs Kavanagh writes a
-   one-page ownership note, pinned in the community hall. It says the greenhouse
+   one-page ownership note, pinned in the rented reserve storeroom. It says the greenhouse
    is held by Odd Jobs, that it can't be sold without a general meeting,
    and that any member can inspect the accounts. It is boring, and that
    is the point. (Referenced in ch5.)
