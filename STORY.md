@@ -307,7 +307,7 @@ and Piotr.
 **Donal** (Skibbereen, 19–20, sustainable agriculture student). The next
 generation and the second record-keeper. Appears in ch4; returns after
 ch6 to learn the Ledger from Ines; is referenced in ch10 and the epilogue
-as one of the two people who can bring the Ledger to the chapel. His
+as one of the two people who can bring the Ledger to the community hall. His
 function is structural, not ornamental — he is the answer to "what
 happens when Ines goes to college?"
 
@@ -407,7 +407,7 @@ once per two chapters.
 be reflected in the prose, not just the interludes):
 
 1. After i2 ("who owns the greenhouse?"): Mrs Kavanagh writes a
-   one-page ownership note, pinned in the chapel. It says the greenhouse
+   one-page ownership note, pinned in the community hall. It says the greenhouse
    is held by Odd Jobs, that it can't be sold without a general meeting,
    and that any member can inspect the accounts. It is boring, and that
    is the point. (Referenced in ch5.)
@@ -519,7 +519,7 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
 - Ch4: the gathering; O'Leary's possible rental of his lower field is introduced, and the group agrees only to investigate a combined market garden and greenhouse project. Mrs Kavanagh's objection prevents any lease, building work or spending commitment until the costs and terms are known. The group prepares designs, costs and transport arrangements, but does not begin work on the field or order building materials. Donal appears. Both gauge modes are demonstrated. The first r/cork thread (i2) appears two days after the greenhouse build.
-- Ch5: the Ledger explained; Hob declines; O'Leary asks for help with his gutters on his own terms, and the repair is carried out without requiring him to join or be counted. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation, not newly introduced. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note on the chapel wall.
+- Ch5: the Ledger explained; Hob declines; O'Leary asks for help with his gutters on his own terms, and the repair is carried out without requiring him to join or be counted. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation, not newly introduced. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note on the community hall wall.
 - Ch6, "A Year in the Making": the greenhouse is finished in March, produces
   its first harvest in May and continues through the summer. Its first winter
   after that growing season brings the Atlantic storm. The storm record informs
