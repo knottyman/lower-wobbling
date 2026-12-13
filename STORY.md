@@ -247,10 +247,11 @@ shouldn't promise what we haven't got."
 
 **Hob** (Robert Hobbs; older; fixes things; says little). The conscience.
 Refuses the Ledger for two years because he has seen debt poison families.
-His arc: declines → watches → signs, quietly, when Gerard talks to him.
-He is the story's moral centre and must never become a spokesman. He
-signs in ch10, not before. He reads the Ledger every week after signing,
-the way he reads manuals.
+Show his reluctance to put his name to it through hesitation and a few plain
+words, not a long speech or repeated declarations. His arc: declines →
+watches → signs, quietly, when Gerard talks to him. He is the story's moral
+centre and must never become a spokesman. He signs in ch10, not before. He
+reads the Ledger every week after signing, the way he reads manuals.
 
 **Mrs Kavanagh** (retired accountant; red pen; ledger with paper roll).
 The rules. "Money comes in at this door." The one-way valve is hers. She
@@ -519,7 +520,7 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
 - Ch4: the gathering; O'Leary's possible rental of his lower field is introduced, and the group agrees only to investigate a combined market garden and greenhouse project. Mrs Kavanagh's objection prevents any lease, building work or spending commitment until the costs and terms are known. The group prepares designs, costs and transport arrangements, but does not begin work on the field or order building materials. Donal appears. Both gauge modes are demonstrated. The first r/cork thread (i2) appears two days after the greenhouse build.
-- Ch5: the Ledger explained; Hob declines; O'Leary asks for help with his gutters on his own terms, and the repair is carried out without requiring him to join or be counted. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation, not newly introduced. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note at the rented reserve storeroom.
+- Ch5: the Ledger explained as a record that grows out of ordinary conversations, shared skills and agreed work. Hob hesitates to put his name to it and declines without a long explanation. O'Leary asks for gutter help, and the group agrees to prevent a small problem becoming a larger repair. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note at the rented reserve storeroom.
 - Ch6, "A Year in the Making": the greenhouse is finished in March, produces
   its first harvest in May and continues through the summer. Its first winter
   after that growing season brings the Atlantic storm. The storm record informs
