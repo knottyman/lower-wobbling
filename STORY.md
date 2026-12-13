@@ -443,6 +443,11 @@ be reflected in the prose, not just the interludes):
   also buys seed packets and sells them at cost. The Shed supplies much of
   the practical participation and volunteer work, but is not a second legal
   entity. Don't confuse either organisation with the Ledger.
+  Paid work for households, farms and small businesses brings euros into the
+  co-operative account. Those receipts, supplier costs, insurance and project
+  spending are recorded separately from volunteer time and Ledger credits.
+  The greenhouse is funded from the remaining euro balance, not from hours
+  contributed to the Shed.
 - **The Board** — the digital board for proposals/objections, with the
   annoyance gauge. It is a joke that is also a real facilitation tool.
   Keep both. See the gauge rule below.
