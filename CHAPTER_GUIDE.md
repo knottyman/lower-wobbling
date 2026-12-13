@@ -119,3 +119,19 @@ These are flags for the author, not permission for an agent to rewrite canon.
 For a normal chapter task, read this guide, the relevant parts of `STORY.md`,
 the target HTML fragment and only the neighbouring chapter(s) needed. Do not
 load the entire website or all chapters unless the task genuinely requires it.
+
+
+## Greenhouse funding and construction continuity
+
+Chapter Four's Monday preparations are planning and organisation: the Rota,
+site assessment, costing and transport arrangements. No work begins on
+O'Leary's field and no building materials are ordered until Odd Jobs has the
+written lease and O'Leary's separate written permission.
+
+Chapter Six must show where the greenhouse money comes from. Paid jobs by
+Odd Jobs bring in euros; the Shed's shared learning helps people contribute
+practical skills, but does not make inexperienced members tradespeople.
+Keep labour credits in the Ledger separate from euro income. Odd Jobs pays
+O'Driscoll's invoices from its co-operative account. The specialist glass
+comes through his supplier in the next valley and is collected on Sam's and
+Gerard's trailers after the permissions are in place.
