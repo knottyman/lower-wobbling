@@ -54,3 +54,10 @@
 - Left the data-centre consultation open in the epilogue rather than resolving the debate.
 - Added canon guidance on AI, data centres and shared infrastructure: useful technology does not remove physical constraints, and INTEGRAL's contribution is transparency, collaborative decision-making, resource coordination and feedback—not automatic answers.
 - Updated the chapter guide to preserve these story intentions.
+
+
+## Gerard's salvaged windows
+
+- Clarified in Chapter Four that Mabel had asked Gerard to look for old windows from his sheds for the greenhouse project's potting area; his reply remains a cautious "I'm considering it."
+- In Chapter Six, Gerard supplies two sound timber windows, which Piotr fits into the sheltered potting area. They do not replace the proper greenhouse glazing, purchased separately through O'Driscoll.
+- Updated the generated index.html, story bible, chapter guide and continuity register to preserve the detail.
