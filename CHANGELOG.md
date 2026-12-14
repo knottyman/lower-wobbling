@@ -1,5 +1,7 @@
 # Unreleased
 
+- Drafted `editorial/ITC_AND_WORK_RECORD_REDRAFT.md`: proposes replacing personal time-credit balances with practical records for shared operational work, voluntary commitments, resources, maintenance and outcomes; maps affected scenes and the gradual path towards genuine ITC. Updated agent and chapter guidance. Proposal only: no story canon or chapter prose changed.
+
 - Added a durable editorial charter and staged whole-book revision plan to protect Ballywobble's character and humour while strengthening fidelity to the INTEGRAL model. Updated agent and chapter guidance; no chapter prose or story canon changed.
 
 - Corrected Chapter Five's private repair accounting: O'Leary's payment is recorded as co-operative income and, after direct costs, supports the greenhouse fund. Sam and Piotr contribute their time; they receive no wages, and the job stays out of the Ledger. Updated the story bible, chapter guide, agent guidance and generated website.
