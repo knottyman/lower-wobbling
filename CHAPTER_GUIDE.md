@@ -20,7 +20,10 @@ manifesto or a victory speech.
 
 ## INTEGRAL framework reference
 
-Before substantive revision, read [`editorial/EDITORIAL_CHARTER.md`](editorial/EDITORIAL_CHARTER.md) and, for whole-book work, [`editorial/WHOLE_BOOK_REVISION_PLAN.md`](editorial/WHOLE_BOOK_REVISION_PLAN.md). The charter's governing test is whether a change makes the INTEGRAL model more convincing without making the village or its people less believable. These documents guide editorial work but do not override `STORY.md` or independently change canon. The Ledger/ITC redesign is a priority for discussion. The proposed replacement and affected-scene map are in [`editorial/ITC_AND_WORK_RECORD_REDRAFT.md`](editorial/ITC_AND_WORK_RECORD_REDRAFT.md); this is not approved canon, and no chapter prose should change until the author approves it.
+Before substantive revision, read [`editorial/EDITORIAL_CHARTER.md`](editorial/EDITORIAL_CHARTER.md) and, for whole-book work, [`editorial/WHOLE_BOOK_REVISION_PLAN.md`](editorial/WHOLE_BOOK_REVISION_PLAN.md). The charter's governing test is whether a change makes the INTEGRAL model more convincing without making the village or its people less believable. These documents guide editorial work but do not override `STORY.md` or independently change canon. The former time-credit Ledger has been replaced in the story by practical
+records for shared work. The distinction between those records and genuine
+future ITC is documented in [`editorial/ITC_AND_WORK_RECORD_REDRAFT.md`](editorial/ITC_AND_WORK_RECORD_REDRAFT.md),
+now implemented in the relevant chapters.
 
 The story is intended to make the five connected INTEGRAL systems visible through practical village life, not through lectures. The villagers do not invent the underlying architecture: the framework already defines the five connected systems, and its author is developing software to help communities create and maintain nodes. That software is still in development during the story. The village decides its own activities and local arrangements; its Board, Notebook, Rota, work folder and task records are partial expressions, not complete implementations. For the source-based explanation and continuity guardrails, see [`editorial/INTEGRAL_IN_STORY.md`](editorial/INTEGRAL_IN_STORY.md).
 
