@@ -2,7 +2,7 @@
 
 ## Status and decision boundary
 
-**Proposal for author review. Not story canon yet.** This note proposes a replacement for Ballywobble's current time-credit Ledger. It does not authorise chapter edits or change established story facts. The author should approve or amend the mechanism before the prose, story bible or generated website is changed.
+**Approved story mechanism — implemented in the relevant chapters on 14 December 2026.** This note records the replacement for Ballywobble's former time-credit Ledger and remains the continuity reference for future writing. It does not claim that Ballywobble operates the mature ITC system.
 
 The aim is to remove the local currency/timebank impression while making the village's development towards the actual INTEGRAL Time Credit (ITC) system more credible.
 
@@ -99,7 +99,7 @@ This is not a fixed timetable. Ballywobble may develop some capabilities faster 
 
 ## Affected-scene map
 
-This is a map for a later prose pass, not permission to change the chapters now.
+This map records the prose changes made and provides a continuity checklist for later revisions.
 
 | Existing location | Current problem | Proposed narrative change |
 |---|---|---|
@@ -115,7 +115,7 @@ This is a map for a later prose pass, not permission to change the chapters now.
 | **Chapter Six — storm** | The Ledger cannot capture the many forms of help during the storm. | Keep the scene's insight: the existing records were not designed to show what the emergency required. Replace the Ledger with a need to improve task, material, maintenance and outcome records for future work. Do not retrospectively award credits for emergency help. |
 | **Chapter Seven — Donal and the tool library** | Donal learns the Ledger. | He can instead learn how the tool register, task records and maintenance checks fit together. Keep the tool library's clear ownership, lending and safety responsibilities. |
 | **Chapter Nine — reserve review** | Gerard and Mrs Kavanagh discuss whether small amounts of time should be entered in the Ledger. | This chapter is already a strong COS/FRS scene. Remove the personal time-credit question. The work sheet already reveals recurring maintenance; the discussion should lead to agreed task coverage, backups, training and a record of what checks were completed. No one needs to account for every five minutes. |
-| **Chapter Ten — Hob's decision / visitors** | Visitors are curious about the Ledger; Hob eventually signs. | Visitors ask how the village coordinates and verifies work without a manager, how it sees capacity and recurring tasks, and how decisions remain accountable. Hob agrees to have his name attached to a specific operational role or record because responsibility and handover now matter to him. The precise beat needs a prose-level review. |
+| **Chapter Ten — Hob's decision / visitors** | Visitors are curious about the Ledger; Hob eventually signs. | Visitors ask how the village coordinates and verifies work without a manager, how it sees capacity and recurring tasks, and how decisions remain accountable. Hob agrees to have his name attached to a specific operational role or record because responsibility and handover now matter to him. Hob accepts one bounded maintenance task rather than signing up to an ongoing list. |
 | **Chapter Eleven–Twelve — Drumroe** | The wider story refers to Ledger learning and shared records. | Keep Drumroe's own needs central. It may borrow a practical task-record or handover method, but should not be made to adopt a credit scheme. Its delivery privacy and voluntary participation remain separate concerns. |
 | **Appendix and reference documents** | The glossary defines the Ledger as a time-credit book and the one-way valve as a central rule. | Replace those entries with a plain explanation of the work records and the distinction between them and genuine ITC. Retain the one-way euro boundary for actual co-op accounting, not as a currency-conversion rule. |
 
