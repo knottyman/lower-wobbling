@@ -206,7 +206,7 @@ Do not turn this into a separate data-centre thriller or a speech about the futu
 | 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the rented reserve storeroom. Donal learns to keep the work records at the Shed; the ladder accident concerns Sam's main shed roof. Later-frame Wolesley visit: the tool library makes ownership, lending and safety responsibilities visible. |
 | 8 | supply-chain | Chapter Eight | O'Driscoll becomes a supplier; the valve holds. |
 | 9 | the-reserve | Chapter Nine | The rented storeroom reserve is reviewed; the group meets at Stella's after the stock check. Recurring work becomes visible and is organised. Wolesley's final visit shows the maintenance rota, backups and separate records being checked together. |
-| 10 | the-visitors | Chapter Ten | Scaling questions; a regional data-centre proposal raises questions about energy, water and jobs; Hob signs; Aoife stung. |
+| 10 | the-visitors | Chapter Ten | Scaling questions; a regional data-centre proposal raises questions about energy, water and jobs; Hob accepts one bounded maintenance task; Aoife stung. |
 | 11 | next-village | Chapter Eleven | Drumroe; delivery coordination; a brief concern about AI and the future of office work. |
 | 12 | delivery-note | Chapter Twelve | The private delivery note; scaling ≠ copying. |
 | — | epilogue | Epilogue | Wolesley's report ("It is a shed."); the regional data-centre debate remains open. |
