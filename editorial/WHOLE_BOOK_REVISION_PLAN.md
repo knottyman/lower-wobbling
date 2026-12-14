@@ -31,7 +31,7 @@ These are revision targets, not a verdict that the scenes are bad.
 
 ### Priority 1 — Replace the Ledger and establish the path towards ITC
 
-**Completed in this branch.** The time-credit Ledger has been removed from the relevant story scenes. The approved replacement is documented in [`ITC_AND_WORK_RECORD_REDRAFT.md`](ITC_AND_WORK_RECORD_REDRAFT.md) and implemented in Chapters One, Two, Five, Six, Seven, Nine and Ten, the storm-review thread, the appendix, story bible and chapter guide.
+**Completed in this branch.** The time-credit Ledger has been removed from the relevant story scenes. The approved replacement is documented in [`ITC_AND_WORK_RECORD_REDRAFT.md`](ITC_AND_WORK_RECORD_REDRAFT.md) and implemented in Chapters One, Two, Four, Five, Six, Seven, Eight, Nine and Ten, the storm-review thread, birthday interlude, epilogue, appendix, site template and generated page, story bible and chapter guide.
 
 Ballywobble now keeps practical records for shared tasks, resources, voluntary commitments, completed work, maintenance and outcomes. These are early COS/FRS practices and possible evidence inputs for a later ITC system; they are not themselves ITCs. Personal credit balances, fading credits, minute-prices and the idea that contribution earns access have been removed.
 
