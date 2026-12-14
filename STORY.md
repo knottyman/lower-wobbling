@@ -441,6 +441,15 @@ be reflected in the prose, not just the interludes):
   money. They cannot be exchanged for euros. "Not money. Thanks, with
   arithmetic." One-way valve (Mrs Kavanagh's rule): euros can buy things
   from outside; credits circulate only inside; the two never convert.
+  The Ledger records contributions to shared work and capacity, not private
+  jobs. Work on someone's own property is a paid Odd Jobs service, agreed
+  and settled in euros, and is kept out of the Ledger. The payment is income
+  for the co-operative: after direct costs, the balance supports its shared
+  project funds. Members may contribute their time to earn that income, but
+  do not receive wages for it and the hours are not Ledger credits. O'Leary's lower field
+  is being offered under a lease, not donated; Odd Jobs pays the agreed rent.
+  If he instead contributed the land rent-free to the shared project, he
+  would be contributing a resource to the node and would be part of it.
 - **Odd Jobs** (Ballywobble Odd Jobs) — the registered cooperative and
   legal, euro-facing organisation. It receives and records payments, pays
   suppliers and outside costs, holds contracts and leases, and owns assets
@@ -520,7 +529,7 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
 - Ch4: the gathering; O'Leary's possible rental of his lower field is introduced, and the group agrees only to investigate a combined market garden and greenhouse project. Mrs Kavanagh's objection prevents any lease, building work or spending commitment until the costs and terms are known. The group prepares designs, costs and transport arrangements, but does not begin work on the field or order building materials. Donal appears. Both gauge modes are demonstrated. The first r/cork thread (i2) appears two days after the greenhouse build.
-- Ch5: the Ledger explained as a record that grows out of ordinary conversations, shared skills and agreed work. Hob hesitates to put his name to it and declines without a long explanation. O'Leary asks for gutter help, and the group agrees to prevent a small problem becoming a larger repair. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation. Gerard reads the Ledger; Hob still declines. Wolesley sees the ownership note at the rented reserve storeroom.
+- Ch5: the Ledger explained as a record that grows out of ordinary conversations, shared skills and agreed work. Hob hesitates to put his name to it and declines without a long explanation. O'Leary's private gutter repair is quoted and paid for through Odd Jobs in euros, not entered in the Ledger. Gerard questions the boundary between private services and shared contributions, then begins considering his stores of materials as a possible contribution to shared capacity. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation. Wolesley sees the ownership note at the rented reserve storeroom.
 - Ch6, "A Year in the Making": the greenhouse is finished in March, produces
   its first harvest in May and continues through the summer. Its first winter
   after that growing season brings the Atlantic storm. The storm record informs

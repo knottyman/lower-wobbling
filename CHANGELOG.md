@@ -1,5 +1,7 @@
 # Unreleased
 
+- Corrected Chapter Five's private repair accounting: O'Leary's payment is recorded as co-operative income and, after direct costs, supports the greenhouse fund. Sam and Piotr contribute their time; they receive no wages, and the job stays out of the Ledger. Updated the story bible, chapter guide, agent guidance and generated website.
+
 - Reworked Chapter Five's Ledger introduction so it grows from ordinary conversations, shared skills and practical jobs; understated Hob's reluctance to put his name to the book; removed repeated membership disclaimers; and replaced the confusing gutter-category exchange with a clear decision to prevent water damage. Updated the story bible, chapter guide and agent/dialogue guidance.
 
 - Clarified the community hall's limited role: Odd Jobs rents a parish storeroom for food-reserve storage only, with rent paid in euros; the main hall requires separate booking. Moved ordinary gatherings and Ledger learning to Stella's and the Shed, and removed the hall-roof repair subplot in favour of a repair at Sam's main shed.
