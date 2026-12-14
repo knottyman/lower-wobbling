@@ -213,9 +213,15 @@ The second greenhouse proposal is still being debated. Someone objects; Ines has
 
 ### Interludes
 
-The online threads raise concerns about ownership, liability, privacy and who decides. They show that public trust is shaped by whether people can understand the arrangement and see who is responsible.
+The online threads raise concerns about ownership, liability, privacy, accountability and who decides. The birthday interlude also shows the group discussing the cost and scope of a shared social occasion before agreeing to a one-off arrangement. It is a useful small example of making the resource commitment visible without turning the occasion into an entitlement or recurring promise.
 
-**Recommendation:** keep the interludes as social feedback, not as a substitute for formal CDS. They are useful evidence of questions the group should take seriously.
+**Recommendation:** keep the interludes as social feedback and ordinary group deliberation, not as a substitute for formal CDS. They are useful evidence of questions the group should take seriously.
+
+### Appendix — The Note on the Concepts
+
+The appendix currently describes the Board's real-world analogue as "consent-based decision-making; sociocracy; the 'temperature check'." This is a useful shorthand, but it risks implying that the Board is a sociocratic process or that its gauge measures group sentiment. The approved Board guidance is more precise: the gauge marks whether discussion is stuck, while consent mode is a separate human-operated check for principled objections. The appendix should eventually use wording that makes clear these are partial family resemblances, not an implementation of sociocracy or the full INTEGRAL CDS.
+
+**Recommendation:** update the appendix only when the author approves the CDS wording changes. Do not silently change the established Board mechanics.
 
 ## Priority recommendations
 
