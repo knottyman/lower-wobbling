@@ -1,5 +1,7 @@
 # Unreleased
 
+- Added a practical capacity-planning example across Chapters Five and Six: the greenhouse glass collection is rescheduled around Sam's garage commitments, with the work plan adjusted to match confirmed availability.
+
 - Clarified Sam's established livelihood across Chapters One, Three and Six: he owns a small garage, which remains his main source of income; occasional Odd Jobs work has to fit around customer commitments and family life. Updated his character note in STORY.md. The changes preserve his practical role while making his availability finite and variable.
 
 - Revised the CDS decision scenes in Chapters Four, Six, Eight, Ten, Eleven and Twelve: clarified the treatment of substantive objections, the distinction between outside expertise and cooperative decision authority, provisional decisions and review points, and the evidence behind local choices. Updated the Board guidance and appendix to describe the Board as a partial local aid rather than a full CDS or automatic veto mechanism.
