@@ -81,7 +81,7 @@ The paper's time-decay mechanism is intended to prevent hoarding and keep recogn
 - The environmental and material costs of production matter alongside labour.
 - Preventing the accumulation, exchange or lending of credits is part of preventing credits from becoming a source of power over other people.
 
-**Important canon distinction:** Ballywobble's existing **Ledger** is a local time-credit arrangement with its own established rules: credits fade, are not money, and cannot convert to euros. **Odd Jobs** handles ordinary euro-facing purchases and payments; the one-way valve must remain intact. The Ledger has some principles in common with the ITC described in the guide, but do not assume that its current mechanics implement the full ITC model — including its complete access-value calculations or all its safeguards. Any move towards those mechanics is a development decision for the author, not an automatic retcon.
+**Important canon distinction:** Ballywobble no longer operates a personal time-credit Ledger. Its **work records** are practical COS/FRS records for shared tasks, resources, voluntary commitments, completed work and maintenance. They do not create personal balances, price goods in minutes or decide who deserves access. They are not ITCs. The village does not yet have the integrated OAD, COS, FRS and CDS information or protocols needed to calculate mature ITC values. **Odd Jobs** continues to handle ordinary euro-facing purchases, paid jobs and operating costs through its co-operative account. Do not retrofit the mature ITC model onto the current paper records.
 
 ### 4. COS — Cooperative Organization System
 
@@ -203,7 +203,7 @@ Technology can be ordinary and accessible where appropriate. The important quest
 3. **Do not pretend the full framework is already implemented.** The current Shed is an early and partial arrangement. Distinguish existing canon from future possibilities.
 4. **Do not collapse the five systems into one app or one committee.** Keep their different responsibilities legible, and show how information and consequences move between them.
 5. **Do not confuse coordination with command.** COS organises work and resources; the guide does not describe it as a new management hierarchy.
-6. **Do not confuse ITC with money.** Preserve the Ledger's one-way valve and its established rules. Do not invent exchange with euros.
+6. **Do not confuse ITC with money or timebanking.** The current Ballywobble work records are not ITCs. Do not invent personal credit balances, minute-prices or access conditional on contribution. Keep paid euro transactions in the Odd Jobs accounts and shared-work records separate.
 7. **Do not make technology infallible.** The guide describes monitoring, records, alerts and coordination; scenes can still explore incomplete information, maintenance, access and the need for review.
 8. **Do not make every villager equally interested in the theory.** People can use a system because it solves a problem without adopting a complete ideology.
 9. **Do not force scale.** Voluntary growth and federation are possibilities to explore. Whether the Shed scales remains unresolved.
@@ -215,7 +215,7 @@ Technology can be ordinary and accessible where appropriate. The important quest
 |---|---|---|
 | CDS | Proposals, degrees of support, objections, dialogue and recorded decisions | The Board and annoyance gauge — an early local practice, not the complete CDS |
 | OAD | Open, shared designs that can be improved and reused | Ines's Notebook and the greenhouse plans — not yet a full design library |
-| ITC | Contribution records and fair access values, not a currency | The Ledger — shares some principles, but is not automatically the full ITC model |
+| ITC | Verified, context-weighted operational contribution and fair access signals, not a currency | Ballywobble's task and maintenance records are early operational evidence only; they are not ITCs |
 | COS | Cooperative organisation of people, tasks, materials and resources | The Rota, work groups and Odd Jobs coordination — early arrangements |
 | FRS | Monitoring and feedback that prompt correction in the relevant system | Learning from the storm, reserves and Drumroe trial — currently mostly informal |
 | Nodes and federation | Independent groups connect through shared standards and cooperation | Ballywobble and Drumroe; their differences must remain meaningful |
