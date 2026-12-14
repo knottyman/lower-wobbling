@@ -84,8 +84,8 @@
 <path class="lane-edge" d="M1300 455Q1345 520 1300 590T1255 760"/>
 <path class="lane" d="M1300 455Q1345 520 1300 590T1255 760"/>
 <text x="1365" y="610" class="note" transform="rotate(80 1365 610)">Lane to the farms</text>
-<g transform="translate(1125 705)" filter="url(#soft)"><rect x="0" y="28" width="105" height="65" class="building"/><path d="M-8 30L52 0L113 30Z" class="roof"/><rect x="16" y="50" width="22" height="20" fill="#b8d0cf"/><rect x="68" y="50" width="22" height="43" fill="#9d8064"/></g>
-<text x="1175" y="690" class="ink label" text-anchor="middle">Michael's farm</text>
+<g transform="translate(1210 635)" filter="url(#soft)"><rect x="0" y="28" width="105" height="65" class="building"/><path d="M-8 30L52 0L113 30Z" class="roof"/><rect x="16" y="50" width="22" height="20" fill="#b8d0cf"/><rect x="68" y="50" width="22" height="43" fill="#9d8064"/></g>
+<text x="1262" y="620" class="ink label" text-anchor="middle">Michael's farm</text>
 <g transform="translate(1280 770)" filter="url(#soft)"><rect x="0" y="28" width="100" height="62" class="building"/><path d="M-8 30L50 0L108 30Z" class="roof"/><rect x="15" y="49" width="22" height="20" fill="#b8d0cf"/><rect x="65" y="49" width="22" height="41" fill="#9d8064"/></g>
 <text x="1330" y="755" class="ink label" text-anchor="middle">Mabel's house</text>
 <text x="1330" y="875" class="note" text-anchor="middle">further along the lane</text>
