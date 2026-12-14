@@ -187,7 +187,7 @@ The framework should become visible through use and consequence, not through exp
 A scene can reveal a principle when:
 - someone submits a proposal and another person records a concern that changes it (CDS);
 - a villager finds an open design, adapts it to local materials and shares the improvement (OAD);
-- the group asks how work and access are recorded, and how someone unable to contribute can still get what they need (ITC);
+- the group records an agreed task, its resource needs and whether the result worked (early COS/FRS); a later transition scene may explore how verified operational contribution and fair access could be handled by genuine ITC, without making essentials conditional on contribution;
 - a project stalls because the materials, skills or commitments are not coordinated, prompting a better arrangement (COS);
 - a review reveals that a plan is causing waste, unfair workloads or an ecological problem, and the relevant process responds (FRS);
 - Drumroe shares a useful method with Ballywobble but changes it to suit its own circumstances (nodes and federation).
