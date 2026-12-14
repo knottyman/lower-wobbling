@@ -15,13 +15,13 @@ The aim is not to make Ballywobble a fully implemented node by the final page. I
 ## Decisions already established and to preserve
 
 - Ballywobble is a substantial but incomplete proto-node, not a fully implemented INTEGRAL node.
-- The five-system architecture exists independently of the villagers' local arrangements. Their Board, Notebook, Rota, records and current Ledger are partial local practices.
+- The five-system architecture exists independently of the villagers' local arrangements. Their Board, Notebook, Rota, task sheets, work folder and maintenance notes are partial local practices.
 - The Shed is the informal workshop and volunteer network. Ballywobble Odd Jobs is the registered, euro-facing co-operative that holds contracts, leases and shared assets.
 - The existing economy remains present. External euro transactions and internal shared contribution are not interchangeable.
-- O'Leary's lower field is offered under a paid lease, not donated. His private gutter repair is a paid Odd Jobs service. The euro payment enters the co-operative account and, after direct costs, supports the greenhouse project; Sam and Piotr contribute time, not wages or Ledger credits.
+- O'Leary's lower field is offered under a paid lease, not donated. His private gutter repair is a paid Odd Jobs service. The euro payment enters the co-operative account and, after direct costs, supports the greenhouse project; Sam and Piotr contribute time, not wages or personal work credits.
 - Participation is voluntary. No household rounds, unsolicited welfare checks, pressure to join or assumption that silence means consent.
-- Hob's reluctance remains understated and his eventual decision in Chapter Ten is preserved unless the author explicitly changes it.
-- The birthday celebration is not conditional on Ledger contributions. Social and cultural life has real costs and deserves a place in planning.
+- Hob's reluctance to be placed on a standing list remains understated; in Chapter Ten he accepts one bounded maintenance task.
+- The birthday celebration is not conditional on recorded work. Social and cultural life has real costs and deserves a place in planning.
 - Drumroe remains distinct and adapts to its own needs. The ending stays open rather than promising a completed network or utopia.
 - The village's food production, finances, skills, materials and seasonal capacity remain modest and realistic.
 
@@ -29,20 +29,13 @@ The aim is not to make Ballywobble a fully implemented node by the final page. I
 
 These are revision targets, not a verdict that the scenes are bad.
 
-### Priority 1 — Reconsider the Ledger and the path towards ITC
+### Priority 1 — Replace the Ledger and establish the path towards ITC
 
-The current Ledger can read like a timebank or local currency: hours are recorded, credits are accumulated, and goods appear to have minute-denominated access prices. That risks teaching readers a simplified model that is materially different from the published ITC specification.
+**Completed in this branch.** The time-credit Ledger has been removed from the relevant story scenes. The approved replacement is documented in [`ITC_AND_WORK_RECORD_REDRAFT.md`](ITC_AND_WORK_RECORD_REDRAFT.md) and implemented in Chapters One, Two, Five, Six, Seven, Nine and Ten, the storm-review thread, the appendix, story bible and chapter guide.
 
-The author is open to removing the Ledger in its present form. A proposed replacement is now documented in [`ITC_AND_WORK_RECORD_REDRAFT.md`](ITC_AND_WORK_RECORD_REDRAFT.md): ordinary operational records for shared work, resources, voluntary commitments, completion, maintenance and outcomes, with no personal credit balances or minute-prices. These records are an early COS/FRS capability and possible evidence inputs for a later ITC system; they are not themselves ITCs. The proposal and affected-scene map await author approval before any prose or canon changes.
+Ballywobble now keeps practical records for shared tasks, resources, voluntary commitments, completed work, maintenance and outcomes. These are early COS/FRS practices and possible evidence inputs for a later ITC system; they are not themselves ITCs. Personal credit balances, fading credits, minute-prices and the idea that contribution earns access have been removed.
 
-Questions to resolve before rewriting:
-- What useful information does the village need to record now — operational tasks, verified work, skills, available capacity, materials, maintenance, outstanding needs, or some combination?
-- Which of those records are ordinary coordination and accountability, and which are genuinely an early form of contribution recognition?
-- How can the story recognise work without making access to essentials conditional on contribution?
-- What, if anything, should replace the existing book, name and scenes?
-- How will the reader understand the later ITC direction without a premature or inaccurate miniature currency?
-
-Do not invent a replacement mechanism or silently retain the old credit-spending logic. Consult the ITC module reference before specifying mechanics.
+The remaining editorial task is to preserve this distinction as the wider transition develops. Any later scene that introduces actual ITC mechanics must be checked against the published ITC module; do not casually upgrade the village's paper records into a mature system.
 
 ### Priority 2 — Strengthen voluntary participation and expose hidden burdens
 
@@ -90,7 +83,7 @@ A scene does not need to demonstrate a system to earn its place in the novel.
 | Stage | Scope | Deliverable | Review gate |
 |---|---|---|---|
 | 0. Editorial foundation | Charter, canon boundaries, source hierarchy and agent instructions | Durable editorial framework | Author confirms the governing approach |
-| 1. ITC redesign | Ledger's purpose, records, language and story function | Proposed mechanism and affected-scene map in `ITC_AND_WORK_RECORD_REDRAFT.md` | Author reviews and approves or amends the mechanism before prose changes |
+| 1. ITC redesign | Ledger's purpose, records, language and story function | Approved work-record mechanism and affected-scene map in `ITC_AND_WORK_RECORD_REDRAFT.md`; relevant story scenes revised | Completed; preserve the distinction between local records and genuine ITC |
 | 2. Early village scenes | Prologue and Chapters One–Five, plus affected interludes | Focused chapter revisions and synced website | Check character voice, chronology, money and participation |
 | 3. Operational learning | Chapters Six–Nine | Stronger COS/FRS/OAD consequences and maintenance continuity | Check realism, hidden labour and feedback loops |
 | 4. Wider transition | Chapters Ten–Twelve and epilogue | Credible inter-community development and open ending | Check autonomy, federation claims and unresolved threads |
