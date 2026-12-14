@@ -443,7 +443,10 @@ be reflected in the prose, not just the interludes):
   from outside; credits circulate only inside; the two never convert.
   The Ledger records contributions to shared work and capacity, not private
   jobs. Work on someone's own property is a paid Odd Jobs service, agreed
-  and settled in euros, and is kept out of the Ledger. O'Leary's lower field
+  and settled in euros, and is kept out of the Ledger. The payment is income
+  for the co-operative: after direct costs, the balance supports its shared
+  project funds. Members may contribute their time to earn that income, but
+  do not receive wages for it and the hours are not Ledger credits. O'Leary's lower field
   is being offered under a lease, not donated; Odd Jobs pays the agreed rent.
   If he instead contributed the land rent-free to the shared project, he
   would be contributing a resource to the node and would be part of it.
