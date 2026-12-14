@@ -45,11 +45,11 @@
 - Keep character knowledge distinct. Mrs Kavanagh's expertise is accounting and small-business administration, not INTEGRAL. Ines knows more about the framework but is fallible and still learning how it works in practice.
 - Let people discover answers together. Do not make one character the automatic source of every solution.
 - Keep participation genuinely voluntary. Do not introduce routine household rounds, unsolicited welfare visits or checks on people who have not asked for help. Characters may offer help in conversation, but the other person must be free to decline; silence is not consent or evidence that everything is fine. Build feedback from voluntary reports, work people have chosen to do and reviews of outcomes.
-- Trust the reader with characters' reservations. Do not have every villager repeatedly announce that they are not joining, signing up or being counted. Let suspicion of collective activity emerge occasionally through a remark, hesitation or choice; do not make the Shed constantly defend itself. Hob's reluctance to put his name in the Ledger should remain quiet and understated, with his eventual decision in Chapter Ten preserved unless the author changes it.
+- Trust the reader with characters' reservations. Do not have every villager repeatedly announce that they are not joining, signing up or being counted. Let suspicion of collective activity emerge occasionally through a remark, hesitation or choice; do not make the Shed constantly defend itself. Hob's reluctance to be placed on a standing list should remain quiet and understated. In Chapter Ten he accepts one clearly bounded maintenance task; do not turn that into a general commitment.
 - No new exclamation marks in narration. Show the system in use; do not explain it at length.
-- When using INTEGRAL concepts, follow editorial/INTEGRAL_IN_STORY.md and distinguish the framework as described there from the village's partial, existing arrangements. Do not silently turn the Board into a complete CDS, the Notebook into a complete OAD library, or the Ledger into the full ITC model.
+- When using INTEGRAL concepts, follow editorial/INTEGRAL_IN_STORY.md and distinguish the framework as described there from the village's partial, existing arrangements. Do not silently turn the Board into a complete CDS, the Notebook into a complete OAD library, or the work records into the full ITC model.
 - Apply the governing test from editorial/EDITORIAL_CHARTER.md: a change must improve the credibility of the INTEGRAL model without making the village or its people less believable.
-- The current Ledger/ITC arrangement is a priority for redesign. Consult editorial/ITC_AND_WORK_RECORD_REDRAFT.md for the proposed work-record model and scene map. That proposal is not canon until approved. Do not preserve the currency-like mechanics by default, and do not remove or replace the Ledger in story prose until the author has approved the mechanism and affected-scene plan.
+- The former time-credit Ledger has been replaced in story canon by the practical work-record model in editorial/ITC_AND_WORK_RECORD_REDRAFT.md. These records support early COS/FRS; they are not ITCs, a timebank, a personal score or a claim on goods. Do not reintroduce balances, fading credits, minute-prices or access conditional on contribution. Consult the note before changing these mechanics.
 - A system should enter a scene because a human or practical need makes it useful. Do not insert terminology, software features or exposition solely to demonstrate a framework component.
 - Keep ordinary village life, humour, social occasions, local businesses, family commitments and character-specific imperfections. Not every scene needs to advance the INTEGRAL thread.
 - Distinguish an editorial recommendation from an approved canon change. If a proposed edit affects mechanics, money, access, consent, ownership, chronology, character motivation or an unresolved ending, explain the change and obtain author approval before treating it as canon.
@@ -67,7 +67,7 @@
 
 ## Protected canon
 Do not alter without explicit author approval:
-- The one-way valve rule: credits are not money and cannot convert to euros.
+- The euro boundary: Odd Jobs records paid work, purchases and operating costs through its euro account. Shared work records organise voluntary project tasks; they are not money, wages or a substitute for either.
 - Hob's established reservations and his decision to sign in chapter ten.
 - Pennyfeather's finding: "It is a shed."
 - The prologue and epilogue framing.
@@ -95,10 +95,10 @@ Keep the purposes of the village's spaces distinct:
 - Stella's is the ordinary place for conversations, social gatherings and group discussions.
 - The community hall storeroom is rented by Odd Jobs from the parish and used for the food reserve only. The rent is paid in euros and must remain visible as an operating cost.
 - Renting the storeroom does not grant use of the main hall. Any larger event there needs a separate booking and payment; the storm gathering is a one-off, not a regular meeting pattern.
-Do not turn the community hall into a second headquarters. Routine meetings, Ledger learning and discussions belong at Stella's or the Shed; stock checks and reserve maintenance belong in the rented storeroom.
+Do not turn the community hall into a second headquarters. Routine meetings, work-record learning and discussions belong at Stella's or the Shed; stock checks and reserve maintenance belong in the rented storeroom.
 
 ## Private work and shared contributions
 Keep the boundary clear between private services and work that builds shared node capacity:
-- Work on an individual's private property is not automatically a node activity or a Ledger contribution. If Odd Jobs undertakes it as a service, it must be scoped, priced and paid for in euros, with the income and costs recorded through the co-operative. The receipts support the co-operative's shared project funds after direct costs; do not turn members' time on such jobs into wages or Ledger credits.
-- The Ledger records voluntary contributions to shared work and resources. Do not enter private paid jobs as time credits, and do not imply that a neighbour receives free private maintenance merely because the Shed exists.
+- Work on an individual's private property is not automatically a node activity or an entry in the shared work records. If Odd Jobs undertakes it as a service, it must be scoped, priced and paid for in euros, with the income and costs recorded through the co-operative. The receipts support the co-operative's shared project funds after direct costs; do not turn members' time on such jobs into wages or shared-work entries.
+- The work records cover agreed shared tasks and resources. Do not enter private paid jobs as shared-work tasks, and do not imply that a neighbour receives free private maintenance merely because the Shed exists.
 - A landowner who rents land to Odd Jobs is acting as a landlord under a paid agreement. A landowner who contributes land rent-free to a shared project is contributing a resource to the node and is part of it. Do not blur that arrangement with a paid lease.
