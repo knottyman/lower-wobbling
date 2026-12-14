@@ -220,7 +220,7 @@ remains embedded in Chapter Ten rather than appearing as a separate block:
 | i1 | between ch1 and ch2 | village noticeboard | Establishes Barry G.; the village's own crank. |
 | i2 | between ch4 and ch5 | r/cork thread | First r/cork appearance; the "who owns the greenhouse?" criticism; produces the ownership note. |
 | i3 | between ch6 and ch7 | r/cork thread | The "who checks the work records?" criticism; produces Donal as second record-keeper. |
-| i4 | inside ch10 (after Hob signs) | r/cork thread (screenshot, described) | The Aoife sting; produces shared contact role and the work-record explainer. |
+| i4 | inside ch10 (after Hob accepts a bounded task) | r/cork thread (screenshot, described) | The Aoife sting; produces shared contact role and the work-record explainer. |
 | i5 | after ch9, before ch10 | birthday supper | Mabel's 72nd birthday at Stella's; the village confronts the real costs of hospitality and begins considering social and cultural occasions as part of its shared resource planning. |
 | i6 | after epilogue | r/cork thread | The thread outlives the story; HealyPass comes round; Barry doesn't. |
 
