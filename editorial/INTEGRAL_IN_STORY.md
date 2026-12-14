@@ -8,9 +8,9 @@ It is not a replacement for the story bible. **`STORY.md` remains the authority 
 
 ## Source and scope
 
-The immediate source for this document is **`editorial/Integral_Plain_Language_Guide.pdf`**, a nine-page plain-English guide to Peter Joseph's *INTEGRAL* technical white paper, v0.1 (December 2025). The guide describes the paper as a 342-page technical document.
+This document began from the author's supplied **`editorial/Integral_Plain_Language_Guide.pdf`**, a plain-English guide to Peter Joseph's *INTEGRAL* white paper. The relevant claims about the ITC system have since been checked against the published white paper's ITC module overview (section 7.3) and transition/adoption/implementation chapter (chapter 11), consulted on 14 December 2026.
 
-This document therefore records what that plain-English guide says and draws out its implications for the novel. It is **not a claim that we have independently checked every detail against the full technical specification**. Where the guide does not provide implementation detail, do not invent it or present a guess as a feature of INTEGRAL. The full paper should be consulted if a future scene depends on technical behaviour that the guide does not explain.
+The plain-language guide remains useful for orientation, but the primary white-paper sections take precedence where they add important detail. This is a focused check of the parts relevant to the novel, not a claim that every part of the full technical specification has been independently audited. For transition logic, read [`INTEGRAL_TRANSITION.md`](INTEGRAL_TRANSITION.md). Where a source does not specify implementation detail, do not invent it or present a guess as a feature of INTEGRAL.
 
 ## The central idea
 
@@ -66,7 +66,13 @@ Ines's **Notebook** already records materials, energy, labour and environmental 
 
 **Purpose in the framework:** recording contribution and organising access without turning credits into money.
 
-The guide explicitly says ITC is **not a new currency**. Work contributions are recorded in hours, with adjustments for the nature or difficulty of work. Access to community-produced goods or services uses credits from a person's record. The guide says access values take account of labour, material and environmental impact, and urgency or fairness signals. Credits are used rather than accumulated indefinitely: they cannot be traded or lent, and unused credits fade over time. Access to essentials is guaranteed regardless of a person's capacity to work.
+The white paper is explicit that ITCs are **not a currency**. They are non-transferable, decaying signals of verified contribution within cooperative, ecologically bounded production. They cannot be traded, lent, accumulated for power or used to command another person's labour.
+
+The full model is more than recording hours. It applies to **operational labour** — work to build, maintain, repair, distribute or operate shared infrastructure and cooperatives. Raw labour events are verified, then weighted in context (including skill, difficulty, urgency and ecological sensitivity). The hour alone is not the unit of value. Democratic participation and creative ideation belong to the commons layer and do not generate ITCs.
+
+Access values are not simply a fixed number of hours attached to an item. They are calculated through inputs from OAD (design, materials, repairability and lifecycle), COS (labour and resource requirements), FRS (actual performance, scarcity and ecological strain) and CDS (democratic limits and safeguards). For permanent acquisition, the relevant ITCs are extinguished, not transferred. Shared-use access, such as borrowing a tool that remains in circulation, is typically free; temporary fairness locks may apply under scarcity. Essential goods must remain universally accessible.
+
+The paper's time-decay mechanism is intended to prevent hoarding and keep recognition connected to current participation; it is not a punishment for inactivity. Forecasting labour needs informs coordination but does not compel anyone to volunteer.
 
 **Story implications:**
 - Contribution and access can be recorded transparently without creating a market in credits.
