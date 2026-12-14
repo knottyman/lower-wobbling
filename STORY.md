@@ -220,7 +220,7 @@ remains embedded in Chapter Ten rather than appearing as a separate block:
 | i1 | between ch1 and ch2 | village noticeboard | Establishes Barry G.; the village's own crank. |
 | i2 | between ch4 and ch5 | r/cork thread | First r/cork appearance; the "who owns the greenhouse?" criticism; produces the ownership note. |
 | i3 | between ch6 and ch7 | r/cork thread | The "who checks the work records?" criticism; produces Donal as second record-keeper. |
-| i4 | inside ch10 (after Hob signs) | r/cork thread (screenshot, described) | The Aoife sting; produces shared contact role and the Ledger explainer. |
+| i4 | inside ch10 (after Hob signs) | r/cork thread (screenshot, described) | The Aoife sting; produces shared contact role and the work-record explainer. |
 | i5 | after ch9, before ch10 | birthday supper | Mabel's 72nd birthday at Stella's; the village confronts the real costs of hospitality and begins considering social and cultural occasions as part of its shared resource planning. |
 | i6 | after epilogue | r/cork thread | The thread outlives the story; HealyPass comes round; Barry doesn't. |
 
@@ -623,7 +623,7 @@ until the later terms and suitability are agreed. The lease is held by
 Ballywobble Odd Jobs, not by the Shed or an individual member. The greenhouse
 and project assets bought by the co-op belong to Odd Jobs; the Shed organises
 volunteer participation and practical work. The greenhouse is built
-*after* ch4 and produces by ch6. Hob signs in ch10, *after* declining in ch5. O'Driscoll supplies in
+*after* ch4 and produces by ch6. Hob accepts one bounded maintenance task in ch10, *after* declining a standing list in ch5. O'Driscoll supplies in
 ch8, *after* confrontation in ch3. Gerard gives things away in ch6, *after*
 hoarding in ch1–3, and talks to Hob in ch10. Donal starts training on the
 work records *after* ch6, not before. Aoife shares the contact role *after* i4,
@@ -662,10 +662,11 @@ The work-record explainer exists from ch10 onward. Mabel turns 72 in the birthda
    is already large; add people only if they change a decision.
 6. **Preserve the en-GB/Hiberno spelling and idiom.** "Grand", "yer man",
    "the state of it", "I will in my hat", "sure look".
-7. **The one-way valve is inviolable.** Any plot that lets credits become
-   money is off-canon.
+7. **Keep the euro boundary clear.** Paid co-operative work, invoices,
+   purchases and costs stay in the euro accounts; shared work records do
+   not become a currency or a claim on goods.
 8. **Hob does not become a spokesman.** He fixes things and reads the
-   Ledger. That is all.
+   work records. That is all.
 9. **Wolesley is never the villain.** He is the reader.
 10. **Endings are understated.** The book ends on a gauge coming down and
     Mabel with a cup of tea. Don't add a triumphant finale.
