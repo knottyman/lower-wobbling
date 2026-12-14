@@ -92,4 +92,4 @@ Do not turn the community hall into a second headquarters. Routine meetings, Led
 Keep the boundary clear between private services and work that builds shared node capacity:
 - Work on an individual's private property is not automatically a node activity or a Ledger contribution. If Odd Jobs undertakes it as a service, it must be scoped, priced and paid for in euros, with the income and costs recorded through the co-operative.
 - The Ledger records voluntary contributions to shared work and resources. Do not enter private paid jobs as time credits, and do not imply that a neighbour receives free private maintenance merely because the Shed exists.
-- A landowner who rents land to Odd Jobs is acting as a landlord under a paid agreement. A landowner who contributes land rent-free to a shared project is contributing a resource and may participate in the node on that basis. Do not blur those arrangements.
+- A landowner who rents land to Odd Jobs is acting as a landlord under a paid agreement. A landowner who contributes land rent-free to a shared project is contributing a resource to the node and is part of it. Do not blur that arrangement with a paid lease.
