@@ -219,7 +219,7 @@ remains embedded in Chapter Ten rather than appearing as a separate block:
 |---|----------|------|----------|
 | i1 | between ch1 and ch2 | village noticeboard | Establishes Barry G.; the village's own crank. |
 | i2 | between ch4 and ch5 | r/cork thread | First r/cork appearance; the "who owns the greenhouse?" criticism; produces the ownership note. |
-| i3 | between ch6 and ch7 | r/cork thread | The "who audits the Ledger?" criticism; produces Donal as second record-keeper. |
+| i3 | between ch6 and ch7 | r/cork thread | The "who checks the work records?" criticism; produces Donal as second record-keeper. |
 | i4 | inside ch10 (after Hob signs) | r/cork thread (screenshot, described) | The Aoife sting; produces shared contact role and the Ledger explainer. |
 | i5 | after ch9, before ch10 | birthday supper | Mabel's 72nd birthday at Stella's; the village confronts the real costs of hospitality and begins considering social and cultural occasions as part of its shared resource planning. |
 | i6 | after epilogue | r/cork thread | The thread outlives the story; HealyPass comes round; Barry doesn't. |
@@ -256,7 +256,7 @@ notice it happening. That is how she comes across, not a sign that she
 knows everything. Her charm is part of her presence, not her whole
 personality. She has dark brown, naturally wavy, shoulder-length hair
 and brown eyes. Reads forums (the Integral Site), watches and listens widely,
-writes things down, helps shape the local Ledger and Board, and connects
+writes things down, helps shape the local work records and Board, and connects
 village questions to the wider INTEGRAL framework. She does not invent the
 five-system architecture or build its core software. She encounters
 forceful systems critiques but is selective rather than a disciple: keep
@@ -348,8 +348,8 @@ and Piotr.
 
 **Donal** (Skibbereen, 19–20, sustainable agriculture student). The next
 generation and the second record-keeper. Appears in ch4; returns after
-ch6 to learn the Ledger from Ines; is referenced in ch10 and the epilogue
-as one of the two people who can bring the Ledger to Stella's. His
+ch6 to learn the work records from Ines; is referenced in ch10 and the epilogue
+as one of the two people who can bring the work folder to Stella's. His
 function is structural, not ornamental — he is the answer to "what
 happens when Ines goes to college?"
 
@@ -626,9 +626,9 @@ volunteer participation and practical work. The greenhouse is built
 *after* ch4 and produces by ch6. Hob signs in ch10, *after* declining in ch5. O'Driscoll supplies in
 ch8, *after* confrontation in ch3. Gerard gives things away in ch6, *after*
 hoarding in ch1–3, and talks to Hob in ch10. Donal starts training on the
-Ledger *after* ch6, not before. Aoife shares the contact role *after* i4,
+work records *after* ch6, not before. Aoife shares the contact role *after* i4,
 not before. The ownership note exists from between ch4 and ch5 onward.
-The Ledger explainer exists from ch10 onward. Mabel turns 72 in the birthday interlude between ch9 and ch10.
+The work-record explainer exists from ch10 onward. Mabel turns 72 in the birthday interlude between ch9 and ch10.
 
 ## Recurring motifs (use sparingly; they are seasoning, not structure)
 
