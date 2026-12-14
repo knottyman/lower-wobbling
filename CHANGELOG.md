@@ -1,5 +1,7 @@
 # Unreleased
 
+- Replaced Ballywobble's personal time-credit Ledger with practical records for shared tasks, resources, voluntary commitments, completed work, maintenance and outcomes. Revised Chapters One, Two, Five, Six, Seven, Nine and Ten, the storm-review thread, appendix, story bible, chapter guide, agent guidance and INTEGRAL reference. Removed personal credit balances, minute-priced food and the idea that contribution earns access. Hob now declines a standing list and later accepts one bounded maintenance task. The records are early COS/FRS practices, not ITCs. Website rebuild and generated-page verification remain to be completed.
+
 - Drafted `editorial/ITC_AND_WORK_RECORD_REDRAFT.md`: proposes replacing personal time-credit balances with practical records for shared operational work, voluntary commitments, resources, maintenance and outcomes; maps affected scenes and the gradual path towards genuine ITC. Updated agent and chapter guidance. Proposal only: no story canon or chapter prose changed.
 
 - Added a durable editorial charter and staged whole-book revision plan to protect Ballywobble's character and humour while strengthening fidelity to the INTEGRAL model. Updated agent and chapter guidance; no chapter prose or story canon changed.
