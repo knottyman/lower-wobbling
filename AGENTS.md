@@ -86,3 +86,10 @@ Keep the purposes of the village's spaces distinct:
 - The community hall storeroom is rented by Odd Jobs from the parish and used for the food reserve only. The rent is paid in euros and must remain visible as an operating cost.
 - Renting the storeroom does not grant use of the main hall. Any larger event there needs a separate booking and payment; the storm gathering is a one-off, not a regular meeting pattern.
 Do not turn the community hall into a second headquarters. Routine meetings, Ledger learning and discussions belong at Stella's or the Shed; stock checks and reserve maintenance belong in the rented storeroom.
+
+
+## Private work and shared contributions
+Keep the boundary clear between private services and work that builds shared node capacity:
+- Work on an individual's private property is not automatically a node activity or a Ledger contribution. If Odd Jobs undertakes it as a service, it must be scoped, priced and paid for in euros, with the income and costs recorded through the co-operative.
+- The Ledger records voluntary contributions to shared work and resources. Do not enter private paid jobs as time credits, and do not imply that a neighbour receives free private maintenance merely because the Shed exists.
+- A landowner who rents land to Odd Jobs is acting as a landlord under a paid agreement. A landowner who contributes land rent-free to a shared project is contributing a resource and may participate in the node on that basis. Do not blur those arrangements.
