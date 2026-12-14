@@ -45,13 +45,17 @@ The scene in Chapter Four, where the gauge reaches ANNOYED and then VERY ANNOYED
 
 When a proposal is ready for a decision, the facilitator asks whether anyone has a principled objection.
 
-An opinion is something a person would prefer to be different. A principled objection is something they believe they cannot responsibly accept. An objection is recorded; the proposal is reconsidered or amended, and the group checks again.
+An opinion is something a person would prefer to be different. A principled objection is a substantive reason to think the proposal may create a problem, violate a constraint or impose an unacceptable consequence that has not been dealt with.
 
-When there are no outstanding principled objections, the Board displays:
+An objection is not an automatic personal veto, and it is not dismissed because only one person raises it. The group should understand the concern, check the evidence and consider whether the proposal needs to change, more information is required, or the decision must remain open. A preference can be heard and recorded without necessarily preventing progress. The distinction is sometimes difficult; the point is to examine the reason rather than count objections or count heads.
+
+Decision rights also depend on the matter being decided. People affected by a proposal and people with relevant knowledge should be able to raise concerns and contribute evidence. That does not automatically make an outside supplier or observer a member of the cooperative or give them authority to commit it. The cooperative must respect the rights of parties whose agreement is required, such as a landowner, separately from its own internal decision.
+
+When the people responsible for the decision have worked through the outstanding concerns and agree that the proposal is acceptable to proceed, the Board displays:
 
 AGREED
 
-This does not mean everyone got their first preference. It means the group has reached a proposal everyone can live with.
+This does not mean everyone got their first preference, nor that every question has been answered. Conditions, unresolved questions and review points should be recorded where they matter. AGREED records the outcome of that consent check; it does not turn the proposal into an irreversible decision.
 
 The consent check is separate from the conflict gauge. The gauge does not calculate consent or turn participants' responses into an annoyance score.
 
