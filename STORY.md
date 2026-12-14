@@ -278,9 +278,10 @@ enthusiast with a notebook to someone who understands that scaling means
 is the author's temptation to lecture, and the book must resist it. She
 facilitates the Board but never explains it.
 
-**Sam Watts** (42, mechanic, three kids, wife manages accounts). The
+**Sam Watts** (42, owner of a small garage, three kids, wife manages accounts). The
 reluctant joiner. Good at work, bad at
-charging. His arc: from "his wife made him" to the person who says "we
+charging. His garage is his main livelihood; his time for Shed and Odd Jobs work
+is variable and has to fit around customers and family. His arc: from "his wife made him" to the person who says "we
 shouldn't promise what we haven't got."
 
 **Hob** (Robert Hobbs; older; fixes things; says little). The conscience.
