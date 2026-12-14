@@ -7,6 +7,7 @@
 - editorial/WHOLE_BOOK_REVISION_PLAN.md records the agreed revision priorities and sequence. It is a plan, not permission to change unresolved canon without author approval.
 - editorial/INTEGRAL_IN_STORY.md is the framework reference for INTEGRAL principles and their possible story applications. It does not override STORY.md or establish new canon.
 - editorial/INTEGRAL_TRANSITION.md records the checked transition logic and the story's current position within it. It is an editorial guardrail, not new plot canon; STORY.md remains authoritative.
+- editorial/ITC_AND_WORK_RECORD_REDRAFT.md contains the proposed replacement for the time-credit Ledger and an affected-scene map. It is a proposal for author review, not approved canon; do not implement its changes in story prose until the author approves the mechanism.
 - editorial/BOARD_AND_GAUGE.md records the approved practical implementation of the Board and annoyance gauge; STORY.md remains the concise canon authority.
 - editorial/VOICE_AND_DIALOGUE_GUIDANCE.md records the agreed editorial direction for character knowledge, voice, dialogue rhythm and humour. Use it alongside STORY.md; it does not authorise changes to plot canon.
 - research/ contains the author-facing evidence library: background research, source links, practical constraints and confidence notes. Research informs plausibility but does not establish story canon.
@@ -48,7 +49,7 @@
 - No new exclamation marks in narration. Show the system in use; do not explain it at length.
 - When using INTEGRAL concepts, follow editorial/INTEGRAL_IN_STORY.md and distinguish the framework as described there from the village's partial, existing arrangements. Do not silently turn the Board into a complete CDS, the Notebook into a complete OAD library, or the Ledger into the full ITC model.
 - Apply the governing test from editorial/EDITORIAL_CHARTER.md: a change must improve the credibility of the INTEGRAL model without making the village or its people less believable.
-- The current Ledger/ITC arrangement is a priority for redesign, not a licence to invent a replacement. Do not preserve its currency-like mechanics by default, and do not remove or replace it in story canon until the author has approved the proposed mechanism and affected-scene plan.
+- The current Ledger/ITC arrangement is a priority for redesign. Consult editorial/ITC_AND_WORK_RECORD_REDRAFT.md for the proposed work-record model and scene map. That proposal is not canon until approved. Do not preserve the currency-like mechanics by default, and do not remove or replace the Ledger in story prose until the author has approved the mechanism and affected-scene plan.
 - A system should enter a scene because a human or practical need makes it useful. Do not insert terminology, software features or exposition solely to demonstrate a framework component.
 - Keep ordinary village life, humour, social occasions, local businesses, family commitments and character-specific imperfections. Not every scene needs to advance the INTEGRAL thread.
 - Distinguish an editorial recommendation from an approved canon change. If a proposed edit affects mechanics, money, access, consent, ownership, chronology, character motivation or an unresolved ending, explain the change and obtain author approval before treating it as canon.
