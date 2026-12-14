@@ -2,7 +2,7 @@
 
 ## Status
 
-**Planning baseline — no chapter prose is changed by this document.**
+**Planning baseline — no chapter prose is changed by this document. The proposed Stage 1 work-record mechanism is documented separately and awaits author approval.**
 
 This plan follows the whole-story alignment review completed on 14 December 2026. It is a working sequence, not permission to rewrite every flagged passage at once. The author approves substantive canon and story changes at each stage.
 
@@ -33,7 +33,7 @@ These are revision targets, not a verdict that the scenes are bad.
 
 The current Ledger can read like a timebank or local currency: hours are recorded, credits are accumulated, and goods appear to have minute-denominated access prices. That risks teaching readers a simplified model that is materially different from the published ITC specification.
 
-The author is open to removing the Ledger in its present form. The next design task is to decide what local records Ballywobble actually needs at its current stage, and how those practices could mature towards ITC without pretending that the full system already exists.
+The author is open to removing the Ledger in its present form. A proposed replacement is now documented in [`ITC_AND_WORK_RECORD_REDRAFT.md`](ITC_AND_WORK_RECORD_REDRAFT.md): ordinary operational records for shared work, resources, voluntary commitments, completion, maintenance and outcomes, with no personal credit balances or minute-prices. These records are an early COS/FRS capability and possible evidence inputs for a later ITC system; they are not themselves ITCs. The proposal and affected-scene map await author approval before any prose or canon changes.
 
 Questions to resolve before rewriting:
 - What useful information does the village need to record now — operational tasks, verified work, skills, available capacity, materials, maintenance, outstanding needs, or some combination?
@@ -90,7 +90,7 @@ A scene does not need to demonstrate a system to earn its place in the novel.
 | Stage | Scope | Deliverable | Review gate |
 |---|---|---|---|
 | 0. Editorial foundation | Charter, canon boundaries, source hierarchy and agent instructions | Durable editorial framework | Author confirms the governing approach |
-| 1. ITC redesign | Ledger's purpose, records, language and story function | A short approved mechanism note and affected-scene map | Author approves the replacement concept before prose changes |
+| 1. ITC redesign | Ledger's purpose, records, language and story function | Proposed mechanism and affected-scene map in `ITC_AND_WORK_RECORD_REDRAFT.md` | Author reviews and approves or amends the mechanism before prose changes |
 | 2. Early village scenes | Prologue and Chapters One–Five, plus affected interludes | Focused chapter revisions and synced website | Check character voice, chronology, money and participation |
 | 3. Operational learning | Chapters Six–Nine | Stronger COS/FRS/OAD consequences and maintenance continuity | Check realism, hidden labour and feedback loops |
 | 4. Wider transition | Chapters Ten–Twelve and epilogue | Credible inter-community development and open ending | Check autonomy, federation claims and unresolved threads |
