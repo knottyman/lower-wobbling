@@ -1,5 +1,7 @@
 # Unreleased
 
+- Reworked Chapter Five to distinguish private paid work from contributions to shared node capacity. O'Leary's gutter repair is quoted and paid for through Odd Jobs in euros, outside the Ledger; the lower field remains a rented asset, not a land donation. Gerard's questions now expose this boundary and lead naturally to his consideration of sharing stored materials. Updated the story bible, chapter guide, agent guidance and generated website.
+
 - Reworked Chapter Five's Ledger introduction so it grows from ordinary conversations, shared skills and practical jobs; understated Hob's reluctance to put his name to the book; removed repeated membership disclaimers; and replaced the confusing gutter-category exchange with a clear decision to prevent water damage. Updated the story bible, chapter guide and agent/dialogue guidance.
 
 - Clarified the community hall's limited role: Odd Jobs rents a parish storeroom for food-reserve storage only, with rent paid in euros; the main hall requires separate booking. Moved ordinary gatherings and Ledger learning to Stella's and the Shed, and removed the hall-roof repair subplot in favour of a repair at Sam's main shed.
