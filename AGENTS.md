@@ -3,6 +3,8 @@
 ## Source of truth
 - STORY.md is canon for plot, characters, timeline, themes and open decisions.
 - CHAPTER_GUIDE.md is a navigation aid and concise chapter summary; it does not override canon.
+- editorial/EDITORIAL_CHARTER.md defines the book's reader-facing purpose and the balance between INTEGRAL accuracy and village character. It is an editorial standard, not plot canon.
+- editorial/WHOLE_BOOK_REVISION_PLAN.md records the agreed revision priorities and sequence. It is a plan, not permission to change unresolved canon without author approval.
 - editorial/INTEGRAL_IN_STORY.md is the framework reference for INTEGRAL principles and their possible story applications. It does not override STORY.md or establish new canon.
 - editorial/INTEGRAL_TRANSITION.md records the checked transition logic and the story's current position within it. It is an editorial guardrail, not new plot canon; STORY.md remains authoritative.
 - editorial/BOARD_AND_GAUGE.md records the approved practical implementation of the Board and annoyance gauge; STORY.md remains the concise canon authority.
@@ -17,19 +19,21 @@
 ## Token-efficient reading workflow
 1. Read WORKFLOW.md first for the shared author/AI collaboration process.
 2. Read this file.
-3. Read CHAPTER_GUIDE.md to locate relevant sections.
-4. Read only relevant headings in STORY.md; do not load the whole bible by default.
-5. Read the relevant parts of editorial/VOICE_AND_DIALOGUE_GUIDANCE.md when writing or revising character dialogue, character knowledge or humour.
-6. If the task touches the INTEGRAL framework, the five systems, technology, resource coordination, transition or federation, read the relevant parts of editorial/INTEGRAL_IN_STORY.md and editorial/INTEGRAL_TRANSITION.md. The transition note is grounded in the published white paper's transition chapter and ITC module overview; use it to distinguish Ballywobble's proto-node from later, more integrated arrangements.
-7. If a task depends on real-world technical, agricultural, economic, legal, environmental or historical plausibility, consult the relevant research note in research/ and verify important claims against its cited primary or authoritative sources. Do not load the whole research library by default.
-8. If asked to create or revise reader-facing supplemental content, consult the matching research note and companion guidance first.
-9. Read story/manifest.json to identify the target fragment and neighbours.
-10. Read the target chapter and only adjacent material needed for continuity.
-11. Do not read index.html for prose-editing tasks.
-12. Use AI_TASK_TEMPLATE.md as the starting prompt for a focused writing task.
+3. Read editorial/EDITORIAL_CHARTER.md before any substantive story revision; read the relevant parts again when assessing tone, character or reader experience.
+4. Read editorial/WHOLE_BOOK_REVISION_PLAN.md to understand current priorities and dependencies when the task relates to the whole-book revision.
+5. Read CHAPTER_GUIDE.md to locate relevant sections.
+6. Read only relevant headings in STORY.md; do not load the whole bible by default.
+7. Read the relevant parts of editorial/VOICE_AND_DIALOGUE_GUIDANCE.md when writing or revising character dialogue, character knowledge or humour.
+8. If the task touches the INTEGRAL framework, the five systems, technology, resource coordination, transition or federation, read the relevant parts of editorial/INTEGRAL_IN_STORY.md and editorial/INTEGRAL_TRANSITION.md. The transition note is grounded in the published white paper's transition chapter and ITC module overview; use it to distinguish Ballywobble's proto-node from later, more integrated arrangements.
+9. If a task depends on real-world technical, agricultural, economic, legal, environmental or historical plausibility, consult the relevant research note in research/ and verify important claims against its cited primary or authoritative sources. Do not load the whole research library by default.
+10. If asked to create or revise reader-facing supplemental content, consult the matching research note and companion guidance first.
+11. Read story/manifest.json to identify the target fragment and neighbours.
+12. Read the target chapter and only adjacent material needed for continuity.
+13. Do not read index.html for prose-editing tasks.
+14. Use AI_TASK_TEMPLATE.md as the starting prompt for a focused writing task.
 
 ## Editing rules
-- Work on one chapter or interlude per task unless asked otherwise.
+- Work on one chapter or interlude per task unless the author explicitly asks for a broader pass.
 - Edit only the requested fragment; do not rewrite or summarise other chapters.
 - Fragments are HTML, not Markdown. Preserve valid HTML, classes, IDs, figures, links and semantic structure.
 - Preserve inline strong/emphasis, paragraph boundaries and horizontal-rule dividers.
@@ -40,9 +44,14 @@
 - Keep character knowledge distinct. Mrs Kavanagh's expertise is accounting and small-business administration, not INTEGRAL. Ines knows more about the framework but is fallible and still learning how it works in practice.
 - Let people discover answers together. Do not make one character the automatic source of every solution.
 - Keep participation genuinely voluntary. Do not introduce routine household rounds, unsolicited welfare visits or checks on people who have not asked for help. Characters may offer help in conversation, but the other person must be free to decline; silence is not consent or evidence that everything is fine. Build feedback from voluntary reports, work people have chosen to do and reviews of outcomes.
-- Trust the reader with characters' reservations. Do not have every villager repeatedly announce that they are not joining, signing up or being counted. Let suspicion of collective activity emerge occasionally through a remark, hesitation or choice; do not make the Shed constantly defend itself. Hob's reluctance to put his name in the Ledger should remain quiet and understated, with his eventual decision in Chapter Ten preserved.
+- Trust the reader with characters' reservations. Do not have every villager repeatedly announce that they are not joining, signing up or being counted. Let suspicion of collective activity emerge occasionally through a remark, hesitation or choice; do not make the Shed constantly defend itself. Hob's reluctance to put his name in the Ledger should remain quiet and understated, with his eventual decision in Chapter Ten preserved unless the author changes it.
 - No new exclamation marks in narration. Show the system in use; do not explain it at length.
 - When using INTEGRAL concepts, follow editorial/INTEGRAL_IN_STORY.md and distinguish the framework as described there from the village's partial, existing arrangements. Do not silently turn the Board into a complete CDS, the Notebook into a complete OAD library, or the Ledger into the full ITC model.
+- Apply the governing test from editorial/EDITORIAL_CHARTER.md: a change must improve the credibility of the INTEGRAL model without making the village or its people less believable.
+- The current Ledger/ITC arrangement is a priority for redesign, not a licence to invent a replacement. Do not preserve its currency-like mechanics by default, and do not remove or replace it in story canon until the author has approved the proposed mechanism and affected-scene plan.
+- A system should enter a scene because a human or practical need makes it useful. Do not insert terminology, software features or exposition solely to demonstrate a framework component.
+- Keep ordinary village life, humour, social occasions, local businesses, family commitments and character-specific imperfections. Not every scene needs to advance the INTEGRAL thread.
+- Distinguish an editorial recommendation from an approved canon change. If a proposed edit affects mechanics, money, access, consent, ownership, chronology, character motivation or an unresolved ending, explain the change and obtain author approval before treating it as canon.
 
 ## Research and companion rules
 - Keep three layers distinct: research (what reliable sources support), story canon (what happens in the novel), and reader companion (an accessible explanation for readers). Never let a research note silently change canon.
@@ -79,7 +88,6 @@ Do not run old tools/split.py or tools/reassemble.py; they belong to the previou
 - Report changed files and continuity implications.
 - Add a concise CHANGELOG.md entry for substantive story changes or meaningful project-structure changes.
 
-
 ## Community spaces and hall use
 Keep the purposes of the village's spaces distinct:
 - The Shed is the workshop, tool library and place for practical work.
@@ -87,7 +95,6 @@ Keep the purposes of the village's spaces distinct:
 - The community hall storeroom is rented by Odd Jobs from the parish and used for the food reserve only. The rent is paid in euros and must remain visible as an operating cost.
 - Renting the storeroom does not grant use of the main hall. Any larger event there needs a separate booking and payment; the storm gathering is a one-off, not a regular meeting pattern.
 Do not turn the community hall into a second headquarters. Routine meetings, Ledger learning and discussions belong at Stella's or the Shed; stock checks and reserve maintenance belong in the rented storeroom.
-
 
 ## Private work and shared contributions
 Keep the boundary clear between private services and work that builds shared node capacity:
