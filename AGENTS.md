@@ -4,6 +4,7 @@
 - STORY.md is canon for plot, characters, timeline, themes and open decisions.
 - CHAPTER_GUIDE.md is a navigation aid and concise chapter summary; it does not override canon.
 - editorial/INTEGRAL_IN_STORY.md is the framework reference for INTEGRAL principles and their possible story applications. It does not override STORY.md or establish new canon.
+- editorial/INTEGRAL_TRANSITION.md records the checked transition logic and the story's current position within it. It is an editorial guardrail, not new plot canon; STORY.md remains authoritative.
 - editorial/BOARD_AND_GAUGE.md records the approved practical implementation of the Board and annoyance gauge; STORY.md remains the concise canon authority.
 - editorial/VOICE_AND_DIALOGUE_GUIDANCE.md records the agreed editorial direction for character knowledge, voice, dialogue rhythm and humour. Use it alongside STORY.md; it does not authorise changes to plot canon.
 - research/ contains the author-facing evidence library: background research, source links, practical constraints and confidence notes. Research informs plausibility but does not establish story canon.
@@ -19,7 +20,7 @@
 3. Read CHAPTER_GUIDE.md to locate relevant sections.
 4. Read only relevant headings in STORY.md; do not load the whole bible by default.
 5. Read the relevant parts of editorial/VOICE_AND_DIALOGUE_GUIDANCE.md when writing or revising character dialogue, character knowledge or humour.
-6. If the task touches the INTEGRAL framework, the five systems, technology, resource coordination or federation, read the relevant parts of editorial/INTEGRAL_IN_STORY.md as well.
+6. If the task touches the INTEGRAL framework, the five systems, technology, resource coordination, transition or federation, read the relevant parts of editorial/INTEGRAL_IN_STORY.md and editorial/INTEGRAL_TRANSITION.md. The transition note is grounded in the published white paper's transition chapter and ITC module overview; use it to distinguish Ballywobble's proto-node from later, more integrated arrangements.
 7. If a task depends on real-world technical, agricultural, economic, legal, environmental or historical plausibility, consult the relevant research note in research/ and verify important claims against its cited primary or authoritative sources. Do not load the whole research library by default.
 8. If asked to create or revise reader-facing supplemental content, consult the matching research note and companion guidance first.
 9. Read story/manifest.json to identify the target fragment and neighbours.
