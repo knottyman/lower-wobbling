@@ -1,6 +1,6 @@
 # Unreleased
 
-- Reworked Chapter Five to distinguish private paid work from contributions to shared node capacity. O'Leary's gutter repair is quoted and paid for through Odd Jobs in euros, outside the Ledger; the lower field remains a rented asset, not a land donation. Gerard's questions now expose this boundary and lead naturally to his consideration of sharing stored materials. Updated the story bible, chapter guide, agent guidance and generated website.
+- Corrected Chapter Five's private repair accounting: O'Leary's payment is recorded as co-operative income and, after direct costs, supports the greenhouse fund. Sam and Piotr contribute their time; they receive no wages, and the job stays out of the Ledger. Updated the story bible, chapter guide, agent guidance and generated website.
 
 - Reworked Chapter Five's Ledger introduction so it grows from ordinary conversations, shared skills and practical jobs; understated Hob's reluctance to put his name to the book; removed repeated membership disclaimers; and replaced the confusing gutter-category exchange with a clear decision to prevent water damage. Updated the story bible, chapter guide and agent/dialogue guidance.
 
