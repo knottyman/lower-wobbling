@@ -192,6 +192,17 @@ When data centres or other large infrastructure appear:
 
 Do not turn this into a separate data-centre thriller or a speech about the future. Keep the discussion brief, character-led and unresolved. Ines can see the potential; Sam can question who pays and who benefits; Mabel can insist on plain answers. All three must have a point. The village's response is to ask better questions and seek evidence, not to pretend that one meeting can settle a national infrastructure decision.
 
+## Ballywobble geography and map
+
+The published village map is an illustrative continuity aid, not a measured survey. Keep its broad relationships consistent:
+
+- The village centre contains Stella's café, O'Driscoll's hardware shop, the Shed and the church. The community hall is on the O'Leary/field side, near the lower-field turn-off.
+- Sam's house and four sheds stand beside the main road, at the foot of the lane down to Michael's farm. Mrs Kavanagh's house is directly across the road from Sam.
+- Michael's farm is down the lane, not directly on the main road. Mabel's house is further along that lane, beyond Michael's.
+- It is about a ten-minute walk from Sam and Mrs Kavanagh's area to the village centre.
+- O'Leary's farmhouse is about fifteen minutes further along the main road beyond the lower-field turn-off. The lower field is reached by a separate track from that turn-off and lies beside the river; the farmhouse is not beside the river.
+- Sam and O'Leary are on opposite sides of the village. Sam is nowhere near the river. Keep the rural spacing generous; the map is not to scale.
+
 ## Structure
 
 | # | Section | Kicker | Function |

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="map-title map-desc">
+<title id="map-title">A map of Ballywobble and the surrounding lanes</title>
+<desc id="map-desc">An illustrative village map. O'Leary's farmhouse lies beyond the lower-field turn-off to the west. The lower field and greenhouse are reached by a separate track beside the river. The village centre contains the café, hardware shop, Shed and church. Sam's house and four sheds lie east of the village, with Mrs Kavanagh's house opposite. A lane from Sam's leads to Michael's farm and then Mabel's house.</desc>
+<defs>
+  <pattern id="field" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18L18 0" stroke="#d8dfc7" stroke-width="1"/></pattern>
+  <pattern id="woods" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M4 18Q1 8 10 5Q19 8 16 18Z" fill="#78916c" opacity=".55"/></pattern>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#4c5944" flood-opacity=".12"/></filter>
+  <style>
+    .ink{fill:#34382e;font-family:Georgia,serif}.small{font-size:20px}.label{font-size:25px;font-weight:600}.tiny{font-size:17px;letter-spacing:1px}.road-edge{fill:none;stroke:#b8ad96;stroke-width:35;stroke-linecap:round;stroke-linejoin:round}.road{fill:none;stroke:#f6f0df;stroke-width:27;stroke-linecap:round;stroke-linejoin:round}.lane-edge{fill:none;stroke:#b8ad96;stroke-width:19;stroke-linecap:round;stroke-linejoin:round}.lane{fill:none;stroke:#f6f0df;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}.building{fill:#e9d8bd;stroke:#75644d;stroke-width:2}.roof{fill:#9d6652;stroke:#76513f;stroke-width:2}.note{font-family:Arial,sans-serif;fill:#656b59;font-size:17px}.pin{fill:#fffaf0;stroke:#8b775b;stroke-width:2}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="#f3f0e5"/>
+<path d="M0 0H1440V900H0Z" fill="#f3f0e5"/>
+<!-- hedgerows and fields -->
+<path d="M0 95Q220 35 400 105T760 90T1120 105T1440 65V0H0Z" fill="#e1e8d4"/>
+<path d="M0 680Q190 620 360 690T720 680T1080 700T1440 650V900H0Z" fill="#e3e9d6"/>
+<path d="M0 170L280 135L340 280L90 330Z" fill="url(#field)" opacity=".8"/>
+<path d="M1050 105L1390 130L1410 330L1090 310Z" fill="url(#field)" opacity=".8"/>
+<path d="M35 700Q180 650 320 710L330 860H0Z" fill="url(#woods)" opacity=".7"/>
+<path d="M1130 700Q1280 650 1440 710V900H1150Z" fill="url(#woods)" opacity=".45"/>
+<g fill="none" stroke="#9eaa8d" stroke-width="4" stroke-dasharray="3 9" opacity=".8"><path d="M30 390Q180 350 330 395T640 380T950 400T1400 365"/><path d="M70 600Q220 560 370 610T680 590T1020 610T1390 575"/></g>
+<!-- river, only beside lower field -->
+<path d="M480 880Q530 820 505 770T555 675Q600 625 570 575" fill="none" stroke="#9fc3c5" stroke-width="34" stroke-linecap="round"/>
+<path d="M480 880Q530 820 505 770T555 675Q600 625 570 575" fill="none" stroke="#6fabb2" stroke-width="18" stroke-linecap="round"/>
+<text x="430" y="845" class="ink small" fill="#527e84">River</text>
+<!-- lower field boundary -->
+<path d="M250 570Q370 520 520 565L610 760Q455 800 320 735Z" fill="#dbe5c9" stroke="#9eaa8d" stroke-width="3"/>
+<path d="M250 570Q370 520 520 565L610 760Q455 800 320 735Z" fill="url(#field)" opacity=".8"/>
+<text x="385" y="640" class="ink label" text-anchor="middle">O'Leary's lower field</text>
+<text x="385" y="671" class="note" text-anchor="middle">market garden &amp; greenhouse</text>
+<!-- greenhouse symbol -->
+<g transform="translate(390 690)" filter="url(#soft)"><path d="M0 35L48 0L96 35V78H0Z" fill="#d9e8dd" stroke="#64816e" stroke-width="3"/><path d="M48 0V78M0 35H96" stroke="#64816e" stroke-width="2"/><path d="M10 78V36L48 8L86 36V78" fill="none" stroke="#64816e" stroke-width="2"/></g>
+<!-- main road -->
+<path class="road-edge" d="M45 450Q210 430 360 450T650 438T930 450T1190 440T1400 455"/>
+<path class="road" d="M45 450Q210 430 360 450T650 438T930 450T1190 440T1400 455"/>
+<text x="720" y="500" class="note" text-anchor="middle">Main road through the valley</text>
+<!-- field access track, separate from farmhouse -->
+<path class="lane-edge" d="M540 445Q520 505 470 555L430 605"/>
+<path class="lane" d="M540 445Q520 505 470 555L430 605"/>
+<text x="560" y="550" class="note" transform="rotate(-48 560 550)">Lower-field track</text>
+<!-- village hall near turnoff -->
+<g transform="translate(600 330)" filter="url(#soft)"><rect x="0" y="25" width="115" height="70" class="building"/><path d="M-8 28L57 0L123 28Z" class="roof"/><rect x="48" y="55" width="22" height="40" fill="#9d8064"/><rect x="14" y="48" width="20" height="18" fill="#b8d0cf"/><rect x="82" y="48" width="20" height="18" fill="#b8d0cf"/></g>
+<text x="658" y="315" class="ink label" text-anchor="middle">Community hall</text>
+<text x="658" y="340" class="note" text-anchor="middle">near the field turn-off</text>
+<!-- village centre -->
+<g transform="translate(795 325)" filter="url(#soft)">
+  <g><rect x="0" y="35" width="110" height="78" class="building"/><path d="M-8 37L55 7L118 37Z" class="roof"/><rect x="17" y="60" width="25" height="25" fill="#b8d0cf"/><rect x="66" y="60" width="25" height="53" fill="#9d8064"/></g>
+  <g transform="translate(130 4)"><rect x="0" y="35" width="105" height="78" class="building"/><path d="M-8 37L52 7L113 37Z" fill="#6f8061" stroke="#53634d" stroke-width="2"/><rect x="17" y="60" width="25" height="25" fill="#b8d0cf"/><rect x="65" y="60" width="24" height="53" fill="#9d8064"/></g>
+  <g transform="translate(258 15)"><rect x="0" y="35" width="94" height="70" class="building"/><path d="M-8 37L47 7L102 37Z" class="roof"/><rect x="37" y="59" width="23" height="46" fill="#9d8064"/></g>
+  <g transform="translate(390 -8)"><rect x="0" y="45" width="76" height="80" fill="#e7dfca" stroke="#75644d" stroke-width="2"/><path d="M-9 47L38 8L85 47Z" fill="#8d8d78" stroke="#75644d" stroke-width="2"/><path d="M38 8V-22M28 -9H48" stroke="#75644d" stroke-width="4"/><rect x="29" y="82" width="18" height="43" fill="#9d8064"/></g>
+</g>
+<text x="850" y="305" class="ink label" text-anchor="middle">Stella's café</text>
+<text x="980" y="292" class="ink label" text-anchor="middle">O'Driscoll's</text>
+<text x="980" y="316" class="note" text-anchor="middle">hardware shop</text>
+<text x="1100" y="310" class="ink label" text-anchor="middle">The Shed</text>
+<text x="1220" y="292" class="ink label" text-anchor="middle">Church</text>
+<!-- subtle housing estate behind village -->
+<g opacity=".62" transform="translate(875 145)"><g fill="#e8dcc8" stroke="#9b8a72" stroke-width="1.5"><path d="M0 28L28 10L56 28V62H0Z"/><path d="M70 28L98 10L126 28V62H70Z"/><path d="M140 28L168 10L196 28V62H140Z"/></g><g fill="#9d8064"><rect x="22" y="42" width="12" height="20"/><rect x="92" y="42" width="12" height="20"/><rect x="162" y="42" width="12" height="20"/></g></g>
+<text x="975" y="132" class="note" text-anchor="middle">A few newer houses</text>
+<!-- O'Leary farmhouse west beyond turnoff -->
+<g transform="translate(95 320)" filter="url(#soft)"><rect x="0" y="40" width="125" height="78" class="building"/><path d="M-10 42L62 0L135 42Z" class="roof"/><rect x="18" y="65" width="25" height="25" fill="#b8d0cf"/><rect x="82" y="65" width="25" height="25" fill="#b8d0cf"/><rect x="53" y="82" width="23" height="36" fill="#9d8064"/></g>
+<text x="155" y="292" class="ink label" text-anchor="middle">O'Leary's farmhouse</text>
+<text x="155" y="420" class="note" text-anchor="middle">about 15 minutes beyond</text>
+<text x="155" y="442" class="note" text-anchor="middle">the lower-field turn-off</text>
+<!-- Sam and Kavanagh opposite each other -->
+<g transform="translate(1235 320)" filter="url(#soft)"><rect x="0" y="35" width="105" height="75" class="building"/><path d="M-9 37L52 4L114 37Z" class="roof"/><rect x="15" y="58" width="24" height="22" fill="#b8d0cf"/><rect x="67" y="58" width="23" height="52" fill="#9d8064"/></g>
+<text x="1285" y="292" class="ink label" text-anchor="middle">Sam's house</text>
+<!-- four sheds -->
+<g fill="#c6b89f" stroke="#75644d" stroke-width="2">
+<rect x="1350" y="335" width="34" height="28"/><path d="M1346 336L1367 321L1388 336Z" class="roof"/>
+<rect x="1390" y="335" width="34" height="28"/><path d="M1386 336L1407 321L1428 336Z" class="roof"/>
+<rect x="1350" y="375" width="34" height="28"/><path d="M1346 376L1367 361L1388 376Z" class="roof"/>
+<rect x="1390" y="375" width="34" height="28"/><path d="M1386 376L1407 361L1428 376Z" class="roof"/>
+</g>
+<text x="1386" y="425" class="note" text-anchor="middle">four sheds</text>
+<g transform="translate(1190 535)" filter="url(#soft)"><rect x="0" y="35" width="105" height="75" class="building"/><path d="M-9 37L52 4L114 37Z" class="roof"/><rect x="15" y="58" width="24" height="22" fill="#b8d0cf"/><rect x="67" y="58" width="23" height="52" fill="#9d8064"/></g>
+<text x="1240" y="665" class="ink label" text-anchor="middle">Mrs Kavanagh's house</text>
+<text x="1240" y="690" class="note" text-anchor="middle">directly opposite Sam</text>
+<!-- walking route to village -->
+<path d="M1230 460Q1135 535 1040 470T850 455" fill="none" stroke="#a27c4f" stroke-width="3" stroke-dasharray="9 9"/>
+<rect x="1030" y="520" width="190" height="48" rx="22" fill="#fbf8ef" stroke="#c6b99f"/>
+<text x="1125" y="550" class="note" text-anchor="middle">about 10 minutes' walk</text>
+<!-- lane from Sam to Michael then Mabel -->
+<path class="lane-edge" d="M1300 455Q1345 520 1300 590T1255 760"/>
+<path class="lane" d="M1300 455Q1345 520 1300 590T1255 760"/>
+<text x="1365" y="610" class="note" transform="rotate(80 1365 610)">Lane to the farms</text>
+<g transform="translate(1210 635)" filter="url(#soft)"><rect x="0" y="28" width="105" height="65" class="building"/><path d="M-8 30L52 0L113 30Z" class="roof"/><rect x="16" y="50" width="22" height="20" fill="#b8d0cf"/><rect x="68" y="50" width="22" height="43" fill="#9d8064"/></g>
+<text x="1262" y="620" class="ink label" text-anchor="middle">Michael's farm</text>
+<g transform="translate(1220 770)" filter="url(#soft)"><rect x="0" y="28" width="100" height="62" class="building"/><path d="M-8 30L50 0L108 30Z" class="roof"/><rect x="15" y="49" width="22" height="20" fill="#b8d0cf"/><rect x="65" y="49" width="22" height="41" fill="#9d8064"/></g>
+<text x="1270" y="755" class="ink label" text-anchor="middle">Mabel's house</text>
+<text x="1330" y="875" class="note" text-anchor="middle">further along the lane</text>
+<!-- map furniture -->
+<g transform="translate(1320 55)"><path d="M0 58V0M0 0L-12 20M0 0L12 20" stroke="#58624f" stroke-width="4" fill="none"/><text x="0" y="82" class="note" text-anchor="middle">N</text></g>
+<text x="48" y="58" class="ink" font-size="31" font-weight="600">Ballywobble</text>
+<text x="48" y="87" class="note">West Cork · village and surrounding lanes</text>
+<text x="48" y="855" class="note">Schematic map — not to scale</text>
+</svg>
