@@ -48,9 +48,9 @@ The answer is not to add repeated disclaimers about people refusing to join. Kee
 
 ### Priority 3 — Make CDS more than a meeting or objection gauge
 
-The Board and gauge are useful local footholds. Review whether scenes show enough of the actual work around a decision: framing the issue, gathering relevant evidence, identifying constraints and affected interests, considering objections, recording the decision and checking its effects.
+**Whole-book audit completed; recommendations documented in [CDS_WHOLE_BOOK_AUDIT.md](CDS_WHOLE_BOOK_AUDIT.md).** Chapter Four is the strongest existing example: a substantive objection narrows a proposal before the cooperative commits to a lease. The audit identifies a conceptual risk in the current individual-veto explanation, questions about decision standing and outside expertise, the need to make evidence and decision records more visible, and opportunities in Chapters Six, Eight, Ten and Eleven. No story prose has been changed by the audit.
 
-Do not turn every conversation into a formal process or make the Board a complete CDS implementation.
+The next author-approved pass should make a few precise adjustments rather than introduce a recurring formal meeting structure. Do not turn every conversation into a formal process or make the Board a complete CDS implementation.
 
 ### Priority 4 — Make OAD, COS and FRS visibly useful
 
