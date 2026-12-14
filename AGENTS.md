@@ -9,6 +9,7 @@
 - editorial/INTEGRAL_TRANSITION.md records the checked transition logic and the story's current position within it. It is an editorial guardrail, not new plot canon; STORY.md remains authoritative.
 - editorial/ITC_AND_WORK_RECORD_REDRAFT.md records the approved work-record mechanism that replaced the time-credit Ledger, its affected-scene map and the distinction from genuine ITC. Treat it as continuity guidance for future story work.
 - editorial/BOARD_AND_GAUGE.md records the approved practical implementation of the Board and annoyance gauge; STORY.md remains the concise canon authority.
+- editorial/CDS_WHOLE_BOOK_AUDIT.md records the whole-book CDS assessment and author-review recommendations. It is an audit, not permission to change story canon or prose; consult it before CDS-related revisions.
 - editorial/VOICE_AND_DIALOGUE_GUIDANCE.md records the agreed editorial direction for character knowledge, voice, dialogue rhythm and humour. Use it alongside STORY.md; it does not authorise changes to plot canon.
 - research/ contains the author-facing evidence library: background research, source links, practical constraints and confidence notes. Research informs plausibility but does not establish story canon.
 - companion/ contains reader-facing supplemental material. It should be accessible and engaging, and must remain consistent with the novel and the underlying research.
