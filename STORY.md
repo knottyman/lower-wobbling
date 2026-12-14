@@ -128,13 +128,46 @@ village self-sufficient.
   a much wider food system, but the village's current production is modest
   and partial.
 
-The detailed editorial reference is
-[`editorial/INTEGRAL_IN_STORY.md`](editorial/INTEGRAL_IN_STORY.md). It is
-based on the author's supplied plain-English guide to the technical paper;
-consult it when developing scenes involving the five systems, technology,
-resource coordination or federation. `STORY.md` remains the authority for
-canon. Any change to established mechanics or unresolved story decisions
-requires the author's approval.
+The detailed editorial references are
+[`editorial/INTEGRAL_IN_STORY.md`](editorial/INTEGRAL_IN_STORY.md) and
+[`editorial/INTEGRAL_TRANSITION.md`](editorial/INTEGRAL_TRANSITION.md).
+The latter checks the story's direction against the transition chapter and
+the ITC module overview in the published INTEGRAL white paper. Consult both
+when developing scenes involving the five systems, technology, resource
+coordination or federation. `STORY.md` remains the authority for canon.
+Any change to established mechanics or unresolved story decisions requires
+the author's approval.
+
+**Where Ballywobble sits in the transition:** the Shed and Odd Jobs are best
+understood as a substantial **proto-node**, not a completed INTEGRAL node or
+a miniature version of the finished system. The village has moved beyond
+informal mutual aid: it has a cooperative, a Board, shared designs and
+records, work groups, a Ledger and practical reviews. But these are local,
+partial arrangements. They do not yet provide the full protocols,
+interoperability, weighted ITC valuation or integrated feedback architecture
+described in the white paper. Do not assign Ballywobble a later formal stage
+or imply that it has switched systems.
+
+The transition is gradual and function-led. Each system becomes more
+structured only when the work creates a real need for it; the group can
+adapt, pause or simplify. Other villages may copy a useful design or
+practice without copying Ballywobble's organisation. Participation remains
+voluntary, and growth is demonstrated through useful work rather than
+recruitment, ideological agreement or pressure to become a member.
+
+The existing economy remains present. Euro costs, rent, wages outside the
+cooperative, suppliers, taxes and household bills do not vanish because the
+Shed works well. Odd Jobs' current euro-facing arrangements are part of this
+early hybrid reality; they must not be described as a fully developed
+INTEGRAL Interface Cooperative. In particular, do not retrofit the white
+paper's internal ITC-based labour recognition onto a story transaction
+where the canon says people gave time to earn project income. Keep the
+boundary and the project purpose explicit.
+
+The longer direction is toward deeper cooperation between nodes and the
+gradual transfer of particular functions when an alternative can reliably
+perform them. It is not a sudden village-wide conversion, a fixed timetable,
+or a promise that scarcity and disagreement disappear.
 
 ## Technology, AI and shared infrastructure
 
