@@ -10,8 +10,9 @@ A small West Cork village starts by growing better lettuce and gradually builds
 a community workshop, greenhouse, tool-lending arrangement and practical
 records for organising shared work. The Shed is the informal workshop and volunteer network, not a separate
 legal organisation. Ballywobble Odd Jobs is the registered co-operative: it
-handles paid work and euro purchases, holds leases and owns shared assets. The
-Ledger records contributions inside the community.
+handles paid work and euro purchases, holds leases and owns shared assets. The work records show what shared jobs
+need doing, what resources they require, who has freely accepted a task, and
+what was completed or needs follow-up.
 The arrangement attracts suspicion, online misreadings and a bank risk officer
 who cannot classify it. When another village asks for help, the people of
 Ballywobble discover that their way of organising cannot simply be copied.
