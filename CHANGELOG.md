@@ -1,5 +1,11 @@
 # Unreleased
 
+- Replaced Ballywobble's personal time-credit Ledger with practical records for shared tasks, resources, voluntary commitments, completed work, maintenance and outcomes. Revised Chapters One, Two, Four, Five, Six, Seven, Eight, Nine and Ten, the storm-review thread, birthday interlude and epilogue, appendix, story bible, chapter guide, agent guidance and INTEGRAL reference. Removed personal credit balances, minute-priced food and the idea that contribution earns access. Hob now declines a standing list and later accepts one bounded maintenance task. The records are early COS/FRS practices, not ITCs. Updated the site contents and rebuilt the generated page from the manifest fragments; chapter-section presence was checked against the manifest.
+
+- Added `editorial/ITC_AND_WORK_RECORD_REDRAFT.md` as the design and continuity reference for the approved work-record mechanism, including the distinction between local COS/FRS records and genuine future ITC.
+
+- Added a durable editorial charter and staged whole-book revision plan to protect Ballywobble's character and humour while strengthening fidelity to the INTEGRAL model. Updated agent and chapter guidance; no chapter prose or story canon changed.
+
 - Corrected Chapter Five's private repair accounting: O'Leary's payment is recorded as co-operative income and, after direct costs, supports the greenhouse fund. Sam and Piotr contribute their time; they receive no wages, and the job stays out of the Ledger. Updated the story bible, chapter guide, agent guidance and generated website.
 
 - Reworked Chapter Five's Ledger introduction so it grows from ordinary conversations, shared skills and practical jobs; understated Hob's reluctance to put his name to the book; removed repeated membership disclaimers; and replaced the confusing gutter-category exchange with a clear decision to prevent water damage. Updated the story bible, chapter guide and agent/dialogue guidance.

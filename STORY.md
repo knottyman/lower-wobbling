@@ -9,10 +9,10 @@
 
 ## Logline
 
-An ordinary West Cork village builds a shed, a greenhouse, and a
-time-credit ledger, and accidentally invents a way of organising itself
-that a bank risk assessor cannot classify and the internet cannot stop
-misreading.
+An ordinary West Cork village builds a shed, a greenhouse and a set of
+practical ways to organise shared work, and gradually discovers a way of
+working together that a bank risk assessor cannot classify and the internet
+cannot stop misreading.
 
 ## Tone and voice
 
@@ -55,9 +55,9 @@ The underlying five-system architecture belongs to INTEGRAL, not to the
 villagers' local experiments. The framework's author is developing software
 around that architecture, with the practical purpose of making it easier for
 communities to create and maintain nodes. The software is still in
-development during the story. Ballywobble's Board, Notebook, Ledger, Rota
-and local records remain partial, locally shaped arrangements; the villagers
-decide what their community needs and how to use the tools available.
+development during the story. Ballywobble's Board, Notebook, Rota, task
+sheets and local records remain partial, locally shaped arrangements; the
+villagers decide what their community needs and how to use the tools available.
 
 The five connected systems are:
 - **CDS — Collaborative Decision System:** proposals, concerns, degrees of
@@ -65,9 +65,11 @@ The five connected systems are:
 - **OAD — Open Access Design:** shared designs and instructions that can be
   reused and improved, with attention to materials, repair, lifespan and
   environmental impact.
-- **ITC — Integral Time Credits:** contribution records and access values;
-  credits are not money and are not intended to become a tradable store of
-  power.
+- **ITC — Integral Time Credits:** a system for recognising verified
+  operational labour and informing fair access through context-sensitive
+  signals. Mature ITC is not a timebank or currency: it draws on information
+  from the other systems, applies contextual and ecological constraints, and
+  includes safeguards for universal access to essentials.
 - **COS — Cooperative Organization System:** cooperative coordination of
   people, skills, tasks, materials and production.
 - **FRS — Feedback & Review System:** monitoring outcomes and sending
@@ -90,18 +92,21 @@ system or a luxury to be considered only after practical needs are met.
 Shared meals, celebrations and hospitality use real resources and people's
 time, so they should be visible in planning and review. Providers must be
 properly compensated where payment is due; participation remains voluntary;
-and no one earns access to a celebration through Ledger contributions.
+and no one earns access to a celebration through recorded work.
 The village can make room for enjoyment without promising unlimited events
 or quietly transferring their costs to the people who host them.
 
 **The current Shed is an early and partial arrangement, not a fully
 implemented INTEGRAL node.** The Board has some family resemblance to the
-CDS; Ines's Notebook is a foothold for shared design knowledge; the Ledger
-shares some principles with ITC but is not automatically the full ITC model;
-the Rota and work groups are early cooperative coordination; and the
-villagers' practical reviews are beginnings of feedback and monitoring.
-These distinctions matter. Do not silently retrofit the full framework
-onto established story mechanisms.
+CDS; Ines's Notebook is a foothold for shared design knowledge; the Rota,
+work folder and task sheets are early COS practices; and the villagers'
+practical reviews are beginnings of feedback and monitoring. The records
+help organise shared work and preserve operational learning. They are not
+ITCs, do not create personal balances and do not determine who deserves
+access to food, tools or help. Ballywobble does not yet have the integrated
+information or protocols required to implement ITC. These distinctions
+matter. Do not silently retrofit the full framework onto established story
+mechanisms.
 
 ## Food production and seasonality
 
@@ -142,10 +147,10 @@ the author's approval.
 understood as a substantial **proto-node**, not a completed INTEGRAL node or
 a miniature version of the finished system. The village has moved beyond
 informal mutual aid: it has a cooperative, a Board, shared designs and
-records, work groups, a Ledger and practical reviews. But these are local,
-partial arrangements. They do not yet provide the full protocols,
-interoperability, weighted ITC valuation or integrated feedback architecture
-described in the white paper. Do not assign Ballywobble a later formal stage
+records, work groups, practical task and maintenance records, and reviews.
+But these are local, partial arrangements. They do not yet provide the full
+protocols, interoperability, context-weighted ITC valuation or integrated
+feedback architecture described in the white paper. Do not assign Ballywobble a later formal stage
 or imply that it has switched systems.
 
 The transition is gradual and function-led. Each system becomes more
@@ -182,7 +187,7 @@ When data centres or other large infrastructure appear:
 - Keep the framework accurate: CDS can structure how proposals, concerns, objections and decisions are handled; OAD can make designs and performance information open to scrutiny; COS can coordinate people and resources; FRS can compare actual outcomes with what was promised. Ballywobble's current arrangements are only early, partial analogues, not a fully implemented system.
 - AI may help analyse options or coordinate demand, but it must not silently decide whose needs take priority. Technical systems can inform choices; people affected by those choices must be able to examine and shape them.
 - Treat employment as more than a question of whether a task can be automated. Ask who owns the technology, who receives the productivity gains, whether work is transformed or removed, and whether people have a say in that transition. Show plausible changes to actual tasks rather than treating every new system as an immediate redundancy. Time saved might mean shorter hours, different responsibilities, higher output or fewer jobs; the people doing the work do not necessarily decide which.
-- Keep household security visible. Mortgage or rent, heating and ordinary bills do not fall automatically when a task becomes quicker. Ballywobble's Ledger can record contributions and help coordinate local work, but it is not wages and cannot replace the euro income or outside services households still need. Do not let community cooperation become a convenient answer to lost income.
+- Keep household security visible. Mortgage or rent, heating and ordinary bills do not fall automatically when a task becomes quicker. Ballywobble's work records can help coordinate local projects, but they are not wages and cannot replace the euro income or outside services households still need. Do not let community cooperation become a convenient answer to lost income.
 - Chapter Eleven's Drumroe accounts worker is a brief, unnamed example, not a new recurring character or a resolved employment subplot. Her concern is not that useful technology exists; it is that nobody has explained what happens to her hours, income and responsibilities when the work changes.
 
 Do not turn this into a separate data-centre thriller or a speech about the future. Keep the discussion brief, character-led and unresolved. Ines can see the potential; Sam can question who pays and who benefits; Mabel can insist on plain answers. All three must have a point. The village's response is to ask better questions and seek evidence, not to pretend that one meeting can settle a national infrastructure decision.
@@ -193,15 +198,15 @@ Do not turn this into a separate data-centre thriller or a speech about the futu
 |---|---------|--------|----------|
 | — | prologue | Prologue | Frame: viral misreading. Introduces Wolesley. |
 | 1 | the-lettuce | Chapter One | Inciting incident: lettuce, Mabel, Ines, the bucket. |
-| 2 | the-money | Chapter Two | Mrs Kavanagh; Odd Jobs co-op; the one-way valve. |
+| 2 | the-money | Chapter Two | Mrs Kavanagh; Odd Jobs co-op; the boundary between euro accounts and shared work records. |
 | 3 | not-convinced | Chapter Three | McKenna, O'Driscoll; small-scale growing and the cost of shared tools. |
 | 4 | the-greenhouse | Chapter Four | The gathering, the Board, the Rota, the build. **Both gauge modes demonstrated here.** |
-| 5 | the-ledger | Chapter Five | The Ledger explained; Hob declines. |
+| 5 | the-ledger | Chapter Five | The work records explained; Hob declines a standing list and later accepts one bounded task. |
 | 6 | first-winter | Chapter Six | The storm; Gerard's reserve argument; the parish storeroom, rented by Odd Jobs for storage only, becomes the food reserve. The main hall is booked separately for the one-off storm gathering. Later-frame Wolesley visit: the storm record shows what held and what changed. |
-| 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the rented reserve storeroom. Donal learns the Ledger at the Shed; the ladder accident concerns Sam's main shed roof. Later-frame Wolesley visit: the tool library makes ownership, lending and safety responsibilities visible. |
+| 7 | the-ladders | Chapter Seven | O'Driscoll's fear; his old oak shelves go to the rented reserve storeroom. Donal learns to keep the work records at the Shed; the ladder accident concerns Sam's main shed roof. Later-frame Wolesley visit: the tool library makes ownership, lending and safety responsibilities visible. |
 | 8 | supply-chain | Chapter Eight | O'Driscoll becomes a supplier; the valve holds. |
 | 9 | the-reserve | Chapter Nine | The rented storeroom reserve is reviewed; the group meets at Stella's after the stock check. Recurring work becomes visible and is organised. Wolesley's final visit shows the maintenance rota, backups and separate records being checked together. |
-| 10 | the-visitors | Chapter Ten | Scaling questions; a regional data-centre proposal raises questions about energy, water and jobs; Hob signs; Aoife stung. |
+| 10 | the-visitors | Chapter Ten | Scaling questions; a regional data-centre proposal raises questions about energy, water and jobs; Hob accepts one bounded maintenance task; Aoife stung. |
 | 11 | next-village | Chapter Eleven | Drumroe; delivery coordination; a brief concern about AI and the future of office work. |
 | 12 | delivery-note | Chapter Twelve | The private delivery note; scaling ≠ copying. |
 | — | epilogue | Epilogue | Wolesley's report ("It is a shed."); the regional data-centre debate remains open. |
@@ -214,8 +219,8 @@ remains embedded in Chapter Ten rather than appearing as a separate block:
 |---|----------|------|----------|
 | i1 | between ch1 and ch2 | village noticeboard | Establishes Barry G.; the village's own crank. |
 | i2 | between ch4 and ch5 | r/cork thread | First r/cork appearance; the "who owns the greenhouse?" criticism; produces the ownership note. |
-| i3 | between ch6 and ch7 | r/cork thread | The "who audits the Ledger?" criticism; produces Donal as second record-keeper. |
-| i4 | inside ch10 (after Hob signs) | r/cork thread (screenshot, described) | The Aoife sting; produces shared contact role and the Ledger explainer. |
+| i3 | between ch6 and ch7 | r/cork thread | The "who checks the work records?" criticism; produces Donal as second record-keeper. |
+| i4 | inside ch10 (after Hob accepts a bounded task) | r/cork thread (screenshot, described) | The Aoife sting; produces shared contact role and the work-record explainer. |
 | i5 | after ch9, before ch10 | birthday supper | Mabel's 72nd birthday at Stella's; the village confronts the real costs of hospitality and begins considering social and cultural occasions as part of its shared resource planning. |
 | i6 | after epilogue | r/cork thread | The thread outlives the story; HealyPass comes round; Barry doesn't. |
 
@@ -251,7 +256,7 @@ notice it happening. That is how she comes across, not a sign that she
 knows everything. Her charm is part of her presence, not her whole
 personality. She has dark brown, naturally wavy, shoulder-length hair
 and brown eyes. Reads forums (the Integral Site), watches and listens widely,
-writes things down, helps shape the local Ledger and Board, and connects
+writes things down, helps shape the local work records and Board, and connects
 village questions to the wider INTEGRAL framework. She does not invent the
 five-system architecture or build its core software. She encounters
 forceful systems critiques but is selective rather than a disciple: keep
@@ -279,17 +284,20 @@ charging. His arc: from "his wife made him" to the person who says "we
 shouldn't promise what we haven't got."
 
 **Hob** (Robert Hobbs; older; fixes things; says little). The conscience.
-Refuses the Ledger for two years because he has seen debt poison families.
-Show his reluctance to put his name to it through hesitation and a few plain
-words, not a long speech or repeated declarations. His arc: declines →
-watches → signs, quietly, when Gerard talks to him. He is the story's moral
-centre and must never become a spokesman. He signs in ch10, not before. He
-reads the Ledger every week after signing, the way he reads manuals.
+He is wary of having his name put on a standing list because he has seen
+people turn favours into obligations. Show his reluctance through hesitation
+and a few plain words, not a long speech or repeated declarations. His arc:
+declines a standing commitment → watches → accepts one clearly bounded
+maintenance task in ch10, quietly, after Gerard talks to him. He is the
+story's moral centre and must never become a spokesman. He reads the work
+folder every week afterwards, the way he reads manuals.
 
 **Mrs Kavanagh** (retired accountant; red pen; ledger with paper roll).
-The rules. "Money comes in at this door." The one-way valve is hers. She
-also writes the ownership note after the first r/cork thread. Her arc:
-none — she is a fixed point of rigour, and that is the joke.
+The rules. "Money comes in at this door." She insists that paid work,
+invoices, costs and purchases are kept in the co-operative accounts, apart
+from the Shed's practical work records. She also writes the ownership note
+after the first r/cork thread. Her arc: none — she is a fixed point of rigour,
+and that is the joke.
 
 **Gerard O'Callaghan** (retired agricultural contractor; three sheds;
 hoarder). The fear. Arc: from suspicion → cautiously offers two salvaged
@@ -312,7 +320,7 @@ Earnest, not villainous. A compliance enquiry follows the online claims about
 Ballywobble; because the bank holds the Odd Jobs account, he is sent to establish
 what the cooperative actually does and whether the claims have any bearing on the
 bank's responsibilities. The account itself is ordinary. His visits recur through
-Chapters Five to Nine: he examines the Ledger, sees the storm record, inspects the
+Chapters Five to Nine: he examines the work records, sees the storm record, inspects the
 tool library, questions O'Driscoll about the cooperative's effect on his shop, and
 finally examines the reserve's maintenance arrangements. Each visit reveals a
 different practical surprise; his understanding develops, but he remains an
@@ -340,8 +348,8 @@ and Piotr.
 
 **Donal** (Skibbereen, 19–20, sustainable agriculture student). The next
 generation and the second record-keeper. Appears in ch4; returns after
-ch6 to learn the Ledger from Ines; is referenced in ch10 and the epilogue
-as one of the two people who can bring the Ledger to Stella's. His
+ch6 to learn the work records from Ines; is referenced in ch10 and the epilogue
+as one of the two people who can bring the work folder to Stella's. His
 function is structural, not ornamental — he is the answer to "what
 happens when Ines goes to college?"
 
@@ -445,16 +453,17 @@ be reflected in the prose, not just the interludes):
    is held by Odd Jobs, that it can't be sold without a general meeting,
    and that any member can inspect the accounts. It is boring, and that
    is the point. (Referenced in ch5.)
-2. After i3 ("who audits the Ledger? what happens when Ines leaves?"):
+2. After i3 ("who checks the work records? what happens when Ines leaves?"):
    Ines begins training Donal as a second record-keeper. (Referenced in
    ch10 and ch11.)
 3. After i4 ("Aoife is the face"): Aoife trains Piotr and Tunde to share
    the contact role. She keeps making flyers but stops being the only
    name on them. (Referenced in ch10.)
-4. After i4 (the paranoid misreading of the Ledger): the Shed pins a
+4. After i4 (the paranoid misreading of the work records): the Shed pins a
    plain-language explainer beside the ownership note. Two paragraphs. It
-   says what the Ledger is, what it isn't, and that anyone can read it on
-   request. (Referenced in the epilogue.)
+   says what the sheets cover, what they do not record, and how people
+   involved in shared work can inspect the relevant records. (Referenced in
+   the epilogue.)
 5. Epilogue: none. The thread outlives the story. The Shed has stopped
    trying to win it.
 
@@ -470,18 +479,22 @@ be reflected in the prose, not just the interludes):
   greenhouse and equipment bought for the project. The Shed organises
   volunteers, practical work and shared skills; participation is not a
   condition of access to food.
-- **The Ledger** — the time-credit book. Credits *fade*. They are *not*
-  money. They cannot be exchanged for euros. "Not money. Thanks, with
-  arithmetic." One-way valve (Mrs Kavanagh's rule): euros can buy things
-  from outside; credits circulate only inside; the two never convert.
-  The Ledger records contributions to shared work and capacity, not private
-  jobs. Work on someone's own property is a paid Odd Jobs service, agreed
-  and settled in euros, and is kept out of the Ledger. The payment is income
-  for the co-operative: after direct costs, the balance supports its shared
-  project funds. Members may contribute their time to earn that income, but
-  do not receive wages for it and the hours are not Ledger credits. O'Leary's lower field
-  is being offered under a lease, not donated; Odd Jobs pays the agreed rent.
-  If he instead contributed the land rent-free to the shared project, he
+- **The work records** — practical records for shared tasks and projects:
+  what needs doing, what resources are required, who has freely accepted a
+  task, what was completed, and what needs maintenance or follow-up. They
+  are not a register of favours, a personal score, a timebank or a claim on
+  goods. Approximate time may help estimate a task or plan capacity, but it
+  is not a price or a personal balance. Names appear only where a person
+  has accepted a task or where a real handover, safety or verification need
+  requires one. Private repairs remain outside these records.
+- **The euro boundary** — Odd Jobs records paid work, invoices, purchases,
+  rent and operating costs through its euro accounts. Work records organise
+  shared volunteer activity; they do not replace accounts or wages. O'Leary's
+  private gutter repair remains a paid Odd Jobs service, with income entering
+  the co-operative account and the balance after direct costs supporting
+  the greenhouse project. Sam and Piotr contribute time to earn project
+  income, not wages or ITCs. O'Leary's lower field is leased for euros, not
+  donated. If he contributed the land rent-free to the shared project, he
   would be contributing a resource to the node and would be part of it.
 - **Odd Jobs** (Ballywobble Odd Jobs) — the registered cooperative and
   legal, euro-facing organisation. It receives and records payments, pays
@@ -489,10 +502,10 @@ be reflected in the prose, not just the interludes):
   bought in its name. It holds O'Leary's field lease and the greenhouse; it
   also buys seed packets and sells them at cost. The Shed supplies much of
   the practical participation and volunteer work, but is not a second legal
-  entity. Don't confuse either organisation with the Ledger.
+  entity. Don't confuse either organisation with the work records.
   Paid work for households, farms and small businesses brings euros into the
   co-operative account. Those receipts, supplier costs, insurance and project
-  spending are recorded separately from volunteer time and Ledger credits.
+  spending are recorded separately from shared volunteer activity.
   The greenhouse is funded from the remaining euro balance, not from hours
   contributed to the Shed.
 - **The Board** — the digital board for proposals/objections, with the
@@ -539,14 +552,19 @@ be reflected in the prose, not just the interludes):
 - **The Rota** — "the nearest thing Ballywobble had to a manager, and it
   wasn't a person. It was a list." Load-bearing joke. Don't explain it.
 - **The Notebook** — Ines's design notebook: materials, energy, labour,
-  environmental cost. Distinct from the Ledger. Don't merge them.
+  environmental cost. Distinct from the task and maintenance records. Don't
+  merge them.
 - **The Integral Site** — the online forum and project space Ines uses to
   read about INTEGRAL, discuss ideas and find shared designs. It is not the
   node software itself. The framework's author is developing that software
   around the five-system architecture to help communities create and maintain
   nodes; it is not complete or in use by Ballywobble during the story.
-- **The one-way valve** — the rule that makes the whole thing work.
-  Any edit that lets credits buy euros (or vice versa) breaks the story.
+- **ITC — Integral Time Credits** — the framework's mature system for
+  recognising verified operational labour and informing access through
+  context-sensitive, non-transferable and decaying signals. It is not a
+  currency or timebank. Permanent acquisition extinguishes the relevant
+  ITCs; shared-use access is typically free, and essentials remain
+  universally accessible. The work records in Ballywobble are not ITCs.
 - **"It is a shed."** — Wolesley's finding. The story's thesis in
   four words. Do not improve it.
 
@@ -562,7 +580,7 @@ Roughly two years, plus a prologue frame and an epilogue frame.
 - Ch2: shortly after; Mrs Kavanagh formalises Odd Jobs.
 - Ch3: McKenna's chiller; O'Driscoll confrontation; small-scale growing remains modest.
 - Ch4: the gathering; O'Leary's possible rental of his lower field is introduced, and the group agrees only to investigate a combined market garden and greenhouse project. Mrs Kavanagh's objection prevents any lease, building work or spending commitment until the costs and terms are known. The group prepares designs, costs and transport arrangements, but does not begin work on the field or order building materials. Donal appears. Both gauge modes are demonstrated. The first r/cork thread (i2) appears two days after the greenhouse build.
-- Ch5: the Ledger explained as a record that grows out of ordinary conversations, shared skills and agreed work. Hob hesitates to put his name to it and declines without a long explanation. O'Leary's private gutter repair is quoted and paid for through Odd Jobs in euros, not entered in the Ledger. Gerard questions the boundary between private services and shared contributions, then begins considering his stores of materials as a possible contribution to shared capacity. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation. Wolesley sees the ownership note at the rented reserve storeroom.
+- Ch5: the work records are explained through shared tasks, resources and agreed responsibilities, not personal balances. Hob declines a standing list without a long explanation. O'Leary's private gutter repair is quoted and paid for through Odd Jobs in euros, outside the shared work records. Gerard questions the boundary between private services and shared contributions, then begins considering his stores of materials as a possible contribution to shared capacity. A later report from greenhouse volunteers shows a small feedback-and-review cycle based on work they choose to do. The lower-field proposal is already under investigation. Wolesley sees the ownership note at the rented reserve storeroom.
 - Ch6, "A Year in the Making": the greenhouse is finished in March, produces
   its first harvest in May and continues through the summer. Its first winter
   after that growing season brings the Atlantic storm. The storm record informs
@@ -589,9 +607,9 @@ Roughly two years, plus a prologue frame and an epilogue frame.
   A later discussion considers a modest, visible allowance for shared
   social and cultural occasions, without making attendance compulsory or
   treating hospitality as unpaid work.
-- Ch10: visitors; Andrew's first visit; Hob signs (after Gerard talks to
-  him); Aoife is stung by the "she's 34" thread (i4) and shares the
-  contact role; the Ledger explainer is pinned up.
+- Ch10: visitors; Andrew's first visit; Hob accepts one bounded maintenance
+  task (after Gerard talks to him); Aoife is stung by the "she's 34" thread
+  (i4) and shares the contact role; the work-record explainer is pinned up.
 - Ch11: Drumroe; Mary; Niamh; the first Saturday.
 - Ch12: the private delivery note; scaling ≠ copying.
 - Epilogue: Wolesley files the report; the internet moves on; the
@@ -605,17 +623,17 @@ until the later terms and suitability are agreed. The lease is held by
 Ballywobble Odd Jobs, not by the Shed or an individual member. The greenhouse
 and project assets bought by the co-op belong to Odd Jobs; the Shed organises
 volunteer participation and practical work. The greenhouse is built
-*after* ch4 and produces by ch6. Hob signs in ch10, *after* declining in ch5. O'Driscoll supplies in
+*after* ch4 and produces by ch6. Hob accepts one bounded maintenance task in ch10, *after* declining a standing list in ch5. O'Driscoll supplies in
 ch8, *after* confrontation in ch3. Gerard gives things away in ch6, *after*
 hoarding in ch1–3, and talks to Hob in ch10. Donal starts training on the
-Ledger *after* ch6, not before. Aoife shares the contact role *after* i4,
+work records *after* ch6, not before. Aoife shares the contact role *after* i4,
 not before. The ownership note exists from between ch4 and ch5 onward.
-The Ledger explainer exists from ch10 onward. Mabel turns 72 in the birthday interlude between ch9 and ch10.
+The work-record explainer exists from ch10 onward. Mabel turns 72 in the birthday interlude between ch9 and ch10.
 
 ## Recurring motifs (use sparingly; they are seasoning, not structure)
 
 - Lettuce as the unit of ordinary indignation.
-- The one-way valve as the story's central mechanism.
+- The boundary between paid euro transactions and voluntary shared work.
 - "He told everyone it had been his idea." (Gerard, twice; O'Driscoll,
   once.) A running joke about credit and ego. Don't overuse.
 - "That's not a system." / "No. It's the beginning of one." (Wolesley
@@ -644,10 +662,11 @@ The Ledger explainer exists from ch10 onward. Mabel turns 72 in the birthday int
    is already large; add people only if they change a decision.
 6. **Preserve the en-GB/Hiberno spelling and idiom.** "Grand", "yer man",
    "the state of it", "I will in my hat", "sure look".
-7. **The one-way valve is inviolable.** Any plot that lets credits become
-   money is off-canon.
+7. **Keep the euro boundary clear.** Paid co-operative work, invoices,
+   purchases and costs stay in the euro accounts; shared work records do
+   not become a currency or a claim on goods.
 8. **Hob does not become a spokesman.** He fixes things and reads the
-   Ledger. That is all.
+   work records. That is all.
 9. **Wolesley is never the villain.** He is the reader.
 10. **Endings are understated.** The book ends on a gauge coming down and
     Mabel with a cup of tea. Don't add a triumphant finale.
@@ -686,8 +705,8 @@ The Ledger explainer exists from ch10 onward. Mabel turns 72 in the birthday int
 
 ## Appendix (concepts glossary)
 
-The appendix in the text is a table of concepts (Ledger, Rota, Board,
-one-way valve, Notebook, Integral Site, the five INTEGRAL systems, software,
+The appendix in the text is a table of concepts (work records, euro boundary,
+Rota, Board, Notebook, Integral Site, the five INTEGRAL systems, software,
 nodes and federation). Keep it consistent with this bible. If you add a
 concept to the story, add it to the appendix *and* to this bible.
 
