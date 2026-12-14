@@ -1,5 +1,7 @@
 # Unreleased
 
+- Added editorial/CDS_WHOLE_BOOK_AUDIT.md, a whole-book review of the Board, objection process and decision-making scenes against INTEGRAL CDS. Identifies strengths, conceptual risks and a staged set of author-review recommendations. No story prose or canon changed.
+
 - Replaced Ballywobble's personal time-credit Ledger with practical records for shared tasks, resources, voluntary commitments, completed work, maintenance and outcomes. Revised Chapters One, Two, Four, Five, Six, Seven, Eight, Nine and Ten, the storm-review thread, birthday interlude and epilogue, appendix, story bible, chapter guide, agent guidance and INTEGRAL reference. Removed personal credit balances, minute-priced food and the idea that contribution earns access. Hob now declines a standing list and later accepts one bounded maintenance task. The records are early COS/FRS practices, not ITCs. Updated the site contents and rebuilt the generated page from the manifest fragments; chapter-section presence was checked against the manifest.
 
 - Added `editorial/ITC_AND_WORK_RECORD_REDRAFT.md` as the design and continuity reference for the approved work-record mechanism, including the distinction between local COS/FRS records and genuine future ITC.
