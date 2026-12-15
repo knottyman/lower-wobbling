@@ -445,9 +445,10 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** Donal is learning a useful task while remaining quiet and unsure of his place.
 - **Reader gain:** The second record-keeper develops in the background; the scene gives a little warmth through Mabel's private observation.
 - **What works and must be protected:** Donal's care, his slow progress, Ines's enthusiasm and Mabel's restrained humour.
-- **What weakens it, if anything:** The scene is mostly summary and has little immediate turn. The pending PR #66 proposes a small moment in which Donal notices a follow-up check has not happened. That is a proposal, not current canon, and should be judged on whether it adds a genuine human beat rather than merely another record lesson.
-- **Recommendation:** Discuss the existing scene alongside PR #66 before deciding. Do not merge the PR automatically.
-- **Confidence / author question:** High confidence.
+- **What weakens it, if anything:** The revised scene remains deliberately quiet, but now has a clear small turn: Donal risks asking a question, distinguishes completed clearing from a future check, and is trusted with the first look at the next sheet.
+- **Revision:** PR #66 is merged. The follow-up moment gives the record detail a human purpose by showing Donal's growing confidence and Ines's willingness to share responsibility; Mrs Kavanagh's practical clarification keeps the scene grounded.
+- **Recommendation:** Protect the modest scale and the cold-tea ending. Do not turn Donal's growing confidence into a rapid transformation or a procedural lesson.
+- **Confidence / author decision:** High confidence; author accepted and merged PR #66.
 
 ### 7.2 — The ladder fails during roof work
 - **Label:** Protect.
