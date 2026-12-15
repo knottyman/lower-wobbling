@@ -11,7 +11,8 @@
 - editorial/SCENE_EMOTIONAL_AUDIT.md is the manuscript-wide scene inventory and emotional-continuity record. Consult relevant entries before story edits; update it when scenes are added or materially revised. It is diagnostic guidance, not canon or permission to rewrite.
 - editorial/WHOLE_BOOK_REVISION_PLAN.md records the agreed revision priorities and sequence. It is a plan, not permission to change unresolved canon without author approval.
 - editorial/INTEGRAL_IN_STORY.md is the framework reference for INTEGRAL principles and their possible story applications. It does not override STORY.md or establish new canon.
-- editorial/INTEGRAL_TRANSITION.md records the checked transition logic and the story's current position within it. It is an editorial guardrail, not new plot canon; STORY.md remains authoritative.
+- editorial/INTEGRAL_TRANSITION.md records the checked transition logic and the story's current position within it.
+- editorial/INTEGRAL_IDEAS_REGISTER.md is a living backlog of possible story applications and community ideas. It is not canon or permission to add every idea; use it to retain and assess possibilities without turning the novel into a catalogue. It is an editorial guardrail, not new plot canon; STORY.md remains authoritative.
 - editorial/ITC_AND_WORK_RECORD_REDRAFT.md records the approved work-record mechanism that replaced the time-credit Ledger, its affected-scene map and the distinction from genuine ITC. Treat it as continuity guidance for future story work.
 - editorial/BOARD_AND_GAUGE.md records the approved practical implementation of the Board and annoyance gauge; STORY.md remains the concise canon authority.
 - editorial/CDS_WHOLE_BOOK_AUDIT.md records the whole-book CDS assessment and author-review recommendations. It is an audit, not permission to change story canon or prose; consult it before CDS-related revisions.
@@ -25,6 +26,7 @@
 
 ## Token-efficient reading workflow
 1. Read WORKFLOW.md first for the shared author/AI collaboration process.
+2. Consult editorial/INTEGRAL_IDEAS_REGISTER.md when exploring possible community developments or retrieving a previously raised idea; treat entries as proposals, not canon.
 2. Read this file.
 3. Read editorial/EDITORIAL_CHARTER.md before any substantive story revision; read the relevant parts again when assessing tone, character or reader experience.
 4. Read the relevant entries in editorial/SCENE_EMOTIONAL_AUDIT.md before editing a scene. If no entry exists yet, assess the scene and its neighbours, then add or propose an entry as part of the work.

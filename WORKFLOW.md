@@ -15,17 +15,17 @@ It records how we work; it does not replace the story canon.
    any adjacent material needed for continuity.
 6. When working on character voice, dialogue or humour, consult
    editorial/VOICE_AND_DIALOGUE_GUIDANCE.md.
-7. When the task touches INTEGRAL principles, one of the five systems,
+7. When exploring possible community developments or retrieving a previously raised idea, consult\n   editorial/INTEGRAL_IDEAS_REGISTER.md. It is a backlog, not story canon or\n   approval to add every idea.\n8. When the task touches INTEGRAL principles, one of the five systems,
    community technology, resource coordination or federation, also read the
    relevant parts of editorial/INTEGRAL_IN_STORY.md. It is a framework
    reference, not a replacement for story canon.
-8. When factual plausibility matters, consult the relevant file in research/.
+9. When factual plausibility matters, consult the relevant file in research/.
    Treat it as an evidence guide, not as canon; check its cited sources when a
    claim is important, contested or likely to have changed.
-9. When developing reader-facing supplemental material, consult
+10. When developing reader-facing supplemental material, consult
    companion/README.md and the matching research note. Keep the reader
    explanation separate from internal author research.
-9. Ask the author what they want to work on if the next task is not explicit.
+11. Ask the author what they want to work on if the next task is not explicit.
    Do not assume an old suggestion has been approved.
 
 ## 2. How we collaborate
@@ -132,7 +132,7 @@ subject they may be curious about.
 - Use CHAPTER_GUIDE.md for navigation, not as a substitute for canon.
 - Use editorial/VOICE_AND_DIALOGUE_GUIDANCE.md for the agreed direction on
   character knowledge, dialogue rhythm and humour.
-- Use editorial/INTEGRAL_IN_STORY.md when relevant to understand the framework;
+- Use editorial/INTEGRAL_IDEAS_REGISTER.md to retrieve and assess ideas without treating them as canon.\n- Use editorial/INTEGRAL_IN_STORY.md when relevant to understand the framework;
   use STORY.md for what is already true in the novel. Do not silently make an
   early village arrangement equivalent to a complete INTEGRAL system.
 - Read only relevant STORY.md headings and the target fragment.
