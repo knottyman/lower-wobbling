@@ -10,18 +10,19 @@ It records how we work; it does not replace the story canon.
 2. Check the current GitHub branch, open pull requests and recent commits before
    assuming what has or has not been done.
 3. Read CHAPTER_GUIDE.md to find the relevant part of the story.
-4. Read only the necessary headings in STORY.md, then the target chapter and
+4. Read the relevant entries in editorial/SCENE_EMOTIONAL_AUDIT.md before revising story scenes. If the target scene has no entry yet, assess it and its neighbours and record or propose one.
+5. Read only the necessary headings in STORY.md, then the target chapter and
    any adjacent material needed for continuity.
-5. When working on character voice, dialogue or humour, consult
+6. When working on character voice, dialogue or humour, consult
    editorial/VOICE_AND_DIALOGUE_GUIDANCE.md.
-6. When the task touches INTEGRAL principles, one of the five systems,
+7. When the task touches INTEGRAL principles, one of the five systems,
    community technology, resource coordination or federation, also read the
    relevant parts of editorial/INTEGRAL_IN_STORY.md. It is a framework
    reference, not a replacement for story canon.
-7. When factual plausibility matters, consult the relevant file in research/.
+8. When factual plausibility matters, consult the relevant file in research/.
    Treat it as an evidence guide, not as canon; check its cited sources when a
    claim is important, contested or likely to have changed.
-8. When developing reader-facing supplemental material, consult
+9. When developing reader-facing supplemental material, consult
    companion/README.md and the matching research note. Keep the reader
    explanation separate from internal author research.
 9. Ask the author what they want to work on if the next task is not explicit.
