@@ -89,6 +89,8 @@ The pilot can be awkward, incomplete in its data, wrong about a practical assump
 
 ## Narrative use
 
+In the novel's chronology, the MVS pilot begins after Mabel's birthday interlude and before Chapter Ten. Chapter Ten opens six weeks into live operation. The greenhouse and food reserve are the first vertical slices; the other village activities remain outside the pilot unless they are separately and voluntarily brought into scope.
+
 The systems enter scenes because a human or practical need makes them useful. A technical detail earns its place by creating friction, revealing a relationship or producing a tangible improvement. Do not stage five demonstrations in a row.
 
 Protect the ordinary village story: Mabel's scepticism, Sam's garage and family, Hob's caution, Gerard's quiet work, O'Driscoll's livelihood, the café, celebrations and Drumroe's independence. The technology should make cooperation more capable, not make the villagers seem perfect.
