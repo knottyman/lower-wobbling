@@ -6,6 +6,8 @@
 
 This plan follows the whole-story alignment review completed on 14 December 2026. It is a working sequence, not permission to rewrite every flagged passage at once. The author approves substantive canon and story changes at each stage.
 
+The chapter-by-chapter developmental diagnostic completed on 15 December 2026 is recorded in [CHAPTER_DEVELOPMENT_SCAN_2026-12-15.md](CHAPTER_DEVELOPMENT_SCAN_2026-12-15.md). That scan sets a practical order for the next round of chapter work; it does not alter this plan's canon boundaries or author-approval gates.
+
 ## Revision objective
 
 Bring the novel closer to a faithful, persuasive account of an INTEGRAL transition while preserving the warmth, humour, ordinary life and individuality of Ballywobble. The editorial test is in [EDITORIAL_CHARTER.md](EDITORIAL_CHARTER.md).
@@ -31,7 +33,7 @@ These are revision targets, not a verdict that the scenes are bad.
 
 ### Priority 1 — Replace the Ledger and establish the path towards ITC
 
-**Completed in this branch.** The time-credit Ledger has been removed from the relevant story scenes. The approved replacement is documented in [`ITC_AND_WORK_RECORD_REDRAFT.md`](ITC_AND_WORK_RECORD_REDRAFT.md) and implemented in Chapters One, Two, Four, Five, Six, Seven, Eight, Nine and Ten, the storm-review thread, birthday interlude, epilogue, appendix, site template and generated page, story bible and chapter guide.
+**Completed in this branch.** The time-credit Ledger has been removed from the relevant story scenes. The approved replacement is documented in [ITC_AND_WORK_RECORD_REDRAFT.md](ITC_AND_WORK_RECORD_REDRAFT.md) and implemented in Chapters One, Two, Four, Five, Six, Seven, Eight, Nine and Ten, the storm-review thread, birthday interlude, epilogue, appendix, site template and generated page, story bible and chapter guide.
 
 Ballywobble now keeps practical records for shared tasks, resources, voluntary commitments, completed work, maintenance and outcomes. These are early COS/FRS practices and possible evidence inputs for a later ITC system; they are not themselves ITCs. Personal credit balances, fading credits, minute-prices and the idea that contribution earns access have been removed.
 
@@ -83,7 +85,7 @@ A scene does not need to demonstrate a system to earn its place in the novel.
 | Stage | Scope | Deliverable | Review gate |
 |---|---|---|---|
 | 0. Editorial foundation | Charter, canon boundaries, source hierarchy and agent instructions | Durable editorial framework | Author confirms the governing approach |
-| 1. ITC redesign | Ledger's purpose, records, language and story function | Approved work-record mechanism and affected-scene map in `ITC_AND_WORK_RECORD_REDRAFT.md`; relevant story scenes revised | Completed; preserve the distinction between local records and genuine ITC |
+| 1. ITC redesign | Ledger's purpose, records, language and story function | Approved work-record mechanism and affected-scene map in ITC_AND_WORK_RECORD_REDRAFT.md; relevant story scenes revised | Completed; preserve the distinction between local records and genuine ITC |
 | 2. Early village scenes | Prologue and Chapters One–Five, plus affected interludes | Focused chapter revisions and synced website | Check character voice, chronology, money and participation |
 | 3. Operational learning | Chapters Six–Nine | Stronger COS/FRS/OAD consequences and maintenance continuity | Check realism, hidden labour and feedback loops |
 | 4. Wider transition | Chapters Ten–Twelve and epilogue | Credible inter-community development and open ending | Check autonomy, federation claims and unresolved threads |
@@ -93,7 +95,7 @@ A scene does not need to demonstrate a system to earn its place in the novel.
 ## Working method for each chapter
 
 Before editing a chapter:
-1. Read the relevant canon in `STORY.md`, the chapter-guide entry, the target HTML and only the neighbouring scenes needed.
+1. Read the relevant canon in STORY.md, the chapter-guide entry, the target HTML and only the neighbouring scenes needed.
 2. Read the relevant passages in the Editorial Charter, voice guide and INTEGRAL references.
 3. State the problem, the proposed change and the continuity dependencies.
 4. Make the smallest effective narrative change; do not rewrite for the sake of making a system more visible.

@@ -11,22 +11,26 @@ It records how we work; it does not replace the story canon.
    assuming what has or has not been done.
 3. Read CHAPTER_GUIDE.md to find the relevant part of the story.
 4. Read the relevant entries in editorial/SCENE_EMOTIONAL_AUDIT.md before revising story scenes. If the target scene has no entry yet, assess it and its neighbours and record or propose one.
-5. Read only the necessary headings in STORY.md, then the target chapter and
+5. For developmental work across chapters, read editorial/CHAPTER_DEVELOPMENT_SCAN_2026-12-15.md alongside editorial/WHOLE_BOOK_REVISION_PLAN.md. Treat the scan as a diagnostic and agreed work order, not permission to rewrite or alter canon.
+6. Read only the necessary headings in STORY.md, then the target chapter and
    any adjacent material needed for continuity.
-6. When working on character voice, dialogue or humour, consult
+7. When working on character voice, dialogue or humour, consult
    editorial/VOICE_AND_DIALOGUE_GUIDANCE.md.
-7. When exploring possible community developments or retrieving a previously raised idea, consult\n   editorial/INTEGRAL_IDEAS_REGISTER.md. It is a backlog, not story canon or\n   approval to add every idea.\n8. When the task touches INTEGRAL principles, one of the five systems,
+8. When exploring possible community developments or retrieving a previously raised idea, consult
+   editorial/INTEGRAL_IDEAS_REGISTER.md. It is a backlog, not story canon or
+   approval to add every idea.
+9. When the task touches INTEGRAL principles, one of the five systems,
    community technology, resource coordination or federation, also read the
    relevant parts of editorial/INTEGRAL_IN_STORY.md. It is a framework
    reference, not a replacement for story canon.
-9. When factual plausibility matters, consult the relevant file in research/.
-   Treat it as an evidence guide, not as canon; check its cited sources when a
-   claim is important, contested or likely to have changed.
-10. When developing reader-facing supplemental material, consult
-   companion/README.md and the matching research note. Keep the reader
-   explanation separate from internal author research.
-11. Ask the author what they want to work on if the next task is not explicit.
-   Do not assume an old suggestion has been approved.
+10. When factual plausibility matters, consult the relevant file in research/.
+    Treat it as an evidence guide, not as canon; check its cited sources when a
+    claim is important, contested or likely to have changed.
+11. When developing reader-facing supplemental material, consult
+    companion/README.md and the matching research note. Keep the reader
+    explanation separate from internal author research.
+12. Ask the author what they want to work on if the next task is not explicit.
+    Do not assume an old suggestion has been approved.
 
 ## 2. How we collaborate
 
@@ -132,7 +136,9 @@ subject they may be curious about.
 - Use CHAPTER_GUIDE.md for navigation, not as a substitute for canon.
 - Use editorial/VOICE_AND_DIALOGUE_GUIDANCE.md for the agreed direction on
   character knowledge, dialogue rhythm and humour.
-- Use editorial/INTEGRAL_IDEAS_REGISTER.md to retrieve and assess ideas without treating them as canon.\n- Use editorial/INTEGRAL_IN_STORY.md when relevant to understand the framework;
+- Use editorial/INTEGRAL_IDEAS_REGISTER.md to retrieve and assess ideas without treating them as canon.
+- Use editorial/CHAPTER_DEVELOPMENT_SCAN_2026-12-15.md and editorial/WHOLE_BOOK_REVISION_PLAN.md for chapter-level development priorities; the scan is diagnostic, not canon or blanket approval to revise.
+- Use editorial/INTEGRAL_IN_STORY.md when relevant to understand the framework;
   use STORY.md for what is already true in the novel. Do not silently make an
   early village arrangement equivalent to a complete INTEGRAL system.
 - Read only relevant STORY.md headings and the target fragment.
