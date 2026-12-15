@@ -17,12 +17,12 @@ Word counts are approximate indicators of available space, not quality scores. C
 | Chapter Four — The Greenhouse | 4,918 | Strong |
 | Chapter Five — The Work Records | 2,843 | Good |
 | Chapter Six — A Year in the Making | 3,182 | Strong |
-| Chapter Seven — The Man Who Owned the Ladders | 2,425 | Good; development opportunity |
+| Chapter Seven — The Man Who Owned the Ladders | 2,425 | Good; economic tension revised in PR #76 |
 | Chapter Eight — The Supply Chain | 1,582 | Good; do not expand by length alone |
 | Chapter Nine — The Reserve, Reviewed | 2,131 | Strong |
-| Chapter Ten — The Visitors | 2,363 | Good; development opportunity |
-| Chapter Eleven — The Next Village | 2,284 | Good; conceptually dense |
-| Chapter Twelve — The Private Delivery Note | 617 | Needs attention |
+| Chapter Ten — The Visitors | 2,568 | Good; first resource exchange developed |
+| Chapter Eleven — The Next Village | 2,496 | Good; reciprocal exchange developed, trial remains open |
+| Chapter Twelve — The Private Delivery Note | 946 | Expanded in PR #74; now working well |
 | Epilogue — The Report | 666 | Protect |
 | Appendix | 641 | Appropriate |
 
@@ -34,33 +34,21 @@ Chapter Three is short, but McKenna's story is satisfying and O'Driscoll's conce
 
 ## Priority areas
 
-### 1. Chapter Twelve — deepen the Drumroe follow-through
+### 1. Chapter Twelve — Drumroe follow-through
 
-At approximately 617 words, this is the clearest underdeveloped chapter. The delivery trial raises practical questions that deserve consequences on the page: privacy and consent, volunteer availability, unpredictable supply, households changing their minds, shortages and the burden of coordinating deliveries.
+**Expanded in merged PR #74.** The chapter now follows the trial into a three-week extension, tests a backup delivery using a private paper note, and shows the public rota recording completion without exposing household details. The handover works, while Mary identifies the remaining burden of preparing the notes. Keep the trial provisional; do not treat the new process as a finished service.
 
-A small number of concrete events could make the review feel earned: a delivery problem, a volunteer becoming unavailable, a household changing its mind, or a disagreement about what information should be shared. The point is not to make the trial fail or solve every difficulty neatly. Show what the communities learn and adjust before extending it.
+### 2. Donal — keep his future open
 
-### 2. Donal — establish his ambitions before deciding his arc
+Donal remains a supporting character with a genuine interest in sustainable agriculture and a useful role as Ines's second record-keeper. His adult ambitions and future livelihood remain open. Do not force a commercially driven business arc onto him or use him as the vehicle for the book's economic argument. His progress can continue to matter without making him the plot engine.
 
-Donal is promising but his own ambitions are not yet sufficiently clear. Before assigning him a business or a role in the node, establish what he wants: perhaps independence, reliable income, responsibility, a chance to organise work, or the satisfaction of becoming good at something. These are possibilities to explore, not settled canon.
+### 3. Chapters Seven and Eight — economic tension
 
-His potential business arc should be grounded in experience rather than used as a vehicle for an argument. A person who finds customers, estimates jobs, negotiates, schedules skilled workers and takes responsibility for delivery can build a genuinely successful business without personally doing every trade task. That success should be credible. The pressures of running it—uneven demand, reliable labour, administration, insurance, materials, late payment and coordination—can reveal real trade-offs.
-
-The deeper question can emerge through practical experience: what productive capacity is created when people share tools, skills, knowledge and coordination, and who owns or benefits from that capacity? Do not assume Donal must close a business or join the node. His eventual choice remains open.
-
-### 3. Chapters Seven and Eight — develop economic tension through people
-
-Chapter Seven is the natural place to give O'Driscoll and Donal's different positions more depth. O'Driscoll's livelihood, his father's legacy and the future of his shop make his concerns credible. Donal's emerging ambitions can provide a contrasting perspective without making either man a mouthpiece.
-
-Keep the distinctions clear between learning a skill, doing paid Odd Jobs work, starting a private business, and competing for work while using shared tools or other cooperative resources. These are different arrangements with different questions of ownership, cost and fairness. Avoid an easy conclusion that private enterprise is always bad or that a cooperative automatically offers everyone a better deal.
-
-Chapter Eight currently works as a compact development of O'Driscoll's relationship with the group. Revisit it only if Chapter Seven creates a specific continuity need.
+**Chapter Seven's focused revision is in merged PR #76.** Sam and O'Driscoll now discuss the genuine economic effect of shared tools, the risk of lost sales, online and wholesale competition, and the value of local advice without promising O'Driscoll future custom. His livelihood and legacy remain credible; he is not villainised. Chapter Eight still works as a compact development of his supplier relationship and should remain untouched unless a specific continuity issue appears.
 
 ### 4. Chapters Ten and Eleven — make inter-community cooperation tangible
 
-The Drumroe connection is a promising first step, not yet a mature federation. Show what becomes possible when communities exchange knowledge, designs, skills or spare capacity—and what happens when both have competing claims on limited people, materials or time.
-
-Chapter Eleven is conceptually dense. The AI, employment and household-security questions may need more room, but should arrive through a character conversation or practical consequence rather than a detached explanatory essay. Drumroe should retain its own priorities and develop differently from Ballywobble.
+**The first practical exchange is now developed in this pass.** Ballywobble lends four crates for one Saturday, bounded by its own coming harvest; Sam contributes a repair and a single delivery of equipment but cannot take on recurring work; Niamh shares a rough seasonal crop note without promising supply. The communities exchange something useful while discovering the limits of what each can spare. Drumroe remains autonomous and its trial remains open. The AI, employment and household-security thread is still unresolved and should remain character-led rather than become a detached essay.
 
 ### 5. Whole-book pass — make the five systems feel like a progression
 
@@ -70,15 +58,9 @@ The larger ambition is to show a credible path towards coordinating more product
 
 ## Agreed working order
 
-The author agreed to use this sequence as the next editorial plan:
+The agreed development sequence has now moved through the Drumroe follow-through (PR #74), the Chapter Seven economic tension (PR #76), and the first practical inter-community exchange in Chapters Ten and Eleven (this pass). Donal's future remains open rather than being assigned a business arc. The next substantial task is a whole-book pass to check that CDS, OAD, COS, ITC and FRS form a coherent progression without implying that Ballywobble or Drumroe has implemented the mature architecture.
 
-1. Deepen Chapter Twelve's Drumroe delivery follow-through.
-2. Develop Donal's personal ambitions before fixing his business storyline.
-3. Revisit Chapters Seven and Eight to develop economic tension through Donal and O'Driscoll.
-4. Strengthen the practical value and limits of inter-community cooperation in Chapters Ten and Eleven.
-5. Conduct a whole-book pass to check that the five systems form a coherent progression.
-
-This is an agreed order for investigation and development, not blanket approval to rewrite chapters. Before each prose change, present the specific problem, proposed treatment and continuity implications for the author's approval.
+The order guides investigation; it is not blanket approval to rewrite chapters. Any further substantive prose change still needs a defined purpose and author approval.
 
 ## Chapters and material to protect
 

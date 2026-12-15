@@ -1,5 +1,7 @@
 # Unreleased
 
+- Developed the first practical exchange between Ballywobble and Drumroe across Chapters Ten and Eleven. Four crates are lent for one Saturday, limited by Ballywobble's own coming harvest; Sam's repair help is bounded by his garage commitments; Niamh shares a rough seasonal crop note without promising supply. The trial remains imperfect, Drumroe retains local control, and the ending avoids claiming a mature federation. Updated STORY.md, CHAPTER_GUIDE.md and the scene emotional audit; regenerated index.html.
+
 - Expanded Chapter Twelve's Drumroe follow-through with one Saturday test of the backup rota. The named backup can complete a delivery using a private paper note shared only with the delivery pair; the public record contains no household details. The handover works, while Mary identifies the remaining burden of preparing the notes. Updated the chapter guide and scene emotional audit. The trial remains provisional and Drumroe retains its own direction.
 
 - Improved Chapter Four's information flow without removing substantive content: opened directly on Mabel's damaged lettuce, introduced the Board through a practical question, clarified the manually operated gauge and objection control, integrated design criteria into the cupola example, and reshaped the framework explanation as a conversation with Donal. Corrected Interlude 03's mistaken reference to Ines as eighteen; she is twenty. Updated the emotional audit with the author's decisions, the merged Donal scene and the Chapter Four revision.
