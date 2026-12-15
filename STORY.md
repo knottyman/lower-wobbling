@@ -45,68 +45,57 @@ cannot stop misreading.
 
 ## INTEGRAL framework and the story's direction
 
-The story's original ambition includes making the core systems in Peter
-Joseph's INTEGRAL framework understandable through the villagers' everyday
-lives. The book should not become a manifesto or a technical manual, but it
-must not shrink that ambition into a generic story about people sharing
-vegetables and tools. The villagers can draw on existing systems knowledge
-and modern technology; they do not have to reinvent everything from scratch.
-The underlying five-system architecture belongs to INTEGRAL, not to the
-villagers' local experiments. The framework's author is developing software
-around that architecture, with the practical purpose of making it easier for
-communities to create and maintain nodes. The software is still in
-development during the story. Ballywobble's Board, Notebook, Rota, task
-sheets and local records remain partial, locally shaped arrangements; the
-villagers decide what their community needs and how to use the tools available.
+The novel follows Ballywobble from practical local cooperation into an early real-world pilot of Peter Joseph's INTEGRAL framework. The five-system architecture belongs to INTEGRAL; the villagers do not invent it. They begin with ordinary local arrangements and, as the story develops, become one of the communities testing a working Minimum Viable System (MVS).
 
-The five connected systems are:
-- **CDS — Collaborative Decision System:** proposals, concerns, degrees of
-  support, objections, structured dialogue and recorded decisions.
-- **OAD — Open Access Design:** shared designs and instructions that can be
-  reused and improved, with attention to materials, repair, lifespan and
-  environmental impact.
-- **ITC — Integral Time Credits:** a system for recognising verified
-  operational labour and informing fair access through context-sensitive
-  signals. Mature ITC is not a timebank or currency: it draws on information
-  from the other systems, applies contextual and ecological constraints, and
-  includes safeguards for universal access to essentials.
-- **COS — Cooperative Organization System:** cooperative coordination of
-  people, skills, tasks, materials and production.
-- **FRS — Feedback & Review System:** monitoring outcomes and sending
-  feedback to the parts of the system that can respond.
+The novel is set in a fictional future relative to the project's real-world development status at the time this canon was revised (15 December 2026). At that real-world date, INTEGRAL's published project information described the work as being in its foundations phase, before the MVS had been built. The novel must not imply that the software or Ballywobble pilot already exists in the present day. Within the novel's future timeline, the MVS has been developed and tested in simulation before being deployed to early real-world pilot nodes.
 
-They form a continuous cycle: a need is identified and a decision made;
-design and production are organised; contributions and resource use are
-recorded; outcomes are reviewed; and feedback may lead to a revised decision,
-design or work arrangement. Nodes can connect and federate through shared
-standards and cooperation without a central authority taking over. The
-framework is intended to grow voluntarily, beginning alongside the existing
-economy. Participation in local help and feedback is voluntary too: people
-may raise a need, offer information or take part in a review, but the group
-does not conduct routine household rounds or treat silence as consent.
-People who choose not to participate are not a problem for the system to
-correct.
+### The five connected systems
 
-Social and cultural life belongs within this cycle too; it is not a sixth
-system or a luxury to be considered only after practical needs are met.
-Shared meals, celebrations and hospitality use real resources and people's
-time, so they should be visible in planning and review. Providers must be
-properly compensated where payment is due; participation remains voluntary;
-and no one earns access to a celebration through recorded work.
-The village can make room for enjoyment without promising unlimited events
-or quietly transferring their costs to the people who host them.
+The five systems have distinct responsibilities and are designed to operate as an integrated whole:
 
-**The current Shed is an early and partial arrangement, not a fully
-implemented INTEGRAL node.** The Board has some family resemblance to the
-CDS; Ines's Notebook is a foothold for shared design knowledge; the Rota,
-work folder and task sheets are early COS practices; and the villagers'
-practical reviews are beginnings of feedback and monitoring. The records
-help organise shared work and preserve operational learning. They are not
-ITCs, do not create personal balances and do not determine who deserves
-access to food, tools or help. Ballywobble does not yet have the integrated
-information or protocols required to implement ITC. These distinctions
-matter. Do not silently retrofit the full framework onto established story
-mechanisms.
+- **CDS — Collaborative Decision System:** proposals, concerns, objections, structured deliberation, decision records and review. It supports collective judgement; it does not decide on the community's behalf.
+- **OAD — Open Access Design:** a shared design commons containing reusable, revisable designs and practical knowledge, including specifications, materials, repairability, lifecycle and ecological information.
+- **COS — Cooperative Organization System:** coordinates cooperative production: work breakdown, skills, voluntary capacity, tasks, materials, tools, dependencies, execution, quality and distribution.
+- **ITC — Integral Time Credits:** recognises verified operational contribution through non-transferable, decaying signals, with contextual weighting and access values informed by the other systems. ITCs are not money, wages, transferable credits or a timebank.
+- **FRS — Feedback and Review System:** examines operational outcomes and signals, diagnoses problems and routes findings back to the systems and people able to respond.
+
+The systems form a continuous loop: a need is considered through CDS; OAD supplies or develops a suitable design; COS organises production and resources; verified operational events provide the relevant evidence for ITC; FRS examines actual outcomes and feeds findings back into decisions, designs and production. The systems are not five unrelated screens or departments. Their information and effects connect.
+
+### Ballywobble's status: an early real-world pilot node
+
+Ballywobble is an early real-world pilot node, not merely a proto-node and not a mature, fully developed node. The village's earlier Shed, Odd Jobs, Board, Notebook, Rota, work sheets and practical reviews form the human and organisational foundations from which the pilot grows. Once the pilot is operating, the community has access to a complete, integrated MVS implementing the essential function of all five systems.
+
+The MVS is complete in architecture and end-to-end operation, but deliberately limited in capability and scale. It is built through **vertical slices**: each slice implements the connected five-system loop for a real activity. The greenhouse and food reserve are Ballywobble's first substantial operational slices. They exercise decision-making, shared design, production coordination, verified contribution/access and feedback together. The village does not receive five disconnected prototypes, nor does it receive every advanced capability envisioned for a mature network.
+
+The pilot's scope is modest. It does not digitise every aspect of village life, replace private businesses, automate all decisions, remove the need for paper, or make Ballywobble self-sufficient. People can still use familiar local records and paper fallbacks where appropriate. The precise relationship between the old Board, Notebook, Rota and work folder and the new platform should be made clear in the relevant scenes; do not treat the old artefacts as if they were themselves the complete INTEGRAL systems.
+
+The MVS has the minimum functionality needed for the five systems to work together in real activity. It is not all-singing, all-dancing software. Advanced prediction, comprehensive optimisation, extensive inter-node coordination and mature federation capabilities are not assumed. Its data may be incomplete, its recommendations may be mistaken, its interfaces may be awkward and its rules may expose unresolved questions. The pilot exists to learn from real constraints, not to prove the model perfect.
+
+### ITC and contribution
+
+The pilot includes a genuine, minimum viable implementation of ITC; it is not simply the old work records renamed. ITC applies to verified operational labour in cooperative production and operation: building, maintaining, repairing, distributing and running shared activities. Raw hours are not the final value. Contribution is considered in context, including relevant skill, difficulty, urgency and ecological sensitivity. Governance, democratic participation and creative ideation belong to the commons layer and do not earn ITCs.
+
+ITCs are non-transferable and decay. They cannot be traded, lent, accumulated for power or used to command another person's labour. Permanent acquisition extinguishes the relevant ITCs rather than transferring them to a seller. Shared-use access, such as borrowing a tool that remains in circulation, is generally free; scarcity may require temporary fairness arrangements. Essential goods remain universally accessible and must not be withheld because someone has contributed less or cannot contribute.
+
+Access values are not arbitrary prices attached to goods. The MVS uses the available information from OAD, COS, FRS and CDS to support context-sensitive recognition and access arrangements. The implementation is minimal and may have limited data or simplified workflows, but the story must not invent precise formulas or claim mature capabilities that the source specification does not establish. Any limitation should be visible as a pilot limitation, not quietly presented as the full theory.
+
+The old personal time-credit Ledger has been removed from the story. The practical work records established before the pilot remain part of the village's history and may continue as local views, handover notes or paper fallbacks. Once the pilot's ITC mechanism is operating, those records are not a separate substitute credit scheme. No personal balances, minute-prices, transferable tokens or access conditional on contribution are to be reintroduced.
+
+### The wider economy and the boundary of the pilot
+
+The pilot operates alongside the existing economy. Euros, suppliers, rent, household bills, outside employment, taxes, insurance, regulation and public services remain real. Ballywobble Odd Jobs remains the registered cooperative responsible for the village's existing contracts, leases, shared assets and euro-facing transactions. Do not automatically describe it as a mature INTEGRAL Interface Cooperative; that would be a further organisational development requiring its own treatment.
+
+The pilot coordinates the activities the community has chosen to organise through it. It does not absorb Sam's private garage, O'Driscoll's independent hardware business, private household work or every ordinary favour. Participation remains voluntary. People may decline, retain privacy or use outside services without being treated as obstacles to the system.
+
+The paid O'Leary field lease and the paid private gutter-repair service remain distinct euro arrangements. The previous treatment of Sam and Piotr's labour on that paid service must be checked during the chapter revision so that it is not casually relabelled as ITC-eligible shared production. Do not silently change its accounting, payment or ownership implications while revising the pilot scenes; bring any necessary change back for an explicit author decision.
+
+### Transition, neighbouring communities and federation
+
+The story's movement is gradual: local cooperation provides the practical and relational foundation; the community then joins an early real-world pilot after the MVS has been built and tested in simulation. The pilot does not mean the village has completed the wider transition. It is one real-world test of a minimum viable architecture, with a limited activity scope and many dependencies on the surrounding economy.
+
+Drumroe remains autonomous. It may borrow a design, exchange resources or adapt a useful practice without adopting Ballywobble's whole system or becoming a pilot node. Wider federation can develop later through compatible standards and voluntary practical cooperation, not recruitment, ideological conversion or central direction.
+
+Social and cultural life belongs within the community's resource planning too; it is not a sixth system or a luxury to be considered only after practical needs are met. Shared meals, celebrations and hospitality use real resources and people's time. Providers must be properly compensated where payment is due; participation remains voluntary; and no one earns access to a celebration through recorded work.
 
 ## Food production and seasonality
 
@@ -184,10 +173,10 @@ When data centres or other large infrastructure appear:
 - Ask who benefits, who carries the costs, what work remains after construction, what alternatives exist, and who independently checks actual performance.
 - Do not assume a renewable-energy claim settles questions of timing, grid capacity or local impact. Do not assume water use is harmless because a national average looks small.
 - Do not imply that INTEGRAL makes resource constraints disappear. Its potential contribution is transparent information, collaborative decisions, coordinated resource planning and feedback that can trigger changes.
-- Keep the framework accurate: CDS can structure how proposals, concerns, objections and decisions are handled; OAD can make designs and performance information open to scrutiny; COS can coordinate people and resources; FRS can compare actual outcomes with what was promised. Ballywobble's current arrangements are only early, partial analogues, not a fully implemented system.
+- Keep the framework accurate: CDS can structure how proposals, concerns, objections and decisions are handled; OAD can make designs and performance information open to scrutiny; COS can coordinate people and resources; FRS can compare actual outcomes with what was promised. The village's arrangements before the pilot are early, partial analogues. During the pilot, the complete five-system MVS operates at minimum functional capability; it is not a mature or fully featured implementation.
 - AI may help analyse options or coordinate demand, but it must not silently decide whose needs take priority. Technical systems can inform choices; people affected by those choices must be able to examine and shape them.
 - Treat employment as more than a question of whether a task can be automated. Ask who owns the technology, who receives the productivity gains, whether work is transformed or removed, and whether people have a say in that transition. Show plausible changes to actual tasks rather than treating every new system as an immediate redundancy. Time saved might mean shorter hours, different responsibilities, higher output or fewer jobs; the people doing the work do not necessarily decide which.
-- Keep household security visible. Mortgage or rent, heating and ordinary bills do not fall automatically when a task becomes quicker. Ballywobble's work records can help coordinate local projects, but they are not wages and cannot replace the euro income or outside services households still need. Do not let community cooperation become a convenient answer to lost income.
+- Keep household security visible. Mortgage or rent, heating and ordinary bills do not fall automatically when a task becomes quicker. The pre-pilot work records and the pilot's ITC mechanism are not wages and cannot replace euro income or outside services households still need. ITCs are not a substitute for household income. Do not let community cooperation become a convenient answer to lost income.
 - Chapter Eleven's Drumroe accounts worker is a brief, unnamed example, not a new recurring character or a resolved employment subplot. Her concern is not that useful technology exists; it is that nobody has explained what happens to her hours, income and responsibilities when the work changes.
 
 Do not turn this into a separate data-centre thriller or a speech about the future. Keep the discussion brief, character-led and unresolved. Ines can see the potential; Sam can question who pays and who benefits; Mabel can insist on plain answers. All three must have a point. The village's response is to ask better questions and seek evidence, not to pretend that one meeting can settle a national infrastructure decision.
@@ -567,16 +556,16 @@ be reflected in the prose, not just the interludes):
   environmental cost. Distinct from the task and maintenance records. Don't
   merge them.
 - **The Integral Site** — the online forum and project space Ines uses to
-  read about INTEGRAL, discuss ideas and find shared designs. It is not the
-  node software itself. The framework's author is developing that software
-  around the five-system architecture to help communities create and maintain
-  nodes; it is not complete or in use by Ballywobble during the story.
+  read about INTEGRAL, discuss ideas and find shared designs. It is distinct
+  from the node software. In the novel's fictional future, the MVS has been
+  built and tested in simulation before being deployed to early real-world
+  pilot nodes, including Ballywobble.
 - **ITC — Integral Time Credits** — the framework's mature system for
   recognising verified operational labour and informing access through
   context-sensitive, non-transferable and decaying signals. It is not a
   currency or timebank. Permanent acquisition extinguishes the relevant
   ITCs; shared-use access is typically free, and essentials remain
-  universally accessible. The work records in Ballywobble are not ITCs.
+  universally accessible. The village's pre-pilot work records are not ITCs; the later pilot uses a genuine minimum viable ITC mechanism integrated with the other four systems.
 - **"It is a shed."** — Wolesley's finding. The story's thesis in
   four words. Do not improve it.
 

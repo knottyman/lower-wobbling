@@ -1,10 +1,17 @@
-# Replacing the Ledger: a proto-node work record and the path to ITC
+# Replacing the Ledger: pre-pilot work records and the transition to ITC
 
 ## Status and decision boundary
 
-**Approved story mechanism — implemented in the relevant chapters on 14 December 2026.** This note records the replacement for Ballywobble's former time-credit Ledger and remains the continuity reference for future writing. It does not claim that Ballywobble operates the mature ITC system.
+**Historical pre-pilot mechanism — superseded for the pilot by the author-approved decision of 15 December 2026.** This note records the replacement for the former personal time-credit Ledger and the practical work-record arrangement used before the INTEGRAL MVS arrives. That history remains relevant to earlier chapters. Once Ballywobble becomes a real-world pilot node, the integrated MVS includes a genuine minimum viable ITC implementation. For current pilot canon, consult [BALLYWOBBLE_MVS_PILOT.md](BALLYWOBBLE_MVS_PILOT.md) and [STORY.md](../STORY.md).
 
 The aim is to remove the local currency/timebank impression while making the village's development towards the actual INTEGRAL Time Credit (ITC) system more credible.
+
+
+## Superseding pilot decision — 15 December 2026
+
+The pre-pilot work-record mechanism described below remains part of Ballywobble's development history. It is not the final state of the story. The author has decided that Ballywobble later receives a complete, integrated five-system MVS after simulation testing and becomes an early real-world pilot node. The MVS includes minimum viable ITC from the outset; it is not delivered as a future add-on after the other systems. The greenhouse and food reserve are the first vertical slices through CDS, OAD, COS, ITC and FRS.
+
+The old work records may remain as historical evidence, local views, handover notes or paper fallbacks. They do not become ITCs simply by being imported. The pilot's ITC mechanism must follow the verified operational contribution, contextual weighting, non-transferability, decay and access safeguards described later in this note and in the primary source. Do not use the pre-pilot recommendation below as the current pilot architecture.
 
 ## Recommendation in one sentence
 

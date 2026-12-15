@@ -2,7 +2,7 @@
 
 ## Status
 
-**Planning baseline — no chapter prose is changed by this document. The proposed Stage 1 work-record mechanism is documented separately and awaits author approval.**
+**Revised planning baseline — 15 December 2026.** The author has approved a change in story direction: Ballywobble progresses from local proto-node foundations to an early real-world pilot using a complete, integrated five-system MVS. This document updates the canon and revision sequence; it does not itself authorise rewriting every chapter.
 
 This plan follows the whole-story alignment review completed on 14 December 2026. It is a working sequence, not permission to rewrite every flagged passage at once. The author approves substantive canon and story changes at each stage.
 
@@ -12,12 +12,13 @@ The chapter-by-chapter developmental diagnostic completed on 15 December 2026 is
 
 Bring the novel closer to a faithful, persuasive account of an INTEGRAL transition while preserving the warmth, humour, ordinary life and individuality of Ballywobble. The editorial test is in [EDITORIAL_CHARTER.md](EDITORIAL_CHARTER.md).
 
-The aim is not to make Ballywobble a fully implemented node by the final page. It is to show a credible proto-node learning, developing useful capabilities and beginning to connect with another community.
+The aim is to show Ballywobble becoming an early real-world pilot node after the MVS has been built and tested in simulation. The five systems are operational together at minimum functional capability, developed through vertical slices. The village is not a mature node, the platform is not fully featured, and the pilot's scope remains modest.
 
 ## Decisions already established and to preserve
 
-- Ballywobble is a substantial but incomplete proto-node, not a fully implemented INTEGRAL node.
-- The five-system architecture exists independently of the villagers' local arrangements. Their Board, Notebook, Rota, task sheets, work folder and maintenance notes are partial local practices.
+- Ballywobble's early development is a substantial proto-node foundation; its later story status is an early real-world pilot node operating a complete, integrated five-system MVS.
+- The MVS implements the essential function of CDS, OAD, COS, ITC and FRS together at minimum capability, using vertical slices. It is not a mature or fully featured node/platform.
+- The five-system architecture exists independently of the villagers' local arrangements. The Board, Notebook, Rota, task sheets and work folder predate the pilot and may remain as local views, historical records or paper fallbacks; they are not themselves the complete systems.
 - The Shed is the informal workshop and volunteer network. Ballywobble Odd Jobs is the registered, euro-facing co-operative that holds contracts, leases and shared assets.
 - The existing economy remains present. External euro transactions and internal shared contribution are not interchangeable.
 - O'Leary's lower field is offered under a paid lease, not donated. His private gutter repair is a paid Odd Jobs service. The euro payment enters the co-operative account and, after direct costs, supports the greenhouse project; Sam and Piotr contribute time, not wages or personal work credits.
@@ -33,11 +34,7 @@ These are revision targets, not a verdict that the scenes are bad.
 
 ### Priority 1 — Replace the Ledger and establish the path towards ITC
 
-**Completed in this branch.** The time-credit Ledger has been removed from the relevant story scenes. The approved replacement is documented in [ITC_AND_WORK_RECORD_REDRAFT.md](ITC_AND_WORK_RECORD_REDRAFT.md) and implemented in Chapters One, Two, Four, Five, Six, Seven, Eight, Nine and Ten, the storm-review thread, birthday interlude, epilogue, appendix, site template and generated page, story bible and chapter guide.
-
-Ballywobble now keeps practical records for shared tasks, resources, voluntary commitments, completed work, maintenance and outcomes. These are early COS/FRS practices and possible evidence inputs for a later ITC system; they are not themselves ITCs. Personal credit balances, fading credits, minute-prices and the idea that contribution earns access have been removed.
-
-The remaining editorial task is to preserve this distinction as the wider transition develops. Any later scene that introduces actual ITC mechanics must be checked against the published ITC module; do not casually upgrade the village's paper records into a mature system.
+**Pre-pilot work completed; pilot redesign now required.** The personal time-credit Ledger was removed and replaced with practical records for shared tasks, resources, voluntary commitments, completion, maintenance and outcomes. Those records remain part of the village's pre-pilot history. The author has now approved a later transition to a genuine minimum viable ITC implementation as part of the integrated MVS. The relevant story scenes must be revised so that the pilot's ITC is not confused with the earlier work records, and so its connection to CDS, OAD, COS and FRS is visible without inventing unsupported formulas or turning it into a timebank.
 
 ### Priority 2 — Strengthen voluntary participation and expose hidden burdens
 
@@ -62,7 +59,7 @@ The next author-approved pass should make a few precise adjustments rather than 
 
 ### Priority 5 — Develop the transition between communities
 
-Drumroe should not simply copy Ballywobble. The first practical exchange is now visible: Ballywobble lends four crates for one Saturday and offers limited hands-on help; Drumroe contributes a grower's uncertain seasonal knowledge. The exchange is bounded by Ballywobble's own harvest and Sam's garage commitments. Keep developing any longer-term shared capacity, designs or services only when a real need arises, without claiming mature federation too early.
+Drumroe should not simply copy Ballywobble or be treated as another pilot node. The first practical exchange is now visible: Ballywobble lends four crates for one Saturday and offers limited hands-on help; Drumroe contributes a grower's uncertain seasonal knowledge. The exchange is bounded by Ballywobble's own harvest and Sam's garage commitments. The MVS may make compatible exchanges easier, but Drumroe remains autonomous and has not adopted the system.
 
 ### Priority 6 — Revisit the economic boundary and project funding
 
@@ -85,7 +82,7 @@ A scene does not need to demonstrate a system to earn its place in the novel.
 | Stage | Scope | Deliverable | Review gate |
 |---|---|---|---|
 | 0. Editorial foundation | Charter, canon boundaries, source hierarchy and agent instructions | Durable editorial framework | Author confirms the governing approach |
-| 1. ITC redesign | Ledger's purpose, records, language and story function | Approved work-record mechanism and affected-scene map in ITC_AND_WORK_RECORD_REDRAFT.md; relevant story scenes revised | Completed; preserve the distinction between local records and genuine ITC |
+| 1. Pilot canon and ITC integration | Define the fictional MVS, vertical-slice scope, ITC safeguards and pre-pilot record boundary | STORY.md and BALLYWOBBLE_MVS_PILOT.md updated; ITC reference marked historical for pre-pilot phase | Author-approved direction; detailed formulas and accounting questions remain subject to source checks |
 | 2. Early village scenes | Prologue and Chapters One–Five, plus affected interludes | Focused chapter revisions and synced website | Check character voice, chronology, money and participation |
 | 3. Operational learning | Chapters Six–Nine | Stronger COS/FRS/OAD consequences and maintenance continuity | Check realism, hidden labour and feedback loops |
 | 4. Wider transition | Chapters Ten–Twelve and epilogue | Credible inter-community development and open ending | Check autonomy, federation claims and unresolved threads |
@@ -110,5 +107,5 @@ Before editing a chapter:
 - Do not make every chapter carry equal technical weight.
 - Do not make Ballywobble self-sufficient or remove the wider economy prematurely.
 - Do not make participation compulsory or treat non-participants as obstacles to be corrected.
-- Do not introduce mature ITC, CDS, OAD, COS, FRS or federation mechanics merely to make the village look advanced.
+- Do not portray the pilot as a mature or fully featured implementation; keep every system at minimum viable capability and do not invent technical mechanics beyond the source.
 - Do not change established canon, merge branches or resolve open endings without the author's approval.
