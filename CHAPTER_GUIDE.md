@@ -6,29 +6,15 @@ authority for canon, character rules, timeline and unresolved decisions.
 
 ## The story in one paragraph
 
-A small West Cork village starts by growing better lettuce and gradually builds
-a community workshop, greenhouse, tool-lending arrangement and practical
-records for organising shared work. The Shed is the informal workshop and volunteer network, not a separate
-legal organisation. Ballywobble Odd Jobs is the registered co-operative: it
-handles paid work and euro purchases, holds leases and owns shared assets. The work records show what shared jobs
-need doing, what resources they require, who has freely accepted a task, and
-what was completed or needs follow-up.
-The arrangement attracts suspicion, online misreadings and a bank risk officer
-who cannot classify it. When another village asks for help, the people of
-Ballywobble discover that their way of organising cannot simply be copied.
-The story stays affectionate, dry and unresolved rather than turning into a
-manifesto or a victory speech.
+A small West Cork village begins with a complaint about lettuce and grows a workshop, greenhouse, reserve and practical ways of organising shared work. Its early local arrangements become the foundation for an early real-world pilot of INTEGRAL: a complete, integrated five-system Minimum Viable System, built through vertical slices and tested first on the greenhouse and food reserve. The pilot is complete in architecture but modest in capability and scope; it is neither a mature node nor a magical solution. The Shed remains the informal workshop and volunteer network. Ballywobble Odd Jobs remains the registered co-operative handling its euro-facing contracts, purchases, leases and shared assets. The arrangement attracts suspicion, online misreadings and a bank risk officer who cannot classify it. Drumroe remains autonomous and adapts only what it finds useful. The story stays affectionate, dry and unresolved rather than turning into a manifesto or a victory speech.
 
 ## INTEGRAL framework reference
 
-Before substantive revision, read [`editorial/EDITORIAL_CHARTER.md`](editorial/EDITORIAL_CHARTER.md) and, for whole-book work, [`editorial/WHOLE_BOOK_REVISION_PLAN.md`](editorial/WHOLE_BOOK_REVISION_PLAN.md). The charter's governing test is whether a change makes the INTEGRAL model more convincing without making the village or its people less believable. These documents guide editorial work but do not override `STORY.md` or independently change canon. The former time-credit Ledger has been replaced in the story by practical
-records for shared work. The distinction between those records and genuine
-future ITC is documented in [`editorial/ITC_AND_WORK_RECORD_REDRAFT.md`](editorial/ITC_AND_WORK_RECORD_REDRAFT.md),
-now implemented in the relevant chapters.
+Before substantive revision, read [`editorial/EDITORIAL_CHARTER.md`](editorial/EDITORIAL_CHARTER.md) and, for whole-book work, [`editorial/WHOLE_BOOK_REVISION_PLAN.md`](editorial/WHOLE_BOOK_REVISION_PLAN.md). The charter's governing test is whether a change makes the INTEGRAL model more convincing without making the village or its people less believable. These documents guide editorial work but do not override `STORY.md` or independently change canon. The personal time-credit Ledger was removed before the pilot. The pre-pilot work records remain part of the village's history; the operating pilot includes genuine minimum viable ITC, connected to all four other systems. See [`editorial/BALLYWOBBLE_MVS_PILOT.md`](editorial/BALLYWOBBLE_MVS_PILOT.md) for the approved design, [`editorial/INTEGRAL_IN_STORY.md`](editorial/INTEGRAL_IN_STORY.md) for system functions, and [`editorial/INTEGRAL_TRANSITION.md`](editorial/INTEGRAL_TRANSITION.md) for the transition sequence.
 
-The story is intended to make the five connected INTEGRAL systems visible through practical village life, not through lectures. The villagers do not invent the underlying architecture: the framework already defines the five connected systems, and its author is developing software to help communities create and maintain nodes. That software is still in development during the story. The village decides its own activities and local arrangements; its Board, Notebook, Rota, work folder and task records are partial expressions, not complete implementations. For the source-based explanation and continuity guardrails, see [`editorial/INTEGRAL_IN_STORY.md`](editorial/INTEGRAL_IN_STORY.md).
+The novel moves from local foundations to an early real-world pilot after the MVS has been built and tested in simulation. All five systems work together at minimum functional capability; the greenhouse and reserve are the first end-to-end vertical slices. The platform is not mature or fully featured, and it does not digitise all village life. The Board, Notebook, Rota and pre-pilot work records are foundations, familiar local views or paper fallbacks—not substitutes for the integrated systems. For AI, data centres and infrastructure, also follow the “Technology, AI and shared infrastructure” section in `STORY.md`. `STORY.md` remains the canon authority.
 
-Use that document when developing scenes involving decision-making (CDS), open designs (OAD), contribution and access (ITC), cooperative production coordination (COS), feedback and review (FRS), technology, nodes or federation. For AI, data centres and infrastructure, also follow the “Technology, AI and shared infrastructure” section in `STORY.md`: acknowledge resource and employment concerns, distinguish useful technology from the case for a particular facility, and show transparency, participation and feedback without suggesting the framework removes physical limits. `STORY.md` remains the canon authority: do not assume the Board, Notebook, Rota, work folder or current feedback practices already implement the complete framework.
+**Chapter-map note:** the summaries below describe the current manuscript before the forthcoming pilot prose revisions. Where a summary still describes the old software-development or proto-node status, the revised canon and pilot design note take precedence until that chapter summary is updated.
 
 ## Chapter-by-chapter map
 
