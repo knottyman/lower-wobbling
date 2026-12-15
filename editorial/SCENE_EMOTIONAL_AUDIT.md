@@ -876,6 +876,6 @@ The first delivery trial already shows that goodwill is not enough. Consider whe
 
 **First full manuscript-wide emotional audit completed against the current `main` branch and manifest reading order.** Every narrative chapter, the prologue, five separate interludes, the epilogue and appendix have been reviewed. The Aoife thread embedded in Chapter Ten has been included in that chapter's assessment.
 
-This audit now records the two author decisions applied in this revision: Mabel's tea assignment is corrected in Chapter Four, and the two-years-later r/cork thread is retained as a postscript after the epilogue. The Chapter Four prose has changed; the generated website output is to be rebuilt from the manifest before this PR is ready for review. PR #66 remains unmerged; its proposed Donal scene is still treated as a proposal, not current canon.
+This audit now records the two author decisions applied in this revision: Mabel's tea assignment is corrected in Chapter Four, and the two-years-later r/cork thread is retained as a postscript after the epilogue. The Chapter Four prose has changed; the generated index has been synced with the source fragment; the pull-request workflow will rebuild and validate it from the manifest. PR #66 remains unmerged; its proposed Donal scene is still treated as a proposal, not current canon.
 
 The audit should be updated when further agreed scene revisions are made, and new scenes should be added after author acceptance.
