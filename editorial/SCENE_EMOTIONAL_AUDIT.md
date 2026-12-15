@@ -689,6 +689,16 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Recommendation:** Retain, concise.
 - **Confidence / author question:** High confidence.
 
+### 10.8 — The bounded crate loan to Drumroe
+- **Label:** New / practical bridge.
+- **Human focus:** Sam, Andrew, Mabel and the Drumroe visitors.
+- **Human purpose / pressure:** Drumroe has growers with occasional surplus but lacks suitable crates; Ballywobble has only four crates it can spare before its own harvest needs them.
+- **Reader gain:** The first concrete resource exchange is modest, reciprocal and time-limited. It gives the later delivery trial a material starting point without implying a permanent shared pool.
+- **What works and must be protected:** Sam states the limit; Mabel distinguishes borrowing from keeping; a grower's seasonal note is offered as uncertain local knowledge, not a supply guarantee.
+- **What weakens it, if anything:** Four crates do not solve transport, volunteer capacity or unpredictable supply. The later trial must keep those limits visible.
+- **Recommendation:** Keep the one-Saturday boundary and avoid presenting the exchange as mature federation.
+- **Confidence / author question:** High confidence.
+
 ## Chapter Eleven — “The Next Village”
 
 ### 11.1 — Andrew returns with a problem
@@ -716,7 +726,7 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human focus:** Mary, Andrew, Niamh, Ines and Mabel.
 - **Human purpose / pressure:** They need a small test that can reveal what works without promising more than people can supply.
 - **Reader gain:** The group agrees a limited trial, preserves privacy and accepts that the arrangement may need to change.
-- **What works and must be protected:** No household is added without asking; Niamh does not promise fixed quantities; a review is scheduled; the group tests the cooker rather than pretending it has a finished model.
+- **What works and must be protected:** No household is added without asking; Niamh does not promise fixed quantities; the four-crate loan is limited to the first Saturday; Sam's garage commitments prevent his one-off help from becoming a recurring obligation; Niamh's crop note is an estimate, not a supply schedule.
 - **What weakens it, if anything:** The AI-assisted accounts worker's employment concern arrives within an already busy planning conversation. It is thematically important, but its connection to the delivery trial is indirect.
 - **Recommendation:** Keep the worker's concern if the wider technology/employment thread is intentional; consider whether it needs a more natural point of entry.
 - **Confidence / author question:** Medium-high.
@@ -725,10 +735,10 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Label:** Protect.
 - **Human focus:** Mary, Niamh, Andrew, Mabel, Ines and the volunteers.
 - **Human purpose / pressure:** They want to deliver food successfully while discovering the practical and personal limits of the arrangement.
-- **Reader gain:** The trial is imperfect in believable ways; the story shows that goodwill alone does not solve distribution.
-- **What works and must be protected:** The potato disagreement, the household that declines, the back-door request, the prescription delay, the wrong delivery and Niamh leaving for her own work.
-- **What weakens it, if anything:** The final explanation of information, coordination and unexpected events repeats what the reader has just watched happen. The empty boxes and Ines's realisation may be enough.
-- **Recommendation:** Protect the trial's imperfections; discuss trimming the explanatory summary at the end.
+- **Reader gain:** The trial is imperfect in believable ways; the reader sees a small two-way exchange of equipment and local knowledge alongside the delivery work.
+- **What works and must be protected:** The potato disagreement, the household that declines, the back-door request, the prescription delay, the wrong delivery, Niamh leaving for her own work, the crates being returned after one Saturday, and the crop note being shared without a promise of quantities.
+- **What weakens it, if anything:** The remaining explanation still risks stating what the scene has shown, so keep the ending concise.
+- **Recommendation:** Preserve the trial's imperfections and the one-day resource boundary. Let the exchanged crop note carry the reciprocal learning; do not add a neat success summary.
 - **Confidence / author question:** High confidence.
 
 ## Chapter Twelve — “The Private Delivery Note”
