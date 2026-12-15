@@ -1,5 +1,7 @@
 # Unreleased
 
+- Improved Chapter Four's information flow without removing substantive content: opened directly on Mabel's damaged lettuce, introduced the Board through a practical question, clarified the manually operated gauge and objection control, integrated design criteria into the cupola example, and reshaped the framework explanation as a conversation with Donal. Corrected Interlude 03's mistaken reference to Ines as eighteen; she is twenty. Updated the emotional audit with the author's decisions, the merged Donal scene and the Chapter Four revision.
+
 - Reworked Donal's Chapter Seven record-keeping scene to give the learning a human stake: he hesitates before questioning Ines, notices that a completed clearing task and a later check are different things, and is invited to take the first look at the next sheet. The record detail now reveals growing confidence and trust rather than functioning as a standalone training exercise.
 
 - Strengthened the permanent editorial workflow to protect the reader's emotional bond with Ballywobble: added scene-level human-purpose checks, a three-part test for technical detail, chapter-rhythm review and a qualitative editorial self-review to agent instructions, the task template and editorial charter. No story prose or canon changed.
