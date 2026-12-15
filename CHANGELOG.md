@@ -1,5 +1,7 @@
 # Unreleased
 
+- Strengthened the permanent editorial workflow to protect the reader's emotional bond with Ballywobble: added scene-level human-purpose checks, a three-part test for technical detail, chapter-rhythm review and a qualitative editorial self-review to agent instructions, the task template and editorial charter. No story prose or canon changed.
+
 - Added a practical capacity-planning example across Chapters Five and Six: the greenhouse glass collection is rescheduled around Sam's garage commitments, with the work plan adjusted to match confirmed availability.
 
 - Clarified Sam's established livelihood across Chapters One, Three and Six: he owns a small garage, which remains his main source of income; occasional Odd Jobs work has to fit around customer commitments and family life. Updated his character note in STORY.md. The changes preserve his practical role while making his availability finite and variable.
