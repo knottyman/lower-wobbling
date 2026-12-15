@@ -24,7 +24,7 @@ Change the machinery around the characters, not their fundamental personalities.
 - Use the published INTEGRAL white paper and the checked editorial references as the authority for system mechanics.
 - Keep the five systems distinct but connected: CDS, OAD, COS, ITC and FRS.
 - Distinguish a local practice that resembles part of a system from a functioning implementation of that system.
-- Ballywobble is a substantial but incomplete proto-node. Do not imply it has already implemented the full architecture.
+- Ballywobble progresses from substantial proto-node foundations to an early real-world pilot node. During the pilot, it operates a complete, integrated five-system MVS at minimum functional capability; it is not a mature node or a fully featured platform.
 - Show the transition as gradual, parallel to existing institutions, function-led and voluntary.
 - Keep real costs, material limits, labour, skills, ecological effects, maintenance, legal obligations and external dependencies visible.
 - Do not invent technical behaviour where the source documents do not specify it. Flag the gap for the author.
