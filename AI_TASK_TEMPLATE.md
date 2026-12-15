@@ -13,6 +13,7 @@ You are helping edit The Greenhouse at Ballywobble.
 ## Files to read
 - AGENTS.md
 - CHAPTER_GUIDE.md
+- editorial/SCENE_EMOTIONAL_AUDIT.md: read the entries for the target scene and nearby scenes; if an entry is missing, assess and add/propose one
 - editorial/VOICE_AND_DIALOGUE_GUIDANCE.md for character voice, dialogue or humour work
 - editorial/INTEGRAL_IN_STORY.md when the task involves INTEGRAL systems, technology, resource coordination or federation
 - Only the relevant headings from STORY.md: [list headings]
@@ -47,6 +48,7 @@ Do not read index.html for a prose task. It is generated output.
 - Every significant technical detail must create a problem/conflict, reveal character/relationships, or produce a tangible improvement. Remove or background details that do none of these.
 - Preserve ordinary village life and allow scenes to exist for humour, companionship, family pressures, celebration, awkwardness or quiet character moments. Not every scene needs to advance the systems thread.
 - Check the sequence of surrounding scenes for repetition. Avoid turning chapters into a chain of technical demonstrations with the same problem/explanation/agreement/record pattern.
+- Treat the scene audit as a live record, not a score. Protect scenes already labelled Protect or Quiet / earns its place unless the author agrees otherwise. Do not manufacture conflict or sentiment in quiet scenes.
 - Change only the requested fragment. Do not rewrite neighbouring chapters
   for convenience.
 - Preserve the existing HTML structure, IDs, classes, figures, links and
@@ -64,6 +66,7 @@ Do not read index.html for a prose task. It is generated output.
 4. Does the scene preserve the established warmth, humour, voice and ordinary life?
 5. Does it repeat the rhythm of nearby scenes, and if so, is that repetition intentional?
 6. What has changed emotionally, practically or relationally by the end?
+7. Which scene-audit entry does this affect, and how should that entry be updated? What nearby scenes or whole-book rhythm might be affected?
 
 This is a qualitative review, not a score. A quiet scene need not contain overt conflict or sentiment, but it should earn its place in the reader's experience of the village.
 
