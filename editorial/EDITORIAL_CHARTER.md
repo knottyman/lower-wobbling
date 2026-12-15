@@ -90,3 +90,53 @@ Do not force all five systems into every scene. Their connections should become 
 At the end, readers need not agree with every INTEGRAL proposal. They should understand enough to see what the systems are trying to solve, why the approach might be valuable, what difficulties it faces, and why the people of Ballywobble might choose to keep trying.
 
 Most importantly, they should still care what happens to the people.
+
+
+## Protecting the reader's emotional bond
+
+The reader should care about Ballywobble before caring about how Ballywobble works. The village and its people are the reason to keep reading; the INTEGRAL thread should deepen that experience, not displace it.
+
+### Scene-level questions
+
+Before a substantive scene is added or revised, ask:
+
+- Whose experience carries the scene? It should feel rooted in a character or a recognisable part of village life, not in an observer explaining a mechanism.
+- What does that person want, need, fear, resent, enjoy or have to attend to?
+- What creates friction: a practical obstacle, a disagreement, a misunderstanding, a competing commitment or an internal hesitation?
+- What changes by the end? This may be emotional, relational or practical; it need not be dramatic.
+- What does the reader gain from spending time in this scene?
+
+A scene may be quiet, comic, domestic or purely social. Do not force conflict or sentiment into every passage. Its purpose may simply be to make the village feel inhabited and worth caring about.
+
+### The three-part test for technical detail
+
+Every significant technical idea must earn its place by doing at least one of the following:
+
+1. Create a human or practical problem, tension or conflict.
+2. Reveal something about a character or relationship.
+3. Produce a tangible improvement in village life.
+
+If it does none of these, move it into unobtrusive background or the appendix. Technical accuracy is necessary, but it is not by itself a reason to keep an explanatory scene.
+
+### Protect the texture of village life
+
+Keep social occasions, food, tea, humour, family obligations, local livelihoods, idleness, awkwardness, disagreement and quiet companionship. Do not make the village relentlessly productive. A birthday meal does not need to become a demonstration of resource optimisation. People are allowed to enjoy one another's company without the scene justifying itself as a system outcome.
+
+Keep the characters particular and fallible. Mabel does not need to become an INTEGRAL advocate; Ines is not omniscient; Sam's garage and family remain real commitments; Hob can be cautious and quietly proud; Donal's progress should matter to him as a person. Let people misunderstand, disagree, make mistakes, change their minds and sometimes decline to take part.
+
+### Check the rhythm across chapters
+
+A series of individually sound scenes can still become dull when they repeat the same structure. Watch for a run of scenes that all follow: problem identified → system explained → group agrees → record updated. Vary pace, emotional movement, scene purpose, point of view and outcome. Balance technical developments with character moments, humour, ordinary life and consequences that take time to emerge.
+
+### PR self-review
+
+Every substantive story PR should briefly state:
+
+- whose emotional experience is foregrounded;
+- what the reader gains from the scene;
+- why the technical detail is necessary;
+- what changes emotionally, relationally or practically;
+- whether warmth, humour, character voice or ordinary village life has been weakened;
+- whether the scene repeats the rhythm of nearby scenes.
+
+Use these questions as an editorial conversation, not a numerical pass/fail score. A scene need not satisfy every question in isolation; the manuscript as a whole must sustain the reader's affection for the village.
