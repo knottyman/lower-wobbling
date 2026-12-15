@@ -620,13 +620,23 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 
 ## Chapter Ten — “The Visitors”
 
+### 10.0 — The MVS pilot is already under way
+- **Label:** New framing / quiet transition.
+- **Human focus:** The village's greenhouse and reserve groups, with Ines translating the system into ordinary use.
+- **Human purpose / pressure:** The village moves from familiar paper and local practices to a live integrated system without losing control of its own work.
+- **Reader gain:** The reader understands that Ballywobble has moved beyond proto-node foundations into a real-world pilot, while the limited scope and fallibility remain visible.
+- **What works and must be protected:** The pilot begins after simulation testing; all five systems are operational at minimum capability; only the greenhouse and food reserve are in scope.
+- **What weakens it, if anything:** The transition is introduced briefly rather than staged as a launch scene. That restraint suits the chapter; avoid adding a technical unveiling.
+- **Recommendation:** Keep the pilot's arrival matter-of-fact. Let the following scenes show what the connected system changes and what it cannot decide.
+- **Confidence / author question:** High confidence.
+
 ### 10.1 — Andrew visits and the Tuesday/Wednesday repair-evening decision
 - **Label:** Sound, could deepen.
 - **Human focus:** Andrew, Mabel, Ines, Sam and Aoife.
 - **Human purpose / pressure:** Andrew wants to understand who is responsible; the group needs to choose a time that fits the people who actually keep the repair benches running.
 - **Reader gain:** A different outsider's assumptions are tested against a small practical decision; Aoife's distinction between answering the phone and being in charge is useful.
-- **What works and must be protected:** The Tuesday decision is based on actual availability; “It told Mabel”; Sam accepts responsibility for the faulty door.
-- **What weakens it, if anything:** The gauge/small-group sequence repeats the Chapter Four pattern. It is a useful variation, but the scene should not feel like a second demonstration of the same mechanism.
+- **What works and must be protected:** The Tuesday decision is based on actual availability; the Board remains a familiar human-facing route into CDS; “It told Mabel”; Sam accepts responsibility for the faulty door.
+- **What weakens it, if anything:** The gauge/small-group sequence repeats the Chapter Four pattern. It is a useful variation, but the scene should not feel like a second demonstration of the same mechanism. Keep the system in the background once the practical choice is clear.
 - **Recommendation:** Retain the human conflict and Andrew's changed perspective; consider reducing the repeated mechanics.
 - **Confidence / author question:** High confidence.
 
@@ -646,8 +656,8 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** Ines wants to know whether the work in Ballywobble can be useful elsewhere without assuming every place is the same.
 - **Reader gain:** A thoughtful question about transferability is answered in Mabel's grounded language.
 - **What works and must be protected:** “We can lend Drumroe a plan without lending them our opinions”; the greenhouse-and-watering analogy; Mabel's refusal to make a religion of it.
-- **What weakens it, if anything:** The five-system explanation repeats previous material, but Mabel's questions give it a distinct purpose.
-- **Recommendation:** Protect the conversation; keep the framework explanation subordinate to the relationship.
+- **What weakens it, if anything:** The explanation now confirms that the five systems are operational, so it risks becoming a second framework briefing.
+- **Recommendation:** Protect the conversation; let Mabel's questions carry the explanation and keep the distinction between a working minimum system and a mature network clear.
 - **Confidence / author question:** High confidence.
 
 ### 10.4 — Gerard talks to Hob about fear and the work folder
@@ -665,9 +675,9 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human focus:** Hob and Ines.
 - **Human purpose / pressure:** Hob wants to make a contribution on terms he can trust.
 - **Reader gain:** A meaningful, limited step; he is not converted into a standing volunteer or spokesman.
-- **What works and must be protected:** He reads the folder carefully, asks who can see it, accepts one Saturday and nobody makes a fuss.
-- **What weakens it, if anything:** The statement that he reads the folder every Thursday after this is a larger ongoing commitment than the one Saturday task. It may be perfectly consistent with his interest, but the distinction between reading and accepting further work should remain clear.
-- **Recommendation:** Protect the bounded task; clarify only if later prose implies he has accepted a standing role.
+- **What works and must be protected:** He reads the printed task view carefully, asks who can see the record, accepts one Saturday and nobody makes a fuss.
+- **What weakens it, if anything:** The ITC explanation must not turn his task into a public score or imply that he has accepted a standing role.
+- **Recommendation:** Protect the bounded task. His continued reading is curiosity, not an ongoing work commitment.
 - **Confidence / author question:** Medium-high.
 
 ### 10.6 — Aoife shares the contact role
@@ -680,11 +690,11 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Recommendation:** Protect.
 - **Confidence / author question:** High confidence.
 
-### 10.7 — The public work-record explainer and change log
+### 10.7 — The public pilot-scope explainer and change log
 - **Label:** Quiet / earns its place.
 - **Human focus:** The wider group, especially Mrs Kavanagh, Hob and Gerard.
 - **Human purpose / pressure:** The group wants to respond to misunderstanding without trying to win an argument online.
-- **Reader gain:** The ownership note, explainer and change log show practical transparency; the reactions are character-specific.
+- **Reader gain:** The ownership note, pilot-scope explainer and change log show practical transparency; the reactions are character-specific.
 - **What works and must be protected:** Mrs Kavanagh's red pen, Hob's “That's fair enough,” Gerard's bag of nails and O'Driscoll's updated price list.
 - **What weakens it, if anything:** It is another cluster of documents and records. Its emotional value comes from the different reactions, so do not add more procedural explanation.
 - **Recommendation:** Retain, concise.
