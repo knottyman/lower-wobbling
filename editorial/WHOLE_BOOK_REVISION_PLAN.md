@@ -62,7 +62,7 @@ The next author-approved pass should make a few precise adjustments rather than 
 
 ### Priority 5 — Develop the transition between communities
 
-Drumroe should not simply copy Ballywobble. Develop a practical exchange in which each community brings something different, negotiates boundaries and learns from the other. The longer-term possibility of shared capacity, designs or services can be visible without claiming mature federation too early.
+Drumroe should not simply copy Ballywobble. The first practical exchange is now visible: Ballywobble lends four crates for one Saturday and offers limited hands-on help; Drumroe contributes a grower's uncertain seasonal knowledge. The exchange is bounded by Ballywobble's own harvest and Sam's garage commitments. Keep developing any longer-term shared capacity, designs or services only when a real need arises, without claiming mature federation too early.
 
 ### Priority 6 — Revisit the economic boundary and project funding
 
