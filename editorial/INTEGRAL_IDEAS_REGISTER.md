@@ -31,17 +31,15 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 
 ## Ideas backlog
 
-### 1. Donal's ambitions, independent business and the meaning of security
+### 1. Donal's interests, independence and future
 
-- **Established character context:** Donal is 19–20, from Skibbereen, and studying sustainable agriculture. He grew up with his parents and four siblings in a household that never had much. He still lives at home, is happy with his family and is not trying to escape them; like many young adults, he wants privacy, room of his own and the ability to establish an independent adult life. Moving out is currently beyond what he can afford. These details have emerged in author discussion and should be treated as development direction for this idea; update STORY.md only after the author confirms the full character profile.
-- **Possible source of aspiration:** Donal has absorbed a highly visible online picture of success through videos showing enormous houses, marble interiors, expensive cars and conspicuous luxury. Do not write him as simply greedy or shallow. Growing up with little, he associates money with relief from constant constraint, independence, recognition and the ability to help his family. The images may have shaped what success looks like to him, but they do not prove that luxury is his only or deepest desire.
-- **What he wants:** In the near term, a reliable income and somewhere of his own, with privacy and freedom. He wants to feel he has made something of himself and not be permanently limited by the circumstances he grew up in. Longer-term comfort and visible success can remain genuine attractions; the story must not shame him for wanting them.
-- **Possible business direction:** Donal discovers that his strengths may lie less in being a specialist tradesperson and more in organising work: finding customers, understanding what a job requires, estimating, arranging skilled people, sourcing materials, scheduling and taking responsibility for delivery. Let him build a genuinely successful independent business if that remains the chosen direction. Do not make it fail to prove a political or economic point.
-- **What he learns in the real world:** Business ownership brings initiative, autonomy, income and pride, but also uneven demand, cash-flow pressure, insurance, administration, reliable staffing, scheduling, quality, late payment, absence and responsibility for other people's work. These are not reasons he must reject business; they make his choices informed.
-- **INTEGRAL connection:** Donal's organising ability gives him a practical lens on COS and on the productive capacity already developing across the proto-node and its neighbours. He may gradually notice the difference between organising work by owning an enterprise and coordinating productive capacity where workers, communities and users have a meaningful share in decisions and benefits. Do not have Ines explain this to him as a lecture. Let real jobs, resource constraints and relationships raise the questions.
-- **Human guardrail:** Donal loves his family and is comfortable at home; his wish for space is a normal developmental need, not a family grievance. Do not make his parents obstacles, his siblings comic burdens, or his upbringing a simplistic explanation for every choice.
-- **Key tension:** Can the community offer practical routes to security, independence and a worthwhile adult life now, rather than asking Donal to sacrifice his ambitions for a distant promise? What would make shared productive capacity attractive on its actual merits?
-- **Status:** Active character-development thread; exploratory. His exact business, eventual relationship with the node and final choice remain open.
+- **Established character context:** Donal is 19–20, from Skibbereen, and studying sustainable agriculture. His interest in the subject is genuine; he did not choose it simply as a route to making money. Keep his curiosity about growing, land and sustainable production central to his character.
+- **What he wants:** Like other young adults, Donal can want a decent income, greater independence and eventually a place of his own. Those are ordinary ambitions, not evidence that he is greedy or that he must become an entrepreneur. His future should remain open.
+- **Direction to avoid for now:** Do not force him into the role of a commercially driven organiser or small-business owner merely to create a contrast with the node. That version has not yet found a convincing fit with the character. He may encounter business and employment choices as he moves into adult life, but do not preselect the outcome.
+- **INTEGRAL connection:** His sustainable-agriculture interests can give him a practical perspective on food production, land, ecological limits and the skills needed to make a living. Let him learn through work, study and ordinary conversations rather than turning him into a mouthpiece for the framework.
+- **Human guardrail:** Donal is not a lesson for Ines to teach, nor a character whose ambitions exist to be corrected. Preserve his own interests, pressures and agency. Do not distort him to supply the novel with an antagonist or a convenient argument.
+- **Key tension:** What kind of adult future can someone build when they want meaningful work, a reasonable income and independence, while the wider community is learning to coordinate more of its productive capacity?
+- **Status:** Author-approved direction: retain his genuine interest in sustainable agriculture and leave his longer-term path open. The independent-business arc is parked, not canon.
 
 ### 2. A long-term community-led housing ambition
 
@@ -54,7 +52,17 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Story footprint:** At most a modest mention of a long-term ambition during this book, if a natural scene earns it. The current epilogue should remain understated and unresolved. A future book or later stage could explore the actual development.
 - **Status:** Author-approved direction to retain as a long-term ambition; not current story canon or an approved housing scheme.
 
-### 3. Community car-pooling and shared transport### 2. Community car-pooling and shared transport
+### 3. Ines's twenty-first birthday
+
+- **Opportunity:** Ines is 20 in the current story and has her twenty-first birthday on the horizon. A small birthday moment could let readers spend time with her outside her role as the person who often understands the developing systems.
+- **Possible setting and details:** Stella's is the natural place for a modest family-and-village occasion. Her parents might make a little fuss; Ines may be amused or embarrassed by it; Mabel could contribute a dry observation. Keep the details ordinary and specific to the people present.
+- **Character purpose:** Let the occasion show Ines as a young woman with family, friends, college, plans and a life beyond the node. It can gently mark the passage of time without making the birthday a major turning point.
+- **Donal's place:** Donal may be present naturally as a friend or part of the wider group, but there should be no grand romantic gesture or relationship milestone. This is not a romance subplot.
+- **Continuity:** Do not invent a birthday date or assume exactly where it falls in the chapter timeline. Check chronology before placing or drafting the scene.
+- **Story footprint:** A brief scene or passing occasion, only if it fits the manuscript's rhythm. No need to turn every birthday into a plot device.
+- **Status:** Author-approved idea to retain in the backlog; not yet assigned to a chapter or included in canon.
+
+### 4. Community car-pooling and shared transport
 
 - **Need:** Several villagers travel to the same town or city, while some journeys have spare seats or are poorly served by public transport.
 - **Possible forms:** Informal lift-sharing for matching journeys; a shared vehicle or car club for occasional use; separately organised community transport for particular needs. These are different arrangements with different costs and rules.
@@ -63,7 +71,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Constraints/research:** Irish insurance and legal requirements, driver eligibility, cost-sharing versus commercial passenger transport, vehicle ownership, maintenance, accessibility, scheduling and public-transport alternatives need checking before detailed claims.
 - **Story footprint/status:** Could begin as a simple noticeboard or conversation. A shared fleet belongs to a later stage if justified. Idea only; research needed.
 
-### 4. Shared vehicles and equipment
+### 5. Shared vehicles and equipment
 
 - **Need:** Expensive or specialist assets are used infrequently by individual households or small operators.
 - **Examples:** Shared van, trailer, grounds equipment, specialist tools, ladders or other locally useful equipment.
@@ -71,7 +79,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Constraints:** Purchase or lease cost, storage, insurance, safety, training, booking conflicts, damage, cleaning, replacement and responsibility. Sharing does not mean ownerless or cost-free.
 - **Status:** Natural extension of the existing tool-library thread; avoid introducing a fleet without a clear need.
 
-### 5. Tool library and repair capacity
+### 6. Tool library and repair capacity
 
 - **Need:** Occasional access to tools, repair knowledge and workspace without everyone buying and storing everything.
 - **Existing foothold:** The Shed's tool library, Hob's repair knowledge, O'Driscoll's supplier expertise and the reserve's maintenance arrangements.
@@ -79,7 +87,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Constraints:** Ownership, safe lending, training, inspection, consumables, storage, liability and volunteer time.
 - **Status:** Already present. Develop through consequences and maintenance rather than another explanatory scene.
 
-### 6. Community food production, storage and distribution
+### 7. Community food production, storage and distribution
 
 - **Need:** Local access to fresh food, resilience to disruption, reduced waste and better coordination between growers and households.
 - **Existing foothold:** Greenhouse, market garden proposal, reserve, seasonal harvest, storm review and Drumroe delivery trial.
@@ -88,7 +96,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Constraints:** Land, weather, seasonality, water, soil, pests, labour, storage energy, food safety, transport and the risk of overpromising supply.
 - **Status:** Core existing thread; additions must deepen it rather than make the village implausibly self-sufficient.
 
-### 7. Shared energy and local resilience
+### 8. Shared energy and local resilience
 
 - **Need:** Reduce exposure to energy costs and outages, make better use of local generation and coordinate demand where feasible.
 - **Possible forms:** Community-owned generation, shared storage, insulation/retrofit coordination, energy advice, demand management or backup arrangements for essential facilities.
@@ -96,7 +104,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Constraints/research:** Irish grid rules, planning, connection capacity, capital costs, maintenance, safety, ownership, tariffs and storage lifecycle. Avoid implying a village can simply disconnect from the grid.
 - **Status:** Possible later-stage or background development; research needed.
 
-### 8. Skills, knowledge and training
+### 9. Skills, knowledge and training
 
 - **Need:** Skills are unevenly distributed, hard to discover and sometimes lost when one experienced person carries all the knowledge.
 - **Possible forms:** Repair evenings, mentoring, shared instructions, demonstrations, cross-training and documenting maintenance so the system does not depend on one person.
@@ -104,7 +112,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Human detail:** People have different confidence, time, patience and willingness to teach. Learning should not become an obligation or performance score.
 - **Status:** Already emerging through Hob, Donal, Sam and the reserve review. Prefer small character moments.
 
-### 9. Social, cultural and community facilities
+### 10. Social, cultural and community facilities
 
 - **Need:** People need celebration, recreation, companionship and places to gather, not only food, shelter and maintenance.
 - **Possible forms:** Shared planning for events, community spaces, equipment, transport to activities and transparent arrangements for paying venues, caterers and workers.
@@ -113,7 +121,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Guardrail:** Social life is valuable in itself. Do not make enjoyment conditional on recorded work or turn hospitality into unpaid labour.
 - **Status:** Existing interlude is a strong example. Future references should remain light and human.
 
-### 10. Coordinated purchasing, deliveries and local supply
+### 11. Coordinated purchasing, deliveries and local supply
 
 - **Need:** Reduce repeated trips, make small orders practical, improve availability and help local suppliers understand demand.
 - **Possible forms:** Combined orders, shared delivery runs, transparent stock information, reusable packaging or coordination between independent shops and growers.
@@ -122,7 +130,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Constraints:** Storage, cash flow, supplier minimums, spoilage, delivery capacity, privacy, competition and unsold-stock risk.
 - **Status:** O'Driscoll's supplier relationship and Drumroe trial offer footholds. Explore only where there is a real choice or consequence.
 
-### 11. Shared spaces, storage and productive infrastructure
+### 12. Shared spaces, storage and productive infrastructure
 
 - **Need:** Useful work is constrained by lack of dry, secure, accessible space, not just lack of willing people.
 - **Possible forms:** Shared workshop, reserve storeroom, community kitchen, cold storage, meeting/work space or bookable work bays.
@@ -130,7 +138,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Constraints:** Rent or ownership, planning, accessibility, utilities, insurance, cleaning, maintenance, noise, neighbours and competing uses.
 - **Status:** The Shed, rented reserve storeroom and greenhouse already establish this theme. Avoid multiplying buildings without a clear need.
 
-### 12. Mutual support and access to essentials
+### 13. Mutual support and access to essentials
 
 - **Need:** People can face temporary difficulty accessing food, transport, repairs or other essentials, while privacy and dignity matter.
 - **Possible forms:** Clear ways to request help, voluntary offers, accessible distribution and coordination that does not label recipients or require them to prove worthiness through contribution.
@@ -138,7 +146,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 - **Guardrail:** No unsolicited household monitoring, compulsory rounds, intrusive records or conditional access to essentials. Silence is not consent.
 - **Status:** Existing Drumroe delivery work touches this. Preserve the distinction between offering help and imposing it.
 
-### 13. Links between villages and wider networks
+### 14. Links between villages and wider networks
 
 - **Need:** One village cannot hold every skill, piece of equipment, design, resource or reserve it may need.
 - **Possible forms:** Shared specialist knowledge, mutual aid between nodes, coordinated transport or procurement, equipment lending, shared designs and practical capacity agreements.
