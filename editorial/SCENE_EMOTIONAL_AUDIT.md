@@ -732,24 +732,34 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 
 ## Chapter Twelve — “The Private Delivery Note”
 
-### 12.1 — Drumroe reviews the first trial and agrees to extend it
+### 12.1 — The review and the decision to extend the trial
 - **Label:** Sound, could deepen.
-- **Human focus:** Mary, Andrew, Niamh and Ines.
+- **Human focus:** Mary, Andrew, Niamh and Mabel.
 - **Human purpose / pressure:** They want to continue only if responsibilities, backup and privacy are clear enough to be manageable.
-- **Reader gain:** Andrew's planning is useful when grounded in local needs; Mary protects the recipients; Niamh contributes without joining the rota.
+- **Reader gain:** Andrew's planning is useful when grounded in local needs; Mary protects recipients; Niamh contributes without joining the rota.
 - **What works and must be protected:** Mabel acknowledging Andrew's useful sheet, the distinction between public rota and private delivery details, and the fact that the trial is extended rather than made permanent.
-- **What weakens it, if anything:** The chapter is mostly a summary of decisions. It is clear but has less dramatic texture than the first trial.
-- **Recommendation:** Retain as a quiet follow-through. If it needs more life, use one small human exchange, not another procedural complication.
-- **Confidence / author question:** Medium-high.
+- **What weakens it, if anything:** The review remains deliberately modest. The practical follow-through now gives the decisions a consequence rather than adding another round of procedural discussion.
+- **Recommendation:** Keep the meeting concise. Do not expand the list of unresolved questions into a second planning session.
+- **Confidence / author question:** High confidence.
 
-### 12.2 — The private note and the closing exchange
+### 12.2 — The backup delivery and private note
+- **Label:** Sound, could deepen.
+- **Human focus:** Mary and Andrew, with the unnamed volunteer carrying the practical test.
+- **Human purpose / pressure:** The group needs to know whether a backup can take over without exposing recipient details or requiring Mary to repeat private instructions.
+- **Reader gain:** The reader sees a small improvement being used: only the named delivery pair receive the folded note, while the public rota records the task and its completion.
+- **What works and must be protected:** The back-door instruction pays off a detail from the first delivery; the household's reason remains private; the backup succeeds without a new software feature. Mary's observation that she cannot always prepare the notes exposes the remaining burden.
+- **What weakens it, if anything:** The paper arrangement is still dependent on Mary. That is intentionally unresolved, not a defect to solve in this chapter.
+- **Recommendation:** Protect the restrained scale. Do not add a further shortage, dispute or household complication here.
+- **Confidence / author question:** High confidence.
+
+### 12.3 — The closing exchange and noticeboard
 - **Label:** Quiet / earns its place.
-- **Human focus:** Mary, Andrew and Ines.
-- **Human purpose / pressure:** They need to keep private recipient information out of public work records while allowing the next volunteer to deliver correctly.
-- **Reader gain:** A practical privacy boundary and a small sign that Andrew is learning to leave room for local judgement.
-- **What works and must be protected:** The software privacy requirement is explicitly future-facing, not claimed as an existing feature; Mary's handwritten note lets people ask without being labelled.
-- **What weakens it, if anything:** The closing exchange is understated and suitable. Do not add a tidy declaration that Drumroe has become a node.
-- **Recommendation:** Protect.
+- **Human focus:** Ines, Andrew and Mabel.
+- **Human purpose / pressure:** They need to decide what support from Ballywobble means without prescribing Drumroe's structure.
+- **Reader gain:** The trial has produced a concrete lesson, but the chapter ends with local autonomy and an ordinary promise of tea rather than a declaration of success.
+- **What works and must be protected:** Andrew's question about what they are offering, Ines's answer, Mabel waiting by the van, and Mary's handwritten invitation.
+- **What weakens it, if anything:** Nothing substantial. The closing exchange remains understated.
+- **Recommendation:** Protect the ending and the open status of Drumroe's trial.
 - **Confidence / author question:** High confidence.
 
 ## Epilogue — “The Report”
