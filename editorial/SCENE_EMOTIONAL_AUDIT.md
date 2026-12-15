@@ -85,9 +85,10 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** Ines wants a practical way to organise agreed work without turning ordinary favours into obligations; Sam wants to know whether a list will interfere with his family and garage commitments.
 - **Reader gain:** The work-record idea emerges from the raised beds, and the women at the next table show that useful connections can arise without formal enrolment.
 - **What works and must be protected:** “It isn't a promise that your life has to move out of the way”; the sewing machine and Bandon lift; Mabel's relief that no form is needed for the coat. Hob is correctly not entered as a volunteer merely because he repaired a toaster.
-- **What weakens it, if anything:** The paragraph introducing all five INTEGRAL systems is a large explanatory step immediately after a warm, intimate scene. The following qualification that Ballywobble has only a bucket and notebook helps, but the passage still briefly shifts from fiction into framework briefing.
-- **Recommendation:** Keep the scene and its purpose. Discuss whether the five-system explanation can be made less like a summary, without losing the important fact that the framework already exists and the village is learning from it.
-- **Confidence / author question:** Medium-high. The factual distinction is important; the delivery is the question.
+- **What weakens it, if anything:** The framework reference can briefly interrupt the warm, intimate scene if it reads like a technical briefing.
+- **Revision:** The explanation has been reduced to a short account of what the five connected systems link together. Ines's interest in the developing software now gives the reader a quiet forward glance, while Ballywobble's bucket, notebook and agreed tasks remain clearly pre-pilot foundations.
+- **Recommendation:** Protect the scene and keep the framework reference brief. Do not introduce the working MVS or pilot mechanics this early; they belong to the later transition in the story.
+- **Confidence / author question:** High confidence.
 
 ## Interlude 01 — Ballywobble Noticeboard
 

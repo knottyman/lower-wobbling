@@ -1,5 +1,7 @@
 # Unreleased
 
+- Tightened Chapter One's INTEGRAL introduction: retained the five-system architecture and the fact that its supporting software is still being developed at this early point, while reducing the framework briefing and foreshadowing later real-world testing. Updated the chapter guide and emotional audit. The scene remains pre-pilot; no MVS mechanics or new events were added.
+
 - Updated the story canon for Ballywobble's progression from local proto-node foundations to an early real-world pilot of a complete, integrated five-system MVS. Established vertical slices through the greenhouse and food reserve; clarified that all five systems operate at minimum functional capability, that the software is not mature or all-singing, and that the pre-pilot work records are distinct from genuine pilot ITC. Added `editorial/BALLYWOBBLE_MVS_PILOT.md` and aligned the INTEGRAL references, transition guidance, revision plan, chapter guide, charter and agent workflow. No story prose changed.
 
 - Developed the first practical exchange between Ballywobble and Drumroe across Chapters Ten and Eleven. Four crates are lent for one Saturday, limited by Ballywobble's own coming harvest; Sam's repair help is bounded by his garage commitments; Niamh shares a rough seasonal crop note without promising supply. The trial remains imperfect, Drumroe retains local control, and the ending avoids claiming a mature federation. Updated STORY.md, CHAPTER_GUIDE.md and the scene emotional audit; regenerated index.html.
