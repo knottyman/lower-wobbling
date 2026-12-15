@@ -42,6 +42,11 @@ Do not read index.html for a prose task. It is generated output.
   arrangements. STORY.md remains canon; do not silently retrofit the full
   CDS, OAD, ITC, COS or FRS onto an established story mechanism.
 - Preserve unresolved threads. Do not invent a resolution without asking.
+- Protect the reader's emotional bond with Ballywobble. The scene must work as human storytelling, not merely as a demonstration of an INTEGRAL concept.
+- Before drafting or revising, state briefly whose experience carries the scene, what they want or are under pressure from, what creates friction, and what changes emotionally or relationally. If there is no meaningful change, explain why the scene is still worth keeping.
+- Every significant technical detail must create a problem/conflict, reveal character/relationships, or produce a tangible improvement. Remove or background details that do none of these.
+- Preserve ordinary village life and allow scenes to exist for humour, companionship, family pressures, celebration, awkwardness or quiet character moments. Not every scene needs to advance the systems thread.
+- Check the sequence of surrounding scenes for repetition. Avoid turning chapters into a chain of technical demonstrations with the same problem/explanation/agreement/record pattern.
 - Change only the requested fragment. Do not rewrite neighbouring chapters
   for convenience.
 - Preserve the existing HTML structure, IDs, classes, figures, links and
@@ -51,6 +56,16 @@ Do not read index.html for a prose task. It is generated output.
 1. Briefly state your understanding of the requested change.
 2. Identify any canon or continuity risks.
 3. If an essential detail is missing, ask one focused question. Otherwise proceed.
+
+## Editorial self-review
+1. Whose emotional experience is foregrounded, and what does the reader learn or feel about them?
+2. What human want, pressure, conflict or relationship gives the scene life?
+3. Why is each technical detail necessary, and what does it do for the story?
+4. Does the scene preserve the established warmth, humour, voice and ordinary life?
+5. Does it repeat the rhythm of nearby scenes, and if so, is that repetition intentional?
+6. What has changed emotionally, practically or relationally by the end?
+
+This is a qualitative review, not a score. A quiet scene need not contain overt conflict or sentiment, but it should earn its place in the reader's experience of the village.
 
 ## After editing
 1. Summarise what changed and why.
