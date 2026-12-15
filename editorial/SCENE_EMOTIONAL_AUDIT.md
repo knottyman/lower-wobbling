@@ -243,9 +243,9 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** They need a design they can afford, repair and maintain, and a practical way to prepare the build.
 - **Reader gain:** A beautiful design loses to local suitability; the Rota shows a community organising without a manager.
 - **What works and must be protected:** Piotr's affection for the cupola, “making the greenhouse less greedy,” the tea task and the transport plan waiting for permission.
-- **What weakens it, if anything:** Mabel's name is put on tea every day for the first fortnight without anyone asking or suggesting a break. This is an important early sign of invisible recurring labour, but the story does not yet notice or correct it.
-- **Recommendation:** Keep the design and Rota material. Track Mabel's unasked-for tea work as a continuity thread; later chapters should not imply that hidden labour is only a problem when Gerard does it.
-- **Confidence / author question:** High confidence.
+- **What weakens it, if anything:** The original rota quietly assigns Mabel tea every day without asking. The revised scene now lets her notice, challenge the assumption and choose one day herself; the remaining slots stay open rather than being silently filled on her behalf.
+- **Recommendation:** Keep the correction small and matter-of-fact. It establishes an important distinction between being present and accepting a task, and gives the later reserve-maintenance discussion a consistent principle: recurring work must be visible, but nobody's availability can be presumed.
+- **Confidence / author question:** High confidence; author approved addressing the unasked-for assignment.
 
 ### 4.8 — Donal stays behind and Ines shares the forum
 - **Label:** Protect.
@@ -767,21 +767,21 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** The village is still working through a new proposal; Mabel chooses not to spend her evening answering another online accusation.
 - **Reader gain:** The project continues without a victory speech; the final emotional emphasis is on ordinary life and the ability to leave the internet alone.
 - **What works and must be protected:** O'Driscoll's continuing objections, Hob's quiet involvement, the gauge falling, and Mabel's decision to put the phone down.
-- **What weakens it, if anything:** This is a strong final scene. The separate online interlude that follows it in manifest order changes the actual last note the reader receives; see I4.
-- **Recommendation:** Protect the scene and discuss the placement of the final thread.
+- **What weakens it, if anything:** The separate online coda follows in reading order, but it does not interrupt this scene; it gives a brief, later glimpse beyond the village.
+- **Recommendation:** Protect Mabel's choice to put the phone down as the final dramatic beat. Keep the two-years-later thread as a distinct postscript.
 - **Confidence / author question:** High confidence.
 
 ## Interlude 04 — r/cork, two years later
 
 ### I4 — HealyPass changes his mind; Barry remains suspicious; Drumroe reports in
-- **Label:** Author discussion.
+- **Label:** Protect.
 - **Human focus:** HealyPass, Barry and Mary.
 - **Human purpose / pressure:** The online chorus shows that some people change their minds, some do not, and another village is doing something similar in its own way.
-- **Reader gain:** The internet thread has moved on without being definitively defeated; Drumroe's different arrangement is acknowledged.
-- **What works and must be protected:** HealyPass admitting he was wrong, Barry's persistence and Mary's practical update.
-- **What weakens it, if anything:** This is placed after the epilogue's strong final image and line. As the final item in reading order, it risks replacing Mabel putting the phone down with one more internet joke. The thread itself is good; its position is the question.
-- **Recommendation:** Discuss whether it belongs before the epilogue, as a postscript, or whether the epilogue should remain the actual final reading experience.
-- **Confidence / author question:** High confidence on the sequencing issue; author to decide.
+- **Reader gain:** The two-years-later thread shows the idea travelling through ordinary experience and word of mouth, without pretending that every sceptic has been persuaded.
+- **What works and must be protected:** HealyPass admitting he was wrong, Barry's persistence, Mary's practical update and the contrast between Ballywobble and Drumroe.
+- **What weakens it, if anything:** It changes register after the epilogue, so it needs to read as a brief postscript rather than another full ending.
+- **Recommendation:** Keep it after the epilogue as a coda. Mabel putting the phone down remains the final dramatic moment; the thread then gives the reader a small glimpse of what has travelled beyond the village.
+- **Confidence / author question:** High confidence; author approved retaining the thread where it is.
 
 ## Appendix — “A Note on the Concepts”
 
@@ -817,8 +817,8 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 4. **Technical exposition sometimes arrives after the scene has already demonstrated the idea.** Chapter One's five-system paragraph, the repeated Board explanations, and the concluding summaries in Drumroe are the clearest candidates for restraint.
 5. **The wider technology/employment thread is not yet fully integrated.** The data-centre conversation in Chapter Ten and the accounts worker's AI concern in Chapter Eleven raise important questions, but they currently sit beside the main Drumroe delivery story rather than driving it. Decide whether they are deliberate glimpses of the wider world or need a more tangible human connection.
 6. **Gerard's emotional revelation risks repetition.** His fear of being caught short is well established in Chapters Five and Six. The later conversation with Hob should show what Gerard has learned about another person's boundary, not repeat his own earlier discovery.
-7. **The final online interlude changes the book's last note.** The epilogue's Mabel putting down the phone is a strong ending. The r/cork thread after it is funny and thematically consistent, but its placement should be a conscious choice.
-8. **Mabel's invisible hospitality work is not yet reviewed.** Her name appears on tea every day in Chapter Four without anyone asking whether she wants that. The later reserve review rightly exposes Gerard's recurring hidden labour. The book should at least notice the parallel, even if Mabel is happy to make tea. Do not assume she is unhappy or force a rota scene; the question is whether her choice is visible and respected.
+7. **The final online coda extends the ending.** The epilogue's Mabel putting down the phone remains the final dramatic beat; the r/cork thread then shows, two years later, that the story has travelled beyond Ballywobble. Keep it brief and clearly postscript-like.
+8. **Recurring hospitality work must remain voluntary.** Chapter Four now shows Mabel correcting an unasked-for tea assignment, choosing one day herself and leaving the other slots open. This principle remains consistent with the later reserve review: recurring work is made visible, but nobody's availability is presumed.
 
 ## Character continuity and emotional threads
 
@@ -841,13 +841,7 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 
 These are discussion priorities, not authorised edits.
 
-## Priority 1 — Ending and final interlude
-The epilogue ends on Mabel choosing not to answer the internet. The final r/cork thread follows it in manifest order. Decide which note should be last. My recommendation is to preserve Mabel's action as the final emotional note, but the author should choose.
-
-## Priority 2 — Mabel's tea work
-Chapter Four gives Mabel a daily tea responsibility without asking her. Later the book exposes Gerard's invisible maintenance work. Decide whether the tea detail is intentionally showing an unnoticed burden, or whether Mabel has freely chosen it and the prose simply has not shown that choice. No need to manufacture a conflict.
-
-## Priority 3 — Chapter Four's information density
+## Priority 1 — Chapter Four's information density
 The gathering, Board, gauge, objection, design commons, Rota and transport plan all arrive in one chapter. The scenes are individually useful, but the cumulative load is heavy. Consider only small trims or moving explanation to the appendix; protect the character moments and the decision's practical consequences.
 
 ## Priority 4 — Repetition of the work-record explanation
@@ -870,13 +864,11 @@ The first delivery trial already shows that goodwill is not enough. Consider whe
 
 ---
 
-# Author questions
+# Remaining author questions
 
-1. Should Mabel's daily tea contribution in Chapter Four be understood as freely chosen hospitality, or should the story make her choice more visible?
-2. Should the final r/cork interlude remain after the epilogue, or should Mabel putting down the phone be the final note?
-3. Is the data-centre/AI employment thread intended as a continuing wider-world thread, or a brief contextual glimpse?
-4. Is the “Ines is eighteen” comment in Interlude 03 intentional online misinformation, given that Ines is twenty?
-5. Does the author want the current Chapter Seven Donal scene retained, or should PR #66's proposed follow-up-check moment be considered as a replacement?
+1. Is the data-centre/AI employment thread intended as a continuing wider-world thread, or a brief contextual glimpse?
+2. Is the “Ines is eighteen” comment in Interlude 03 intentional online misinformation, given that Ines is twenty?
+3. Does the author want the current Chapter Seven Donal scene retained, or should PR #66's proposed follow-up-check moment be considered as a replacement?
 
 ---
 
@@ -884,6 +876,6 @@ The first delivery trial already shows that goodwill is not enough. Consider whe
 
 **First full manuscript-wide emotional audit completed against the current `main` branch and manifest reading order.** Every narrative chapter, the prologue, five separate interludes, the epilogue and appendix have been reviewed. The Aoife thread embedded in Chapter Ten has been included in that chapter's assessment.
 
-This report is diagnostic only. No story prose, canon, chapter guide or generated website output has been changed. PR #66 remains unmerged; its proposed Donal scene has been treated as a proposal and assessed separately from current `main`.
+This audit now records the two author decisions applied in this revision: Mabel's tea assignment is corrected in Chapter Four, and the two-years-later r/cork thread is retained as a postscript after the epilogue. The Chapter Four prose has changed; the generated index has been synced with the source fragment; the pull-request workflow will rebuild and validate it from the manifest. PR #66 remains unmerged; its proposed Donal scene is still treated as a proposal, not current canon.
 
-The audit should be updated when an agreed scene revision is made, and new scenes should be added after author acceptance.
+The audit should be updated when further agreed scene revisions are made, and new scenes should be added after author acceptance.
