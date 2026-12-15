@@ -20,9 +20,11 @@ It records how we work; it does not replace the story canon.
    editorial/INTEGRAL_IDEAS_REGISTER.md. It is a backlog, not story canon or
    approval to add every idea.
 9. When the task touches INTEGRAL principles, one of the five systems,
-   community technology, resource coordination or federation, also read the
-   relevant parts of editorial/INTEGRAL_IN_STORY.md. It is a framework
-   reference, not a replacement for story canon.
+   community technology, resource coordination or federation, read
+   editorial/BALLYWOBBLE_MVS_PILOT.md and the relevant parts of
+   editorial/INTEGRAL_IN_STORY.md and editorial/INTEGRAL_TRANSITION.md.
+   The pilot note defines the approved fictional MVS and its vertical-slice
+   implementation; STORY.md remains the canon authority.
 10. When factual plausibility matters, consult the relevant file in research/.
     Treat it as an evidence guide, not as canon; check its cited sources when a
     claim is important, contested or likely to have changed.
@@ -138,9 +140,11 @@ subject they may be curious about.
   character knowledge, dialogue rhythm and humour.
 - Use editorial/INTEGRAL_IDEAS_REGISTER.md to retrieve and assess ideas without treating them as canon.
 - Use editorial/CHAPTER_DEVELOPMENT_SCAN_2026-12-15.md and editorial/WHOLE_BOOK_REVISION_PLAN.md for chapter-level development priorities; the scan is diagnostic, not canon or blanket approval to revise.
-- Use editorial/INTEGRAL_IN_STORY.md when relevant to understand the framework;
-  use STORY.md for what is already true in the novel. Do not silently make an
-  early village arrangement equivalent to a complete INTEGRAL system.
+- Use editorial/BALLYWOBBLE_MVS_PILOT.md for the approved pilot design,
+  editorial/INTEGRAL_IN_STORY.md for system functions, and STORY.md for what
+  is true in the novel. Do not mistake the pre-pilot Board, Notebook or Rota
+  for the systems themselves, and do not reduce the operating MVS to partial
+  prototypes: all five systems must work together at minimum capability.
 - Read only relevant STORY.md headings and the target fragment.
 - Read neighbouring chapters only when needed to check a hand-off or callback.
 - Read only the relevant research and companion files for the current task.
@@ -180,10 +184,10 @@ and plot decisions in STORY.md, not here.
 ## 8. Current starting point
 
 The chapter-based source, chapter guide and AI task template are in main.
-The current editorial framework reference is editorial/INTEGRAL_IN_STORY.md;
-read it when a task involves the five systems, technology or federation. It is
-based on the author's supplied plain-English guide and does not replace the
-full technical paper or the story canon. The character-voice reference is
+The current editorial framework references are editorial/BALLYWOBBLE_MVS_PILOT.md,
+editorial/INTEGRAL_IN_STORY.md and editorial/INTEGRAL_TRANSITION.md. Read them
+when a task involves the five systems, technology or federation. They do not
+replace the full technical paper or STORY.md. The character-voice reference is
 editorial/VOICE_AND_DIALOGUE_GUIDANCE.md. Existing continuity review questions
 remain review questions, not approved edits.
 
