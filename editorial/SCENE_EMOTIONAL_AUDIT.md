@@ -586,7 +586,7 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Recommendation:** Protect.
 - **Confidence / author question:** High confidence.
 
-### I5.2 — Stella's prices the evening and the group agrees how to pay
+### I5.2 — Ines's parents price the evening and the group agrees how to pay
 - **Label:** Protect.
 - **Human focus:** Ines and her parents, then the group.
 - **Human purpose / pressure:** They want to celebrate Mabel without making Stella's subsidise the occasion or creating an unlimited promise for future events.
