@@ -203,9 +203,10 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** People arrive with different levels of commitment, knowledge and suspicion; they need to understand what is actually being proposed.
 - **Reader gain:** A strong sense of a real gathering: tea, sandwiches, seed packets, people arriving late, Gerard's windows and Donal's uncertainty.
 - **What works and must be protected:** The café details, Tunde's overflow question, Gerard's reluctance, Donal being invited to sit and hear the argument, and O'Driscoll suspecting the furniture.
-- **What weakens it, if anything:** The Board and five-system background are introduced rapidly. The reader is asked to absorb several institutional distinctions before the actual argument begins.
-- **Recommendation:** Keep the gathering and character entrances; consider whether the Board introduction can be lighter and more clearly attached to the immediate proposal.
-- **Confidence / author question:** Medium-high.
+- **What weakens it, if anything:** The chapter carries substantial information, but the main risk was repeated explanation and several concepts arriving before the scene needed them.
+- **Revision:** The opening summary has been removed; the Board is introduced through Sam's practical question; the gauge's manual operation is explained once; the objection marker and Shed/Odd Jobs distinction are clearer in context. Design criteria sit alongside the cupola example, and the framework/software explanation is broken into Donal's questions.
+- **Recommendation:** Retain the full practical and conceptual content. The aim is better sequencing and less restatement, not a reduction in the chapter's underlying information.
+- **Confidence / author decision:** Author approved improving flow while preserving information.
 
 ### 4.4 — The greenhouse argument, smaller groups and the gauge
 - **Label:** Protect.
@@ -253,8 +254,9 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** Donal is curious but unsure whether he belongs; Ines wants to encourage his interest without making him feel recruited.
 - **Reader gain:** A gentle new relationship, an opening for Donal's future and an ordinary exchange about learning.
 - **What works and must be protected:** Donal stacking chairs, his practical knowledge, his criticism of the course, Ines sharing the forum page and his first real smile.
-- **What weakens it, if anything:** The explanation of the framework and node repeats earlier information. The emotional exchange is strong enough that it should carry more of the ending.
-- **Recommendation:** Protect the relationship beat; consider trimming repeated framework explanation if this scene is revised for another reason.
+- **What weakens it, if anything:** The framework explanation remains substantial, but Donal's questions now give it a natural conversational shape and distinguish the forum from the software being developed.
+- **Revision:** The explanation has been reorganised into shorter exchanges while preserving the five-system architecture, software purpose, meaning of a node and the fact that the greenhouse is not using that software.
+- **Recommendation:** Protect the relationship beat and avoid expanding this explanation further.
 - **Confidence / author question:** High confidence.
 
 ## Chapter Five — “The Work Records”
@@ -842,13 +844,10 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 These are discussion priorities, not authorised edits.
 
 ## Priority 1 — Chapter Four's information density
-The gathering, Board, gauge, objection, design commons, Rota and transport plan all arrive in one chapter. The scenes are individually useful, but the cumulative load is heavy. Consider only small trims or moving explanation to the appendix; protect the character moments and the decision's practical consequences.
+**Addressed in this revision.** The information remains: the Board and gauge, objection process, design commons, five-system architecture, Shed/Odd Jobs responsibilities, Rota, permissions and transport plan. The revision improves sequencing, removes duplicated explanation and attaches details to the moment they become useful. Review the revised chapter for readability before deciding whether any further adjustment is needed.
 
 ## Priority 4 — Repetition of the work-record explanation
 The boundary is well established by Chapter Five. Later chapters should rely on the reader remembering it. Review Chapters One, Two and Five together before trimming, so the first introduction remains clear.
-
-## Priority 5 — Donal's Chapter Seven scene and PR #66
-The current scene is quiet and functional, but has little dramatic turn. PR #66 proposes a moment in which Donal notices a follow-up check has not happened and is invited to take the first look at a sheet. Assess that proposal against the current scene and neighbouring scenes before merging. It should reveal Donal's growing confidence and trust, not merely add another procedural lesson.
 
 ## Priority 6 — Chapter Ten repetition
 The Tuesday/Wednesday decision repeats the Chapter Four gauge-and-breakout pattern. Consider retaining the people and the outcome while reducing the repeated demonstration.
@@ -857,7 +856,7 @@ The Tuesday/Wednesday decision repeats the Chapter Four gauge-and-breakout patte
 The later conversation is valuable, but Gerard's “three sheds” fear has already been established. Let the later scene focus on his understanding of Hob's boundary and the trust between them.
 
 ## Priority 8 — Technology and employment thread
-Decide how prominent the data-centre and AI employment thread should be. It raises a worthwhile question about who benefits from saved labour and who carries the costs, but should remain attached to people rather than becoming a topical essay.
+**Author decision:** The data-centre and AI employment material is a brief glimpse of wider pressures, not a continuing storyline. Keep the existing scenes restrained and do not expand them into a parallel plot or topical essay.
 
 ## Priority 9 — Drumroe's closing summary
 The first delivery trial already shows that goodwill is not enough. Consider whether the explanatory summary at the end of Chapter Eleven can be shortened, leaving the reader to draw more of the conclusion.
@@ -866,9 +865,7 @@ The first delivery trial already shows that goodwill is not enough. Consider whe
 
 # Remaining author questions
 
-1. Is the data-centre/AI employment thread intended as a continuing wider-world thread, or a brief contextual glimpse?
-2. Is the “Ines is eighteen” comment in Interlude 03 intentional online misinformation, given that Ines is twenty?
-3. Does the author want the current Chapter Seven Donal scene retained, or should PR #66's proposed follow-up-check moment be considered as a replacement?
+There are no outstanding questions from the first full emotional audit. The author has confirmed that the data-centre/AI employment material is a brief glimpse of wider pressures, that Ines is twenty (the Interlude 03 reference to eighteen was an error), and that the revised Donal scene proposed in PR #66 is accepted and merged.
 
 ---
 
@@ -876,6 +873,6 @@ The first delivery trial already shows that goodwill is not enough. Consider whe
 
 **First full manuscript-wide emotional audit completed against the current `main` branch and manifest reading order.** Every narrative chapter, the prologue, five separate interludes, the epilogue and appendix have been reviewed. The Aoife thread embedded in Chapter Ten has been included in that chapter's assessment.
 
-This audit now records the two author decisions applied in this revision: Mabel's tea assignment is corrected in Chapter Four, and the two-years-later r/cork thread is retained as a postscript after the epilogue. The Chapter Four prose has changed; the generated index has been synced with the source fragment; the pull-request workflow will rebuild and validate it from the manifest. PR #66 remains unmerged; its proposed Donal scene is still treated as a proposal, not current canon.
+This audit records the author decisions and revisions completed since the first pass: Mabel's tea assignment is voluntary; the two-years-later r/cork thread remains a postscript; PR #66's revised Donal scene is merged; the data-centre/AI employment material remains a brief glimpse of wider pressures; and the Interlude 03 age reference is corrected to twenty. Chapter Four's information-flow revision is recorded above. The generated website must be rebuilt from the manifest and checked against the source before the revision is ready for review.
 
 The audit should be updated when further agreed scene revisions are made, and new scenes should be added after author acceptance.
