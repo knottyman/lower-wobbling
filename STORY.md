@@ -173,10 +173,10 @@ When data centres or other large infrastructure appear:
 - Ask who benefits, who carries the costs, what work remains after construction, what alternatives exist, and who independently checks actual performance.
 - Do not assume a renewable-energy claim settles questions of timing, grid capacity or local impact. Do not assume water use is harmless because a national average looks small.
 - Do not imply that INTEGRAL makes resource constraints disappear. Its potential contribution is transparent information, collaborative decisions, coordinated resource planning and feedback that can trigger changes.
-- Keep the framework accurate: CDS can structure how proposals, concerns, objections and decisions are handled; OAD can make designs and performance information open to scrutiny; COS can coordinate people and resources; FRS can compare actual outcomes with what was promised. Ballywobble's current arrangements are only early, partial analogues, not a fully implemented system.
+- Keep the framework accurate: CDS can structure how proposals, concerns, objections and decisions are handled; OAD can make designs and performance information open to scrutiny; COS can coordinate people and resources; FRS can compare actual outcomes with what was promised. The village's arrangements before the pilot are early, partial analogues. During the pilot, the complete five-system MVS operates at minimum functional capability; it is not a mature or fully featured implementation.
 - AI may help analyse options or coordinate demand, but it must not silently decide whose needs take priority. Technical systems can inform choices; people affected by those choices must be able to examine and shape them.
 - Treat employment as more than a question of whether a task can be automated. Ask who owns the technology, who receives the productivity gains, whether work is transformed or removed, and whether people have a say in that transition. Show plausible changes to actual tasks rather than treating every new system as an immediate redundancy. Time saved might mean shorter hours, different responsibilities, higher output or fewer jobs; the people doing the work do not necessarily decide which.
-- Keep household security visible. Mortgage or rent, heating and ordinary bills do not fall automatically when a task becomes quicker. Ballywobble's work records can help coordinate local projects, but they are not wages and cannot replace the euro income or outside services households still need. Do not let community cooperation become a convenient answer to lost income.
+- Keep household security visible. Mortgage or rent, heating and ordinary bills do not fall automatically when a task becomes quicker. The pre-pilot work records and the pilot's ITC mechanism are not wages and cannot replace euro income or outside services households still need. ITCs are not a substitute for household income. Do not let community cooperation become a convenient answer to lost income.
 - Chapter Eleven's Drumroe accounts worker is a brief, unnamed example, not a new recurring character or a resolved employment subplot. Her concern is not that useful technology exists; it is that nobody has explained what happens to her hours, income and responsibilities when the work changes.
 
 Do not turn this into a separate data-centre thriller or a speech about the future. Keep the discussion brief, character-led and unresolved. Ines can see the potential; Sam can question who pays and who benefits; Mabel can insist on plain answers. All three must have a point. The village's response is to ask better questions and seek evidence, not to pretend that one meeting can settle a national infrastructure decision.
@@ -556,16 +556,16 @@ be reflected in the prose, not just the interludes):
   environmental cost. Distinct from the task and maintenance records. Don't
   merge them.
 - **The Integral Site** — the online forum and project space Ines uses to
-  read about INTEGRAL, discuss ideas and find shared designs. It is not the
-  node software itself. The framework's author is developing that software
-  around the five-system architecture to help communities create and maintain
-  nodes; it is not complete or in use by Ballywobble during the story.
+  read about INTEGRAL, discuss ideas and find shared designs. It is distinct
+  from the node software. In the novel's fictional future, the MVS has been
+  built and tested in simulation before being deployed to early real-world
+  pilot nodes, including Ballywobble.
 - **ITC — Integral Time Credits** — the framework's mature system for
   recognising verified operational labour and informing access through
   context-sensitive, non-transferable and decaying signals. It is not a
   currency or timebank. Permanent acquisition extinguishes the relevant
   ITCs; shared-use access is typically free, and essentials remain
-  universally accessible. The work records in Ballywobble are not ITCs.
+  universally accessible. The village's pre-pilot work records are not ITCs; the later pilot uses a genuine minimum viable ITC mechanism integrated with the other four systems.
 - **"It is a shed."** — Wolesley's finding. The story's thesis in
   four words. Do not improve it.
 
