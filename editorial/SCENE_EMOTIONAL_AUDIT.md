@@ -1,98 +1,889 @@
 # Scene emotional audit — The Greenhouse at Ballywobble
 
-## Purpose
+## Purpose and method
 
-This is the manuscript-wide record of how each scene serves the reader's relationship with Ballywobble and its people. It is an editorial diagnostic, not a demand to make every scene dramatic, sentimental or plot-heavy.
+This is the first complete qualitative pass through the manuscript in the reading order defined by `story/manifest.json`. Scene units are meaningful continuous events or distinct narrative movements, not individual paragraphs. The audit includes the prologue, all chapters, all five separate interludes, the embedded Aoife-thread reference in Chapter Ten, the epilogue and the appendix check.
 
-**Readers should care about the people and enjoy being in the village before, and independently of, understanding how the village's arrangements work.**
+The governing test is:
 
-The audit protects what already works as carefully as it identifies what needs attention. It does not authorise changes to canon or prose. Recommendations must be agreed with the author before revisions are made.
+**Readers should care about the people and enjoy being in Ballywobble before, and independently of, understanding how the village's arrangements work.**
 
-## What counts as a scene
+This is a diagnostic, not permission to rewrite. Existing canon remains unchanged. Recommendations require the author's agreement.
 
-Use a meaningful unit of dramatic or experiential action: usually a continuous event in one place and time, with a recognisable focus or turn. Do not mechanically treat every paragraph or dialogue exchange as a separate scene. Where a chapter contains distinct scenes, list them separately; where a passage is one continuous scene, keep it together.
+## Assessment labels
 
-Audit every scene in the reading order defined by `story/manifest.json`, including the prologue, interludes and epilogue. Do not skip short, quiet or transitional scenes.
-
-## How to assess a scene
-
-For each scene, record:
-
-1. **Scene/location:** chapter or interlude, plus a short identifying description.
-2. **Human focus:** whose experience or presence anchors it?
-3. **Human purpose:** what does someone want, need, enjoy, fear, resent, avoid or have to attend to? For a social or atmospheric scene, what makes spending time there worthwhile?
-4. **Reader gain:** what does the reader feel, learn about a person or relationship, enjoy, anticipate or understand about village life?
-5. **What works:** specific character moments, humour, atmosphere, tension, tenderness, texture, imagery or narrative movement worth protecting.
-6. **What weakens it, if anything:** over-explanation, thin motivation, repetitive structure, disconnection, implausible behaviour, rushed emotion, or technical detail that overwhelms the people.
-7. **Recommendation:** protect as written; leave quiet but retain; light line edit; developmental revision; clarify continuity; or discuss with author.
-8. **Confidence/open question:** distinguish a clear editorial observation from an interpretation that needs the author's judgement.
-
-A scene does not need overt conflict or a change in a character's feelings. It may earn its place through humour, companionship, ordinary work, social pleasure, a vivid sense of place, anticipation, a pause after difficulty, or simply the pleasure of being with familiar people. Do not manufacture a problem or emotional breakthrough to satisfy a checklist.
-
-## Qualitative assessment labels
-
-Use these labels as concise navigation aids, not scores or grades:
-
-- **Protect:** already creates a strong reader experience; avoid unnecessary revision.
-- **Quiet / earns its place:** deliberately low-key, social, atmospheric or transitional, and valuable for that reason.
-- **Sound, could deepen:** its purpose is clear, but a small opportunity exists to strengthen character, texture or reader interest.
+- **Protect:** strong reader experience; avoid unnecessary revision.
+- **Quiet / earns its place:** deliberately low-key, social, atmospheric or transitional.
+- **Sound, could deepen:** purpose is clear; a limited opportunity exists to strengthen character, texture or interest.
 - **Over-explained:** information or system mechanics crowd out the human experience.
-- **Disconnected / unclear:** its purpose, focus or connection to surrounding scenes is hard to feel.
-- **Author discussion:** interpretation, canon or a major story choice needs the author's decision before any edit.
+- **Disconnected / unclear:** focus or connection is hard to feel.
+- **Author discussion:** a significant interpretation or story choice needs the author's judgement.
 
-Do not rank scenes numerically. A book needs variation; not every scene should be equally intense or emotionally explicit.
-
-## Whole-book rhythm review
-
-After the scene-by-scene pass, review the manuscript as a sequence:
-
-- Are readers given reasons to enjoy the village outside the INTEGRAL project?
-- Do recurring characters have lives, pressures, interests and relationships beyond their function in the system?
-- Are family commitments, livelihoods, money, weather, food, humour, social occasions and ordinary frustrations present in believable proportion?
-- Does the book vary its scene shapes, pace and emotional register?
-- Are there runs of scenes that repeat problem → explanation → agreement → record update?
-- Do technical scenes arise from human or practical needs, and do they reveal people or lead to a tangible consequence?
-- Are quiet scenes allowed to remain quiet?
-- Do chapter openings, endings and transitions make the reader want to spend more time in Ballywobble?
-- Does the emotional thread accumulate across the book without forcing every scene to carry the whole burden?
-
-## Required output of the manuscript audit
-
-The first full audit should produce:
-
-1. A complete inventory of scenes in reading order, with no silent omissions.
-2. A concise assessment for every scene using the fields above.
-3. A list of scenes to protect from unnecessary editing.
-4. A prioritised list of scenes worth discussing or revising, with reasons and proposed direction—not replacement prose.
-5. A whole-book rhythm assessment identifying patterns and gaps.
-6. A short list of author questions where canon, intention or emotional emphasis is uncertain.
-
-The audit is a report, not a rewrite. Do not change story prose, canon, chapter summaries or generated website output as part of the diagnostic pass.
-
-## Keeping the audit current
-
-- When a new scene is added, add it to this audit after the author accepts the scene.
-- When a scene is materially revised, update its assessment and note what changed.
-- If a scene is removed or combined, preserve a brief note so the inventory remains traceable.
-- Every substantive story PR must identify the scene entries it affects and state whether the manuscript-level rhythm needs another look.
-- Agents must read the relevant scene entries before editing and must not treat a recommendation as author approval.
-- A PR self-review is not a substitute for the full manuscript audit; the audit is not a substitute for reading the current scene and its neighbours.
-
-## Scene entry template
-
-Use this structure for each scene:
-
-### [Chapter / scene identifier] — [short description]
-
-- **Label:** [Protect / Quiet / earns its place / Sound, could deepen / Over-explained / Disconnected / unclear / Author discussion]
-- **Human focus:**
-- **Human purpose / pressure:**
-- **Reader gain:**
-- **What works and must be protected:**
-- **What weakens it, if anything:**
-- **Recommendation:**
-- **Confidence / author question:**
+No numerical scores are used. Quiet scenes are not treated as defects.
 
 ---
 
-**Audit status:** Framework established. The complete manuscript inventory and scene assessments have not yet been carried out. Do not describe the book as fully audited until every scene in manifest order has an entry and the whole-book rhythm review is complete.
+# Scene inventory and assessments
+
+## Prologue — “Trending”
+
+### P0 — The viral accusation and Wolesley's arrival
+- **Label:** Protect.
+- **Human focus:** Wolesley, with Ballywobble seen from the outside.
+- **Human purpose / pressure:** Wolesley wants to identify the person responsible for an organisation he cannot classify; the village is being misrepresented before readers have met it.
+- **Reader gain:** A brisk comic hook, a reason for the bank visit, and a useful contrast between online certainty and the ordinary cooperative account.
+- **What works and must be protected:** The shiny-tie presenter, the lettuce absurdity, the two mutually contradictory commenters, and Wolesley's sincere belief that there must be a Person Who Decides. His final unease about an ordinary account is an effective hook.
+- **What weakens it, if anything:** The prologue is intentionally outside-facing and satirical. It must be followed quickly by the sensory, human village of Chapter One; it should not become the book's dominant register.
+- **Recommendation:** Protect. Keep the transition into Mabel's everyday world.
+- **Confidence / author question:** High confidence.
+
+## Chapter One — “The Lettuce”
+
+### 1.1 — Mabel, the expensive lettuce and Stella's
+- **Label:** Protect.
+- **Human focus:** Mabel and Ines.
+- **Human purpose / pressure:** Mabel wants food that tastes good and makes sense; Ines wants to understand why Mabel's complaints matter to her.
+- **Reader gain:** An immediate relationship, a vivid village and a practical grievance that is larger than one vegetable.
+- **What works and must be protected:** Mabel's dry exchanges with McKenna; the café's warmth and history; the detail that Mabel's visits to Ines have become a standing arrangement; Ines's curiosity and fallibility.
+- **What weakens it, if anything:** The village description is generous, but it earns its space by giving readers somewhere to want to return to.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 1.2 — The bucket, the slugs and the failed first crop
+- **Label:** Protect.
+- **Human focus:** Mabel and Ines.
+- **Human purpose / pressure:** They want to grow something better, then have to absorb a small, irritating failure.
+- **Reader gain:** The first shared experiment, a little comedy and a believable reason to try again.
+- **What works and must be protected:** Ines records what happened; Mabel would rather have had the lettuce. Their different reactions are affectionate without being sentimental.
+- **What weakens it, if anything:** Nothing substantial. The small scale is the point.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 1.3 — Mabel recruits Sam and the timber changes hands
+- **Label:** Protect.
+- **Human focus:** Mabel and Sam.
+- **Human purpose / pressure:** Mabel needs materials; Sam is clearing family clutter and has not volunteered for a new project.
+- **Reader gain:** Sam's garage and inherited outbuildings are grounded in his life; the village project grows through a slightly lopsided exchange rather than a recruitment speech.
+- **What works and must be protected:** Mabel's cheerful commandeering of the timber, Sam's reluctance, the trampoline detail and his dry humour.
+- **What weakens it, if anything:** The brief family context is useful and should not be expanded into an unnecessary family subplot.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 1.4 — Hob repairs the toaster; tea and memories of Christy's shed
+- **Label:** Protect.
+- **Human focus:** Hob, Mabel, Ines and Sam.
+- **Human purpose / pressure:** Hob arrives for a private repair and finds himself drawn into the work and conversation; the group is trying to understand what they miss about village life.
+- **Reader gain:** The emotional seed of the book: remembered practical kindness, skill passed between people and the pleasure of an ordinary afternoon together.
+- **What works and must be protected:** Hob's memory of Christy, Mabel's sewing example, the pause after Hob remembers, and Ines's “It felt like a village.” This is one of the strongest statements of the book's purpose because it is earned through memory and companionship.
+- **What weakens it, if anything:** Mabel's line about how things used to be risks sounding like a general verdict if overemphasised. Its force currently comes from the specific memories around it.
+- **Recommendation:** Protect closely.
+- **Confidence / author question:** High confidence.
+
+### 1.5 — The first work grid and the later conversation at Stella's
+- **Label:** Sound, could deepen.
+- **Human focus:** Ines, Mabel and Sam, with two other women joining the conversation.
+- **Human purpose / pressure:** Ines wants a practical way to organise agreed work without turning ordinary favours into obligations; Sam wants to know whether a list will interfere with his family and garage commitments.
+- **Reader gain:** The work-record idea emerges from the raised beds, and the women at the next table show that useful connections can arise without formal enrolment.
+- **What works and must be protected:** “It isn't a promise that your life has to move out of the way”; the sewing machine and Bandon lift; Mabel's relief that no form is needed for the coat. Hob is correctly not entered as a volunteer merely because he repaired a toaster.
+- **What weakens it, if anything:** The paragraph introducing all five INTEGRAL systems is a large explanatory step immediately after a warm, intimate scene. The following qualification that Ballywobble has only a bucket and notebook helps, but the passage still briefly shifts from fiction into framework briefing.
+- **Recommendation:** Keep the scene and its purpose. Discuss whether the five-system explanation can be made less like a summary, without losing the important fact that the framework already exists and the village is learning from it.
+- **Confidence / author question:** Medium-high. The factual distinction is important; the delivery is the question.
+
+## Interlude 01 — Ballywobble Noticeboard
+
+### I1 — The toaster, the commune question and Barry's suspicion
+- **Label:** Protect.
+- **Human focus:** The village's online/local chorus, with Mabel as the corrective voice.
+- **Human purpose / pressure:** Residents are trying to interpret unfamiliar activity and new faces through partial information.
+- **Reader gain:** A quick change of register, humour and an early glimpse of suspicion that is not confined to one villain.
+- **What works and must be protected:** “It's a toaster, Barry”; Mabel's specific correction that Piotr fixed his lawnmower and Tunde is a nurse.
+- **What weakens it, if anything:** Keep the prejudice brief and recognisable rather than escalating it for shock.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+## Chapter Two — “The Money”
+
+### 2.1 — Mrs Kavanagh watches the yard and decides to go down
+- **Label:** Protect.
+- **Human focus:** Mrs Kavanagh.
+- **Human purpose / pressure:** She is looking for a reason to re-enter the bustle and usefulness that disappeared when the video shop closed.
+- **Reader gain:** A new character with a private emotional need, not simply an accountant arriving to explain money.
+- **What works and must be protected:** The chair moved to see the gate, her history of keeping the video shop's books, the packet of biscuits and the fact that she has been watching because she misses people.
+- **What weakens it, if anything:** Nothing significant. This is a key emotional foundation for her later contribution.
+- **Recommendation:** Protect closely.
+- **Confidence / author question:** High confidence.
+
+### 2.2 — Mrs Kavanagh joins the yard and questions the Notebook
+- **Label:** Quiet / earns its place.
+- **Human focus:** Mrs Kavanagh, Ines and the group.
+- **Human purpose / pressure:** Mrs Kavanagh wants to understand what the group is doing and whether the information is reliable.
+- **Reader gain:** Her expertise appears naturally through a practical question; she begins to belong.
+- **What works and must be protected:** The biscuits, the clean bucket, the screws from 2009 and the line “A notebook can only tell you what's in it.”
+- **What weakens it, if anything:** The scene should remain about her joining the group, not become another extended explanation of the Notebook.
+- **Recommendation:** Protect its quietness.
+- **Confidence / author question:** High confidence.
+
+### 2.3 — The pub pump repair creates a money question
+- **Label:** Sound, could deepen.
+- **Human focus:** Sam, Hob and the publican, with Mrs Kavanagh helping the group understand the consequences.
+- **Human purpose / pressure:** The publican wants a working cooling system and insists that the time spent repairing it should be paid for; Sam is uncomfortable accepting payment.
+- **Reader gain:** A practical success creates a real organisational problem: who receives the money, pays costs and accounts for the work?
+- **What works and must be protected:** Hob correctly diagnoses the pump; the publican refuses to let the work go unpaid; Sam's discomfort; Mrs Kavanagh separates the supplier's bill from the repair payment.
+- **What weakens it, if anything:** The explanation of accounts and work records is lengthy and partly repeated in the following scene. The human disagreement is stronger than the bookkeeping exposition.
+- **Recommendation:** Preserve the problem and character positions; consider reducing duplicated explanation across 2.3 and 2.4.
+- **Confidence / author question:** High confidence.
+
+### 2.4 — The envelope diagram and the decision to register Odd Jobs
+- **Label:** Over-explained.
+- **Human focus:** Mrs Kavanagh, Mabel, Ines, Sam and Hob.
+- **Human purpose / pressure:** They need a legitimate way to receive and spend the repair income without confusing paid work with shared activity.
+- **Reader gain:** The Shed/Odd Jobs distinction becomes concrete; the name “Ballywobble Odd Jobs” is a good collective character moment.
+- **What works and must be protected:** Mrs Kavanagh's two boxes; Mabel's “we're a group of people who need a greenhouse and have a hundred and forty euro”; the post-office joke; the kitchen clock and cold tea.
+- **What weakens it, if anything:** The chapter explains the same boundary several times in close succession. The registration scene is enjoyable, but the exposition around it can feel like a second lesson.
+- **Recommendation:** Retain the registration and naming scene; discuss a modest trim of repeated explanation rather than removing the practical detail.
+- **Confidence / author question:** High confidence.
+
+### 2.5 — The first payment, the unaffordable glass and Mrs Kavanagh's new Thursday routine
+- **Label:** Protect.
+- **Human focus:** Sam and Mrs Kavanagh.
+- **Human purpose / pressure:** Sam recognises that the repair was fair paid work; the group still cannot afford the glass; Mrs Kavanagh discovers a new place in her week.
+- **Reader gain:** A small, credible financial step and a quiet character payoff.
+- **What works and must be protected:** The money is earned through real work, the glass has to wait, the tea argument and Mrs Kavanagh's husband asking whether she will be long. The final observation that she has found something to do on Thursdays is emotionally effective.
+- **What weakens it, if anything:** The last line is a little interpretive, but it earns the emphasis.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+## Chapter Three — “People Who Weren't Convinced”
+
+### 3.1 — McKenna fears the free lettuce, then needs Sam's help
+- **Label:** Protect.
+- **Human focus:** Mr McKenna and his wife, with Sam and the Shed as the source of change.
+- **Human purpose / pressure:** McKenna wants to protect a shop that has barely survived; when his chiller fails, he needs help but does not want charity.
+- **Reader gain:** A fair account of how a small cooperative activity can threaten a local livelihood and then become useful to the same business.
+- **What works and must be protected:** McKenna's history, the wife's practical suggestion, his prepared refusal speech, the invoice and his awkward “Thank you” envelope. He is not made foolish for worrying.
+- **What weakens it, if anything:** The explanation of why an invoice is easier for him to accept than a favour is strong; avoid adding another explanation after it.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 3.2 — O'Driscoll sees the tool library as a threat
+- **Label:** Protect.
+- **Human focus:** O'Driscoll and Sam.
+- **Human purpose / pressure:** O'Driscoll wants his business and his father's legacy to survive; Sam sees the usefulness of sharing but cannot honestly promise that it will not affect sales.
+- **Reader gain:** The central economic tension is made personal and credible. O'Driscoll's fear is not dismissed.
+- **What works and must be protected:** The falling ladder sales, the father's shop, the mortgage, Sam's awkward silence and Sarah's question about whether O'Driscoll has a point.
+- **What weakens it, if anything:** The scene ends on a strong unresolved note. Do not rush to reconcile them.
+- **Recommendation:** Protect closely.
+- **Confidence / author question:** High confidence.
+
+## Chapter Four — “The Greenhouse”
+
+### 4.1 — Frost kills Mabel's winter lettuce; the gathering is proposed
+- **Label:** Protect.
+- **Human focus:** Mabel and Ines.
+- **Human purpose / pressure:** A failed attempt to protect winter crops creates a practical need for a larger growing space; Mabel resists another meeting.
+- **Reader gain:** The greenhouse grows from a real disappointment, and the cardigan joke preserves Mabel's voice.
+- **What works and must be protected:** Mabel's ruined lettuce, Ines asking what would protect it better, the “meeting in a cardigan” line and McKenna pinning the notice.
+- **What weakens it, if anything:** The opening chapter summary and the following detailed scene repeat some setup; check that the transition does not feel like a restart.
+- **Recommendation:** Protect the scene; consider whether the opening summary is needed in its current length.
+- **Confidence / author question:** High confidence.
+
+### 4.2 — Mabel and Ines negotiate with O'Leary
+- **Label:** Protect.
+- **Human focus:** Mabel, Ines and O'Leary.
+- **Human purpose / pressure:** The group needs land, but O'Leary wants rent, responsibility, access and safeguards rather than vague promises.
+- **Reader gain:** The project is grounded in ownership and practical constraints; O'Leary is allowed to be cautious without being villainous.
+- **What works and must be protected:** “I'm not giving it away”; the written questions; the explicit statement that a letter is not permission to start.
+- **What weakens it, if anything:** Nothing substantial.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 4.3 — The gathering at Stella's and the arrival of the participants
+- **Label:** Sound, could deepen.
+- **Human focus:** The group, especially Mabel, Ines, Sam, Mrs Kavanagh, Piotr, Tunde, Gerard, Donal and O'Driscoll.
+- **Human purpose / pressure:** People arrive with different levels of commitment, knowledge and suspicion; they need to understand what is actually being proposed.
+- **Reader gain:** A strong sense of a real gathering: tea, sandwiches, seed packets, people arriving late, Gerard's windows and Donal's uncertainty.
+- **What works and must be protected:** The café details, Tunde's overflow question, Gerard's reluctance, Donal being invited to sit and hear the argument, and O'Driscoll suspecting the furniture.
+- **What weakens it, if anything:** The Board and five-system background are introduced rapidly. The reader is asked to absorb several institutional distinctions before the actual argument begins.
+- **Recommendation:** Keep the gathering and character entrances; consider whether the Board introduction can be lighter and more clearly attached to the immediate proposal.
+- **Confidence / author question:** Medium-high.
+
+### 4.4 — The greenhouse argument, smaller groups and the gauge
+- **Label:** Protect.
+- **Human focus:** Mabel, Sam, Piotr, O'Driscoll and the group.
+- **Human purpose / pressure:** They disagree about siting, water, glass, cost and risk; the discussion is going in circles.
+- **Reader gain:** A memorable conflict in which the tool helps people notice a stuck discussion but cannot solve the practical problem.
+- **What works and must be protected:** The ladder joke, the gauge being manually controlled, Mabel breaking the room into smaller groups, O'Driscoll being invited to criticise without being forced to work, and the red-pen exchange.
+- **What weakens it, if anything:** The scene is long, but the length is supported by a real change in the room and several character-specific moments.
+- **Recommendation:** Protect the conflict and its outcome. Do not add a technical explanation of CDS.
+- **Confidence / author question:** High confidence.
+
+### 4.5 — Mrs Kavanagh's objection and the revised proposal
+- **Label:** Sound, could deepen.
+- **Human focus:** Mrs Kavanagh, Ines and O'Driscoll.
+- **Human purpose / pressure:** Mrs Kavanagh wants to prevent the co-op committing to a lease or spending before the terms and risks are known; O'Driscoll is trying to understand how an objection works.
+- **Reader gain:** A tangible example of a concern changing the scope of a decision, and a moment where O'Driscoll sees that the room will listen.
+- **What works and must be protected:** Mrs Kavanagh's objection, the amendment to investigate only, the ownership distinction and O'Driscoll's question.
+- **What weakens it, if anything:** Ines's explanation risks sounding like a simplified lesson in decision-making. It works because O'Driscoll asks, but it should not be expanded.
+- **Recommendation:** Keep concise; protect the practical amendment over the explanation.
+- **Confidence / author question:** High confidence.
+
+### 4.6 — Wolesley hears how the shared designs were found
+- **Label:** Quiet / earns its place.
+- **Human focus:** Sam and Wolesley.
+- **Human purpose / pressure:** Wolesley wants to know where the plans came from; Sam tries to explain an online exchange he does not fully understand.
+- **Reader gain:** The design commons is made human and reciprocal rather than presented as a central authority.
+- **What works and must be protected:** Sam's plain-language explanation and “It's just not one you can see from the road.”
+- **What weakens it, if anything:** It is another short explanatory beat in an already information-heavy chapter. Its simplicity is its strength.
+- **Recommendation:** Retain, but do not add more detail.
+- **Confidence / author question:** High confidence.
+
+### 4.7 — The cupola is rejected; the Rota and glass transport take shape
+- **Label:** Sound, could deepen.
+- **Human focus:** The group, particularly Piotr, Sam, Mabel and Gerard.
+- **Human purpose / pressure:** They need a design they can afford, repair and maintain, and a practical way to prepare the build.
+- **Reader gain:** A beautiful design loses to local suitability; the Rota shows a community organising without a manager.
+- **What works and must be protected:** Piotr's affection for the cupola, “making the greenhouse less greedy,” the tea task and the transport plan waiting for permission.
+- **What weakens it, if anything:** Mabel's name is put on tea every day for the first fortnight without anyone asking or suggesting a break. This is an important early sign of invisible recurring labour, but the story does not yet notice or correct it.
+- **Recommendation:** Keep the design and Rota material. Track Mabel's unasked-for tea work as a continuity thread; later chapters should not imply that hidden labour is only a problem when Gerard does it.
+- **Confidence / author question:** High confidence.
+
+### 4.8 — Donal stays behind and Ines shares the forum
+- **Label:** Protect.
+- **Human focus:** Donal and Ines.
+- **Human purpose / pressure:** Donal is curious but unsure whether he belongs; Ines wants to encourage his interest without making him feel recruited.
+- **Reader gain:** A gentle new relationship, an opening for Donal's future and an ordinary exchange about learning.
+- **What works and must be protected:** Donal stacking chairs, his practical knowledge, his criticism of the course, Ines sharing the forum page and his first real smile.
+- **What weakens it, if anything:** The explanation of the framework and node repeats earlier information. The emotional exchange is strong enough that it should carry more of the ending.
+- **Recommendation:** Protect the relationship beat; consider trimming repeated framework explanation if this scene is revised for another reason.
+- **Confidence / author question:** High confidence.
+
+## Chapter Five — “The Work Records”
+
+### 5.1 — Wolesley examines the work folder and ownership note
+- **Label:** Over-explained.
+- **Human focus:** Wolesley, Ines and Mrs Kavanagh.
+- **Human purpose / pressure:** Wolesley needs to establish what is recorded, who is responsible and whether the cooperative's arrangements are accountable.
+- **Reader gain:** The practical records and ownership boundary become visible; Wolesley's notebook remains a useful comic device.
+- **What works and must be protected:** The unnamed task, the refusal to list people merely because they might be useful, the ownership page and Wolesley's two uncrossed notes.
+- **What weakens it, if anything:** The scene is largely a question-and-answer tour of the records. It repeats several distinctions already established in Chapters One and Two.
+- **Recommendation:** Retain the audit encounter, but discuss reducing repeated explanation and allowing a practical incident or disagreement to carry more of the information.
+- **Confidence / author question:** High confidence.
+
+### 5.2 — Hob declines a standing list
+- **Label:** Protect.
+- **Human focus:** Hob and Ines.
+- **Human purpose / pressure:** Hob wants to keep helping without becoming someone others can assume is always available.
+- **Reader gain:** A clear boundary, and a small but important demonstration that voluntary participation means the freedom to decline.
+- **What works and must be protected:** “People see a name and assume you've time”; Ines leaves the space blank.
+- **What weakens it, if anything:** Nothing. Its brevity is valuable.
+- **Recommendation:** Protect closely.
+- **Confidence / author question:** High confidence.
+
+### 5.3 — The ordinary ways people hear about work
+- **Label:** Quiet / earns its place.
+- **Human focus:** The wider village.
+- **Human purpose / pressure:** People discover needs and skills through ordinary contact rather than a formal recruitment process.
+- **Reader gain:** The group is shown as a social network, not a database.
+- **What works and must be protected:** The insistence that the records do not try to record village life.
+- **What weakens it, if anything:** This is summary rather than a fully dramatised scene. It is acceptable as a brief bridge, but should not become a recurring explanatory device.
+- **Recommendation:** Retain briefly.
+- **Confidence / author question:** High confidence.
+
+### 5.4 — O'Leary asks for a private repair
+- **Label:** Sound, could deepen.
+- **Human focus:** O'Leary and Mabel.
+- **Human purpose / pressure:** O'Leary needs help with a blocked gutter but wants a clear price and control over whether the work proceeds.
+- **Reader gain:** A private paid service is distinguished from shared work through a practical request.
+- **What works and must be protected:** Mabel asks whether he actually wants them to do it; no work begins before he agrees to the price.
+- **What weakens it, if anything:** It is a short setup for the following scene, not a major emotional beat.
+- **Recommendation:** Retain as a clean transition.
+- **Confidence / author question:** High confidence.
+
+### 5.5 — The paid repair, the euro boundary and Gerard's challenge
+- **Label:** Sound, could deepen.
+- **Human focus:** Mrs Kavanagh, Ines, Mabel and Gerard.
+- **Human purpose / pressure:** They need to price and deliver O'Leary's private repair without misrepresenting it as a shared contribution; Gerard questions what the arrangement means.
+- **Reader gain:** The euro boundary is tested rather than merely stated; Gerard's question leads into his own relationship with stored materials.
+- **What works and must be protected:** The agreed scope and price, the payment into the co-op account after direct costs, and the explicit distinction that O'Leary is renting the field rather than donating it.
+- **What weakens it, if anything:** The distinction is explained several times, and the scene carries a heavy load of accounting exposition.
+- **Recommendation:** Keep the economic arrangement intact; consider whether one explanation can do the work of several.
+- **Confidence / author question:** High confidence.
+
+### 5.6 — The trailer commitment, Sam's garage and Gerard's stores
+- **Label:** Protect.
+- **Human focus:** Gerard and Sam, with Ines and Mrs Kavanagh.
+- **Human purpose / pressure:** Gerard is wary of having his name recorded; Sam cannot leave customer work at the garage whenever a collection is convenient; Gerard begins to consider sharing resources.
+- **Reader gain:** The records are tested against real commitments, and Gerard's gradual change becomes visible.
+- **What works and must be protected:** “It's just the one job you agreed to”; the Friday rescheduling; Sam's livelihood taking priority; Gerard's three sheds and the line “We can't use what we don't know is there.”
+- **What weakens it, if anything:** This is a dense scene, but the different pressures are genuinely interacting rather than simply being explained.
+- **Recommendation:** Protect the capacity decision and Gerard's hesitant offer.
+- **Confidence / author question:** High confidence.
+
+### 5.7 — Gerard notices Hob's blank task and begins bringing materials
+- **Label:** Protect.
+- **Human focus:** Gerard and Mabel.
+- **Human purpose / pressure:** Gerard recognises his own fear of being caught short in Hob's reluctance to be listed.
+- **Reader gain:** A quiet change in Gerard's understanding; his first contributions are practical and bounded.
+- **What works and must be protected:** “This isn't that”; Gerard bringing materials while claiming he is only clearing a shed.
+- **What weakens it, if anything:** This is the first clear step in Gerard's arc. Later scenes should build on it rather than repeat the same revelation.
+- **Recommendation:** Protect and use as the baseline for later Gerard scenes.
+- **Confidence / author question:** High confidence.
+
+### 5.8 — Growers review the beds and Wolesley sees feedback in practice
+- **Label:** Protect.
+- **Human focus:** The growers, Mabel and Wolesley.
+- **Human purpose / pressure:** The growers want to correct a dry row, a sticking vent and surplus rosemary; Wolesley wants to know what makes the arrangements a system.
+- **Reader gain:** A small feedback loop has a tangible result, without anyone needing to be monitored or counted.
+- **What works and must be protected:** Voluntary reports, the two-week check, the rosemary basket and Mabel's “Nothing's allowed to stay broken because nobody noticed.”
+- **What weakens it, if anything:** The Wolesley framing is a little explanatory, but the practical sequence earns it.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+## Interlude 02 — r/cork: “Who owns the greenhouse?”
+
+### I2 — The ownership question and the online pile-on
+- **Label:** Protect.
+- **Human focus:** The online chorus.
+- **Human purpose / pressure:** Commenters are trying to understand ownership and accountability through incomplete claims.
+- **Reader gain:** A fair question emerges from a suspicious thread and produces a concrete consequence: the ownership note.
+- **What works and must be protected:** Ciotog_'s question about who decides to sell the greenhouse and who is liable if it falls down; the deleted comment and moderator intervention.
+- **What weakens it, if anything:** Do not make every sceptic foolish. The ownership question is valid.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+## Chapter Six — “A Year in the Making”
+
+### 6.1 — Winter work, paid jobs, lease and greenhouse construction
+- **Label:** Sound, could deepen.
+- **Human focus:** The group, especially Sam, Hob, Piotr and Mrs Kavanagh.
+- **Human purpose / pressure:** The project has to turn an agreement into a real build while respecting land permission, insurance, money and people's available skills.
+- **Reader gain:** The greenhouse is earned through paid work, permissions and practical coordination; Sam's garage remains his main livelihood.
+- **What works and must be protected:** The explicit euro funding, the lease, O'Driscoll's supply role and the Friday glass collection after Sam finishes at the garage.
+- **What weakens it, if anything:** Much of this is compressed summary. The reader is told that people learned skills and that work was coordinated, but has limited time inside the actual build.
+- **Recommendation:** Keep the efficient transition unless the build feels emotionally absent elsewhere. If expanded, use one human complication, not a construction manual.
+- **Confidence / author question:** Medium-high.
+
+### 6.2 — The first harvest
+- **Label:** Protect.
+- **Human focus:** The villagers, Mabel, Ines and McKenna.
+- **Human purpose / pressure:** The group wants to see whether the work has produced something real; McKenna is testing whether he can buy the surplus without compromising his position.
+- **Reader gain:** A warm payoff and the pleasure of seeing the greenhouse used.
+- **What works and must be protected:** Children running between beds, baskets and wheelbarrows, Mabel pretending not to be pleased, McKenna paying for produce, and Mabel interrupting Ines's speech with the lettuces.
+- **What weakens it, if anything:** Nothing significant.
+- **Recommendation:** Protect closely.
+- **Confidence / author question:** High confidence.
+
+### 6.3 — The watering comparison
+- **Label:** Quiet / earns its place.
+- **Human focus:** Mabel, Ines and Hob by implication.
+- **Human purpose / pressure:** They want to understand whether a small practical change has made work easier.
+- **Reader gain:** A concrete efficiency improvement, and Mabel's suspicion that the number might be a price.
+- **What works and must be protected:** The nine-to-four-minute comparison is explicitly a production measure, not a price for food; the scene is short and lightly funny.
+- **What weakens it, if anything:** It is a small beat. Do not enlarge it into a lesson about productivity.
+- **Recommendation:** Protect its brevity.
+- **Confidence / author question:** High confidence.
+
+### 6.4 — The Atlantic storm and the damaged greenhouse
+- **Label:** Protect.
+- **Human focus:** Sam, Piotr, Hob, Mabel and Ines.
+- **Human purpose / pressure:** They are trying to protect the greenhouse and salvage what they can during a real emergency.
+- **Reader gain:** The first major setback; the earlier arguments about the site and glass become emotionally consequential.
+- **What works and must be protected:** The changing weather, Sam's silence about the river, Piotr's work, Hob arriving without being asked, Mabel bringing tea, and the line that the village is short of confidence rather than greens.
+- **What weakens it, if anything:** The storm sequence is intense but not gratuitous. Keep the aftermath and relationships in view.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 6.5 — The emergency gathering and Gerard's reserve argument
+- **Label:** Protect.
+- **Human focus:** Gerard and Mabel, with the wider group.
+- **Human purpose / pressure:** The storm exposes a weakness in the village's preparation; Gerard wants people to understand why he keeps reserves.
+- **Reader gain:** Gerard's private history becomes intelligible rather than being treated as a flaw; the group changes its plans.
+- **What works and must be protected:** The tin under the floorboard, Mabel agreeing with him, the stock count, the provisional decision and the refusal to authorise a freezer before the figures exist.
+- **What weakens it, if anything:** The discussion contains several operational decisions, but the emotional core is clear.
+- **Recommendation:** Protect closely.
+- **Confidence / author question:** High confidence.
+
+### 6.6 — The storm record and Gerard's first material contribution
+- **Label:** Protect.
+- **Human focus:** Ines, Mabel, Hob and Gerard.
+- **Human purpose / pressure:** The group needs to record what failed and what should change; Gerard has to decide whether he can part with some of his stores.
+- **Reader gain:** Feedback becomes practical memory, and Gerard takes a meaningful step without being magically transformed.
+- **What works and must be protected:** “What held and what didn't”; no names or totals; Gerard's visible difficulty giving things away; his insistence that it was his idea.
+- **What weakens it, if anything:** This is a significant Gerard beat. Later references should show development rather than restate the same emotional discovery.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 6.7 — Wolesley inspects the storm record
+- **Label:** Quiet / earns its place.
+- **Human focus:** Wolesley, Sam and Ines.
+- **Human purpose / pressure:** Wolesley wants to understand what the village learned from the damage.
+- **Reader gain:** A calm confirmation that review changes design and work; Sam is not blamed for being wrong about one part of the site.
+- **What works and must be protected:** “The floor did what we built it to do. The glass didn't”; Wolesley does not ask who was responsible for failure.
+- **What weakens it, if anything:** There are several Wolesley inspection scenes in the book. Each needs a distinct new insight; this one earns its place through the storm evidence.
+- **Recommendation:** Retain, keep concise.
+- **Confidence / author question:** High confidence.
+
+## Interlude 03 — r/cork: the storm and the work records
+
+### I3 — Who checks the sheets when Ines leaves?
+- **Label:** Protect.
+- **Human focus:** The online chorus, especially HealyPass and Ciotog_.
+- **Human purpose / pressure:** The thread moves from suspicion to a fair question about succession and continuity.
+- **Reader gain:** A real weakness is noticed from outside and becomes the reason to train Donal as a second record-keeper.
+- **What works and must be protected:** “It's grand until it isn't”; the fair criticism is not dismissed.
+- **What weakens it, if anything:** The poster says Ines is eighteen, while the story establishes her as twenty. This may be an intentional inaccurate claim by an online commenter; if so, leave it as misinformation, but be aware of the discrepancy.
+- **Recommendation:** Protect the question and its consequence.
+- **Confidence / author question:** High confidence on the function; author to confirm whether the age error is intentional.
+
+## Chapter Seven — “The Man Who Owned the Ladders”
+
+### 7.1 — Donal learns the records at the workbench
+- **Label:** Sound, could deepen.
+- **Human focus:** Donal, Ines, Mrs Kavanagh and Mabel.
+- **Human purpose / pressure:** Donal is learning a useful task while remaining quiet and unsure of his place.
+- **Reader gain:** The second record-keeper develops in the background; the scene gives a little warmth through Mabel's private observation.
+- **What works and must be protected:** Donal's care, his slow progress, Ines's enthusiasm and Mabel's restrained humour.
+- **What weakens it, if anything:** The scene is mostly summary and has little immediate turn. The pending PR #66 proposes a small moment in which Donal notices a follow-up check has not happened. That is a proposal, not current canon, and should be judged on whether it adds a genuine human beat rather than merely another record lesson.
+- **Recommendation:** Discuss the existing scene alongside PR #66 before deciding. Do not merge the PR automatically.
+- **Confidence / author question:** High confidence.
+
+### 7.2 — The ladder fails during roof work
+- **Label:** Protect.
+- **Human focus:** Piotr, Sam, Hob and the group.
+- **Human purpose / pressure:** They need to repair Sam's roof, but an unsafe borrowed ladder exposes a real risk.
+- **Reader gain:** The tool library's responsibilities become physical and consequential; the safety rules are not decorative.
+- **What works and must be protected:** The card at the pegboard, Piotr's composure, Hob's flat “You don't fix a ladder,” and Sam remembering what he promised O'Driscoll.
+- **What weakens it, if anything:** Keep the incident focused on consequence and responsibility, not spectacle.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 7.3 — Sam buys a proper ladder from O'Driscoll
+- **Label:** Protect.
+- **Human focus:** Sam and O'Driscoll.
+- **Human purpose / pressure:** Sam needs safe equipment and must honour his earlier promise; O'Driscoll needs to know whether the village will continue to value his business.
+- **Reader gain:** Their conflict becomes more complicated, not neatly resolved.
+- **What works and must be protected:** O'Driscoll's technical knowledge, the receipt, the remembered promise and Sam's refusal to guarantee future purchases he cannot promise.
+- **What weakens it, if anything:** Nothing significant. The emotional honesty is the scene's strength.
+- **Recommendation:** Protect closely.
+- **Confidence / author question:** High confidence.
+
+### 7.4 — O'Driscoll gives the old oak shelves; the group installs them
+- **Label:** Protect.
+- **Human focus:** O'Driscoll, Sam and Hob.
+- **Human purpose / pressure:** O'Driscoll wants the shelves used but does not want to be turned into a public benefactor or recorded as a contributor.
+- **Reader gain:** A small accommodation that respects his boundary and the history of his father's work.
+- **What works and must be protected:** “Don't put me in your book”; the old joinery; Hob's quiet appreciation; the simple thank-you card.
+- **What weakens it, if anything:** Nothing significant.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 7.5 — Wolesley inspects the tool library
+- **Label:** Quiet / earns its place.
+- **Human focus:** Wolesley, Sam and Hob.
+- **Human purpose / pressure:** Wolesley wants to understand ownership and responsibility where tools are shared.
+- **Reader gain:** The chapter's practical lesson is confirmed: sharing does not abolish ownership or the need for rules.
+- **What works and must be protected:** Gerard's ladder remains his; the lending cards; Hob's simple explanation.
+- **What weakens it, if anything:** This is another inspection scene, but it adds a distinct issue—ownership and safety—so it earns its place.
+- **Recommendation:** Retain, keep concise.
+- **Confidence / author question:** High confidence.
+
+## Chapter Eight — “The Supply Chain”
+
+### 8.1 — O'Driscoll becomes a regular supplier
+- **Label:** Quiet / earns its place.
+- **Human focus:** O'Driscoll and Sam.
+- **Human purpose / pressure:** O'Driscoll wants reliable business; Sam needs materials and learns that the co-op's euro purchases can support a local supplier.
+- **Reader gain:** The economic relationship changes without requiring O'Driscoll to join the Shed.
+- **What works and must be protected:** The repeated orders, the procurement-committee joke and O'Driscoll's relief that the shop still gets paid in euros.
+- **What weakens it, if anything:** The opening inventory of orders is a short montage; avoid adding more routine purchasing detail.
+- **Recommendation:** Retain.
+- **Confidence / author question:** High confidence.
+
+### 8.2 — The ownership and stock sheets, and O'Driscoll's private reaction
+- **Label:** Sound, could deepen.
+- **Human focus:** O'Driscoll.
+- **Human purpose / pressure:** He is trying to understand what the Shed is doing with the materials and shelves he has supplied.
+- **Reader gain:** The reader sees his quiet shift from threat to practical interest.
+- **What works and must be protected:** The ownership note has no mistakes; the shelves are doing the job they were made for; his wife recognises that he is pleased even when he will not say so.
+- **What weakens it, if anything:** It is mostly internal observation and summary, but the understated register suits him.
+- **Recommendation:** Keep quiet; no need to add dialogue.
+- **Confidence / author question:** High confidence.
+
+### 8.3 — Wolesley interviews O'Driscoll in the shop
+- **Label:** Protect.
+- **Human focus:** O'Driscoll and Wolesley.
+- **Human purpose / pressure:** Wolesley wants an outside view; O'Driscoll wants to describe a commercial relationship without being absorbed into the co-op.
+- **Reader gain:** A useful independent perspective: the Shed affects his business, but it is also a customer.
+- **What works and must be protected:** O'Driscoll's short answers and “I'm just a shop.”
+- **What weakens it, if anything:** Nothing significant.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 8.4 — O'Driscoll challenges the glass specification and changes the proposal
+- **Label:** Protect.
+- **Human focus:** O'Driscoll, Ines, Sam and Mabel.
+- **Human purpose / pressure:** The cheapest glass may fail; O'Driscoll wants the group to understand what it is buying, while Ines has to accept that her first calculation was incomplete.
+- **Reader gain:** O'Driscoll's expertise becomes valuable; Ines learns; the proposal changes because of evidence rather than status.
+- **What works and must be protected:** The earlier online critic was right; “per winter, not per pane”; O'Driscoll's reluctance to have his name recorded; the group does not make him a member.
+- **What weakens it, if anything:** The technical explanation is fairly dense, but it is attached to a concrete purchase and a character's livelihood.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 8.5 — O'Driscoll's business benefits
+- **Label:** Quiet / earns its place.
+- **Human focus:** O'Driscoll.
+- **Human purpose / pressure:** He has to live with a changed market and acknowledge that the arrangement has brought him custom.
+- **Reader gain:** A modest, non-triumphal outcome.
+- **What works and must be protected:** His claim that it was his idea.
+- **What weakens it, if anything:** The best-quarter result should not be read as proof that shared tools never harm local businesses; the story has already shown the cost to his ladder sales.
+- **Recommendation:** Protect the qualified outcome.
+- **Confidence / author question:** High confidence.
+
+## Chapter Nine — “The Reserve, Reviewed”
+
+### 9.1 — The stock is fine; the recurring work is invisible
+- **Label:** Protect.
+- **Human focus:** Gerard, Mrs Kavanagh, Mabel, Ines and Sam.
+- **Human purpose / pressure:** The reserve appears successful, but Mrs Kavanagh has found that Gerard has quietly carried the recurring maintenance.
+- **Reader gain:** A strong example of a hidden dependency becoming visible before it fails; Gerard's pride and reluctance are handled with care.
+- **What works and must be protected:** “The stock is all accounted for. But the work is not”; Mabel's “That's not the same as it being sorted”; the freezer noise; Gerard refusing martyr status.
+- **What weakens it, if anything:** The discussion becomes quite procedural as it moves through stock, maintenance, design notes, rota and Board proposal. The emotional centre should remain the burden on Gerard and the need for backups.
+- **Recommendation:** Protect the central discovery and consent-based rota outcome; if revising, trim only repeated process explanation.
+- **Confidence / author question:** High confidence.
+
+### 9.2 — The rota, backups and Donal's training task
+- **Label:** Protect.
+- **Human focus:** Gerard, Sam, Donal, Tunde and the group.
+- **Human purpose / pressure:** They need reliable cover without assuming that a name on a list means unlimited availability.
+- **Reader gain:** The group turns a hidden task into a shared, bounded responsibility; Donal is trusted with learning rather than being burdened with the rota.
+- **What works and must be protected:** Mabel tells Gerard to ask Sam before writing his name; Sam offers to train Donal; Tunde's shifts are respected; the scene ends with soup rather than a grand statement.
+- **What weakens it, if anything:** The meeting contains many small decisions, but each responds to a specific concern.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 9.3 — Wolesley's final reserve inspection
+- **Label:** Quiet / earns its place.
+- **Human focus:** Wolesley, Donal, Mrs Kavanagh and Mabel.
+- **Human purpose / pressure:** Wolesley checks whether the reserve's records correspond to the real food and maintenance.
+- **Reader gain:** Donal's competence is shown through a practical answer; the reserve is understood as ongoing work, not just stored food.
+- **What works and must be protected:** The distinction between records and shelves; “The important thing is that the check doesn't disappear just because one person is busy.”
+- **What weakens it, if anything:** This is the third Wolesley inspection-style scene in the later chapters. It earns its place by showing a new stage of the reserve, but avoid adding more similar tours.
+- **Recommendation:** Retain, concise.
+- **Confidence / author question:** High confidence.
+
+## Interlude 05 — “Mabel's Birthday”
+
+### I5.1 — Sam and Ines plan a dinner
+- **Label:** Quiet / earns its place.
+- **Human focus:** Sam and Ines.
+- **Human purpose / pressure:** They want to celebrate Mabel while anticipating that she will object to the cost and fuss.
+- **Reader gain:** A warm, affectionate setup.
+- **What works and must be protected:** Their shared understanding of Mabel and the recognition that she might enjoy something she would never arrange for herself.
+- **What weakens it, if anything:** Nothing significant.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### I5.2 — Stella's prices the evening and the group agrees how to pay
+- **Label:** Protect.
+- **Human focus:** Ines and her parents, then the group.
+- **Human purpose / pressure:** They want to celebrate Mabel without making Stella's subsidise the occasion or creating an unlimited promise for future events.
+- **Reader gain:** Hospitality is shown as skilled work with real costs; the village can value a celebration without pretending it is free.
+- **What works and must be protected:** Ines's initial discomfort about payment, her father's “And we have a restaurant,” the full price for food, room and work, and the bounded one-evening agreement.
+- **What weakens it, if anything:** The resource-planning discussion is detailed, but it is rooted in a real social occasion and a potential unfair burden on the café.
+- **Recommendation:** Protect closely.
+- **Confidence / author question:** High confidence.
+
+### I5.3 — The birthday dinner
+- **Label:** Protect.
+- **Human focus:** Mabel, Hob, Ines and the wider group.
+- **Human purpose / pressure:** Mabel is allowed to enjoy an evening without organising, serving or worrying about everyone else.
+- **Reader gain:** This is one of the book's strongest emotional payoffs. It shows what a village is for, not only what it can produce.
+- **What works and must be protected:** Mabel's reaction at the door, her parents' hospitality, the carved wooden bird, Mabel being able to sit and enjoy the evening, and the full payment to Stella's.
+- **What weakens it, if anything:** Nothing significant.
+- **Recommendation:** Protect very closely.
+- **Confidence / author question:** High confidence.
+
+### I5.4 — The proposed shared birthday supper
+- **Label:** Sound, could deepen.
+- **Human focus:** Ines and the group.
+- **Human purpose / pressure:** Ines wants shared social life to be considered without turning it into an obligation or unpaid labour.
+- **Reader gain:** The book explicitly recognises celebration, welcome and enjoyment as part of community life.
+- **What works and must be protected:** The limits on cost, the choice not to attend, and the line that the work sheets do not decide who deserves a celebration.
+- **What weakens it, if anything:** The scene shifts from the birthday's emotional afterglow into a fairly extended explanation of future social planning. The insight is important, but it risks explaining the point after the reader has already felt it.
+- **Recommendation:** Keep the principle; discuss whether the concluding reflection can be shortened.
+- **Confidence / author question:** High confidence.
+
+## Chapter Ten — “The Visitors”
+
+### 10.1 — Andrew visits and the Tuesday/Wednesday repair-evening decision
+- **Label:** Sound, could deepen.
+- **Human focus:** Andrew, Mabel, Ines, Sam and Aoife.
+- **Human purpose / pressure:** Andrew wants to understand who is responsible; the group needs to choose a time that fits the people who actually keep the repair benches running.
+- **Reader gain:** A different outsider's assumptions are tested against a small practical decision; Aoife's distinction between answering the phone and being in charge is useful.
+- **What works and must be protected:** The Tuesday decision is based on actual availability; “It told Mabel”; Sam accepts responsibility for the faulty door.
+- **What weakens it, if anything:** The gauge/small-group sequence repeats the Chapter Four pattern. It is a useful variation, but the scene should not feel like a second demonstration of the same mechanism.
+- **Recommendation:** Retain the human conflict and Andrew's changed perspective; consider reducing the repeated mechanics.
+- **Confidence / author question:** High confidence.
+
+### 10.2 — The data-centre discussion
+- **Label:** Author discussion.
+- **Human focus:** Ines, Sam, Mabel and the Drumroe visitors.
+- **Human purpose / pressure:** They are trying to weigh useful technology against electricity, water, grid capacity, employment and local accountability.
+- **Reader gain:** The book refuses both automatic technophobia and automatic faith in investment claims.
+- **What works and must be protected:** Ines wants the technology and the evidence; Sam raises the local grid constraint; Mabel asks who checks the answers.
+- **What weakens it, if anything:** The data-centre proposal is not yet a direct problem in Ballywobble. The conversation risks feeling like a topical essay inserted into a visitor scene. Its link to the later accounts worker's concern about AI employment helps, but does not fully dramatise the issue here.
+- **Recommendation:** Decide whether this is an intentional glimpse of the wider world or whether it needs a clearer human connection. Do not expand it into a policy debate.
+- **Confidence / author question:** Medium. Does the author want the data-centre issue to remain a brief background thread?
+
+### 10.3 — Ines worries whether the model scales
+- **Label:** Protect.
+- **Human focus:** Ines and Mabel.
+- **Human purpose / pressure:** Ines wants to know whether the work in Ballywobble can be useful elsewhere without assuming every place is the same.
+- **Reader gain:** A thoughtful question about transferability is answered in Mabel's grounded language.
+- **What works and must be protected:** “We can lend Drumroe a plan without lending them our opinions”; the greenhouse-and-watering analogy; Mabel's refusal to make a religion of it.
+- **What weakens it, if anything:** The five-system explanation repeats previous material, but Mabel's questions give it a distinct purpose.
+- **Recommendation:** Protect the conversation; keep the framework explanation subordinate to the relationship.
+- **Confidence / author question:** High confidence.
+
+### 10.4 — Gerard talks to Hob about fear and the work folder
+- **Label:** Sound, could deepen.
+- **Human focus:** Gerard and Hob.
+- **Human purpose / pressure:** Gerard wants to share what he has learned without pressuring Hob; Hob wants to understand whether a bounded task is safe from becoming a standing obligation.
+- **Reader gain:** Their relationship develops through a private, careful conversation.
+- **What works and must be protected:** The kettle repair, the rain, Gerard's brass screw, and “You can do what you like with that.”
+- **What weakens it, if anything:** Gerard's “three sheds” and fear of being caught short repeat material already established in Chapters Five and Six. This can feel like the same revelation being played again.
+- **Recommendation:** Preserve the quiet conversation, but consider whether it should focus more on what Gerard now understands about Hob, rather than retelling Gerard's own earlier change.
+- **Confidence / author question:** High confidence.
+
+### 10.5 — Hob accepts one bounded maintenance task
+- **Label:** Protect.
+- **Human focus:** Hob and Ines.
+- **Human purpose / pressure:** Hob wants to make a contribution on terms he can trust.
+- **Reader gain:** A meaningful, limited step; he is not converted into a standing volunteer or spokesman.
+- **What works and must be protected:** He reads the folder carefully, asks who can see it, accepts one Saturday and nobody makes a fuss.
+- **What weakens it, if anything:** The statement that he reads the folder every Thursday after this is a larger ongoing commitment than the one Saturday task. It may be perfectly consistent with his interest, but the distinction between reading and accepting further work should remain clear.
+- **Recommendation:** Protect the bounded task; clarify only if later prose implies he has accepted a standing role.
+- **Confidence / author question:** Medium-high.
+
+### 10.6 — Aoife shares the contact role
+- **Label:** Protect.
+- **Human focus:** Aoife and Ines.
+- **Human purpose / pressure:** Aoife realises that being the only public contact has made her appear to be the manager and left her carrying a role alone.
+- **Reader gain:** A good example of representation becoming an invisible burden and being redistributed with consent.
+- **What works and must be protected:** Aoife's anger at herself rather than the thread, the practical offer from Piotr and Tunde, and Ines knowing when not to fill the silence.
+- **What weakens it, if anything:** The change is reported rather than shown being put into practice, but the conversation itself is strong.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 10.7 — The public work-record explainer and change log
+- **Label:** Quiet / earns its place.
+- **Human focus:** The wider group, especially Mrs Kavanagh, Hob and Gerard.
+- **Human purpose / pressure:** The group wants to respond to misunderstanding without trying to win an argument online.
+- **Reader gain:** The ownership note, explainer and change log show practical transparency; the reactions are character-specific.
+- **What works and must be protected:** Mrs Kavanagh's red pen, Hob's “That's fair enough,” Gerard's bag of nails and O'Driscoll's updated price list.
+- **What weakens it, if anything:** It is another cluster of documents and records. Its emotional value comes from the different reactions, so do not add more procedural explanation.
+- **Recommendation:** Retain, concise.
+- **Confidence / author question:** High confidence.
+
+## Chapter Eleven — “The Next Village”
+
+### 11.1 — Andrew returns with a problem
+- **Label:** Quiet / earns its place.
+- **Human focus:** Andrew and Sam.
+- **Human purpose / pressure:** Andrew wants help with a problem in Drumroe but has not yet worked out what the problem really is.
+- **Reader gain:** Andrew has changed from observer to participant; Sam's practical humour keeps the visit grounded.
+- **What works and must be protected:** Andrew brings a problem, not another list of questions; Sam's “We wouldn't want to make things too easy.”
+- **What weakens it, if anything:** The opening is brief and works as a transition.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 11.2 — The first meeting in Drumroe
+- **Label:** Protect.
+- **Human focus:** Mary, Niamh, Andrew, Mabel, Ines and Sam.
+- **Human purpose / pressure:** Mary wants to connect local food with people who may want deliveries without labelling or embarrassing recipients; Niamh wants to contribute without inheriting an unpaid job.
+- **Reader gain:** Drumroe is a distinct place with its own needs and limits. It does not arrive as a blank copy of Ballywobble.
+- **What works and must be protected:** The underused cooker, Mary's privacy concern, Niamh's “I said a few,” the slugs joke and Andrew's fair concern about missed deliveries.
+- **What weakens it, if anything:** There are many characters and issues in the room. Keep Mary's and Niamh's human boundaries central.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### 11.3 — The three-week trial is designed
+- **Label:** Sound, could deepen.
+- **Human focus:** Mary, Andrew, Niamh, Ines and Mabel.
+- **Human purpose / pressure:** They need a small test that can reveal what works without promising more than people can supply.
+- **Reader gain:** The group agrees a limited trial, preserves privacy and accepts that the arrangement may need to change.
+- **What works and must be protected:** No household is added without asking; Niamh does not promise fixed quantities; a review is scheduled; the group tests the cooker rather than pretending it has a finished model.
+- **What weakens it, if anything:** The AI-assisted accounts worker's employment concern arrives within an already busy planning conversation. It is thematically important, but its connection to the delivery trial is indirect.
+- **Recommendation:** Keep the worker's concern if the wider technology/employment thread is intentional; consider whether it needs a more natural point of entry.
+- **Confidence / author question:** Medium-high.
+
+### 11.4 — The first Saturday delivery trial
+- **Label:** Protect.
+- **Human focus:** Mary, Niamh, Andrew, Mabel, Ines and the volunteers.
+- **Human purpose / pressure:** They want to deliver food successfully while discovering the practical and personal limits of the arrangement.
+- **Reader gain:** The trial is imperfect in believable ways; the story shows that goodwill alone does not solve distribution.
+- **What works and must be protected:** The potato disagreement, the household that declines, the back-door request, the prescription delay, the wrong delivery and Niamh leaving for her own work.
+- **What weakens it, if anything:** The final explanation of information, coordination and unexpected events repeats what the reader has just watched happen. The empty boxes and Ines's realisation may be enough.
+- **Recommendation:** Protect the trial's imperfections; discuss trimming the explanatory summary at the end.
+- **Confidence / author question:** High confidence.
+
+## Chapter Twelve — “The Private Delivery Note”
+
+### 12.1 — Drumroe reviews the first trial and agrees to extend it
+- **Label:** Sound, could deepen.
+- **Human focus:** Mary, Andrew, Niamh and Ines.
+- **Human purpose / pressure:** They want to continue only if responsibilities, backup and privacy are clear enough to be manageable.
+- **Reader gain:** Andrew's planning is useful when grounded in local needs; Mary protects the recipients; Niamh contributes without joining the rota.
+- **What works and must be protected:** Mabel acknowledging Andrew's useful sheet, the distinction between public rota and private delivery details, and the fact that the trial is extended rather than made permanent.
+- **What weakens it, if anything:** The chapter is mostly a summary of decisions. It is clear but has less dramatic texture than the first trial.
+- **Recommendation:** Retain as a quiet follow-through. If it needs more life, use one small human exchange, not another procedural complication.
+- **Confidence / author question:** Medium-high.
+
+### 12.2 — The private note and the closing exchange
+- **Label:** Quiet / earns its place.
+- **Human focus:** Mary, Andrew and Ines.
+- **Human purpose / pressure:** They need to keep private recipient information out of public work records while allowing the next volunteer to deliver correctly.
+- **Reader gain:** A practical privacy boundary and a small sign that Andrew is learning to leave room for local judgement.
+- **What works and must be protected:** The software privacy requirement is explicitly future-facing, not claimed as an existing feature; Mary's handwritten note lets people ask without being labelled.
+- **What weakens it, if anything:** The closing exchange is understated and suitable. Do not add a tidy declaration that Drumroe has become a node.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+## Epilogue — “The Report”
+
+### E0.1 — Wolesley writes “It is a shed”
+- **Label:** Protect.
+- **Human focus:** Wolesley and the people he has encountered.
+- **Human purpose / pressure:** He wants a category for the cooperative and cannot honestly fit it into the labels he has tried.
+- **Reader gain:** A satisfying return to the prologue's question and a modest statement of what has been built.
+- **What works and must be protected:** The crossed-out classifications, the character roll-call and the plain final description.
+- **What weakens it, if anything:** The list of characters is a little summary-like, but it pays off the reader's accumulated knowledge of them.
+- **Recommendation:** Protect.
+- **Confidence / author question:** High confidence.
+
+### E0.2 — The second greenhouse discussion and Mabel puts down the phone
+- **Label:** Protect.
+- **Human focus:** Mabel, Ines, Hob, O'Driscoll, Piotr and Tunde.
+- **Human purpose / pressure:** The village is still working through a new proposal; Mabel chooses not to spend her evening answering another online accusation.
+- **Reader gain:** The project continues without a victory speech; the final emotional emphasis is on ordinary life and the ability to leave the internet alone.
+- **What works and must be protected:** O'Driscoll's continuing objections, Hob's quiet involvement, the gauge falling, and Mabel's decision to put the phone down.
+- **What weakens it, if anything:** This is a strong final scene. The separate online interlude that follows it in manifest order changes the actual last note the reader receives; see I4.
+- **Recommendation:** Protect the scene and discuss the placement of the final thread.
+- **Confidence / author question:** High confidence.
+
+## Interlude 04 — r/cork, two years later
+
+### I4 — HealyPass changes his mind; Barry remains suspicious; Drumroe reports in
+- **Label:** Author discussion.
+- **Human focus:** HealyPass, Barry and Mary.
+- **Human purpose / pressure:** The online chorus shows that some people change their minds, some do not, and another village is doing something similar in its own way.
+- **Reader gain:** The internet thread has moved on without being definitively defeated; Drumroe's different arrangement is acknowledged.
+- **What works and must be protected:** HealyPass admitting he was wrong, Barry's persistence and Mary's practical update.
+- **What weakens it, if anything:** This is placed after the epilogue's strong final image and line. As the final item in reading order, it risks replacing Mabel putting the phone down with one more internet joke. The thread itself is good; its position is the question.
+- **Recommendation:** Discuss whether it belongs before the epilogue, as a postscript, or whether the epilogue should remain the actual final reading experience.
+- **Confidence / author question:** High confidence on the sequencing issue; author to decide.
+
+## Appendix — “A Note on the Concepts”
+
+### A0 — The glossary
+- **Label:** Quiet / earns its place.
+- **Human focus:** The curious reader.
+- **Human purpose / pressure:** The reader may want to distinguish the story's local practices from the wider INTEGRAL concepts.
+- **Reader gain:** A concise reference that clarifies the Shed, Odd Jobs, work records, euro boundary and the five systems.
+- **What works and must be protected:** The repeated distinction between partial village practices and the full framework; the closing reminder that the story is not a universal blueprint.
+- **What weakens it, if anything:** It is reference material, not a narrative scene. Keep it a glossary rather than expanding it into a technical manual.
+- **Recommendation:** Retain as appendix.
+- **Confidence / author question:** High confidence.
+
+---
+
+# Whole-book rhythm assessment
+
+## What is working
+
+1. **The village comes first in the opening.** Chapters One to Three establish Mabel, Ines, Sam, Hob, Mrs Kavanagh, McKenna and O'Driscoll through food, work, family, money and local business. The reader has people to care about before the book asks them to understand the arrangements.
+2. **The emotional spine is stronger than a systems demonstration.** Mabel's desire for better food and company; Mrs Kavanagh finding a place in the week; Hob's caution; Gerard's fear of being caught short; O'Driscoll's worry about his father's shop; Donal's quiet curiosity; Aoife's burden of being the public face; Mary's concern for privacy.
+3. **The book allows failure.** Slugs eat the lettuce, the glass breaks, the reserve has a hidden maintenance dependency, the first Drumroe deliveries go wrong. The village learns rather than proving itself perfect.
+4. **Ordinary social life has real value.** The tea scenes, McKenna's shop, the harvest, Mabel's birthday and the closing moments are not decorative. The birthday dinner is especially important because Mabel gets to enjoy an evening without organising it.
+5. **The economic world remains present.** Euros, invoices, rent, suppliers, household bills, Sam's garage and O'Driscoll's mortgage keep the village from floating free of material reality.
+6. **The outsider perspectives are varied.** Wolesley, O'Driscoll, Andrew, McKenna, the online commenters and Drumroe each see different aspects. The story is strongest when their questions are allowed to be partly right.
+7. **The transition remains incomplete.** The Board, Notebook, Rota, work folder and reviews are partial local practices, not a claim that Ballywobble has implemented all five systems or mature ITC.
+
+## Main rhythm risks
+
+1. **Repeated explanation of the same boundaries.** Chapters One, Two and Five each explain the difference between ordinary favours, shared work records and paid euro work. The distinction matters, but it is now well established. Later scenes should demonstrate it rather than restate it.
+2. **Repeated Wolesley inspection scenes.** His visits are useful as a reader's route into the village, but they risk becoming a sequence of tours: work folder, greenhouse, tool library, reserve. Each should reveal a distinct human or practical insight; avoid adding further inspection scenes.
+3. **Repeated problem → explanation → agreement → record update.** Chapters Four, Five, Nine and Ten sometimes use similar scene mechanics. The best examples have an emotional centre (Mrs Kavanagh's objection, Gerard's hidden work, Hob's boundary). Keep that centre in front.
+4. **Technical exposition sometimes arrives after the scene has already demonstrated the idea.** Chapter One's five-system paragraph, the repeated Board explanations, and the concluding summaries in Drumroe are the clearest candidates for restraint.
+5. **The wider technology/employment thread is not yet fully integrated.** The data-centre conversation in Chapter Ten and the accounts worker's AI concern in Chapter Eleven raise important questions, but they currently sit beside the main Drumroe delivery story rather than driving it. Decide whether they are deliberate glimpses of the wider world or need a more tangible human connection.
+6. **Gerard's emotional revelation risks repetition.** His fear of being caught short is well established in Chapters Five and Six. The later conversation with Hob should show what Gerard has learned about another person's boundary, not repeat his own earlier discovery.
+7. **The final online interlude changes the book's last note.** The epilogue's Mabel putting down the phone is a strong ending. The r/cork thread after it is funny and thematically consistent, but its placement should be a conscious choice.
+8. **Mabel's invisible hospitality work is not yet reviewed.** Her name appears on tea every day in Chapter Four without anyone asking whether she wants that. The later reserve review rightly exposes Gerard's recurring hidden labour. The book should at least notice the parallel, even if Mabel is happy to make tea. Do not assume she is unhappy or force a rota scene; the question is whether her choice is visible and respected.
+
+## Character continuity and emotional threads
+
+- **Mabel:** The strongest emotional anchor. She is practical, funny, sceptical and capable of affection without becoming sentimental. Her birthday scene gives her something she usually gives others. Protect her independence; do not make her an INTEGRAL advocate.
+- **Ines:** Curious, persuasive and still learning. Her strongest moments are when she asks a question, listens and changes her mind. Watch the repeated explanatory passages so she does not become the framework's lecturer.
+- **Sam:** His garage, customers, wife and children make his capacity real. The Friday glass collection and refusal to promise future purchases are particularly good. Keep his livelihood and family visible.
+- **Mrs Kavanagh:** Her arc from watching the yard to finding a weekly place is one of the book's best quiet developments. Her accounting expertise is distinct from framework expertise.
+- **Hob:** His boundaries are clear and sympathetic. He contributes through repair, observation and eventually one bounded maintenance task. Do not turn him into a spokesman or imply that reading records means accepting standing work.
+- **Gerard:** His movement from hoarding to sharing is convincing because it is slow and uncomfortable. Avoid replaying the same revelation.
+- **O'Driscoll:** One of the strongest supporting arcs. His concerns remain legitimate even as the relationship improves. He is a supplier and adviser, not a member.
+- **Donal:** A useful seed for future development. His quiet competence and interest in learning work well; do not overburden him with a rapid transformation.
+- **Aoife:** Her contact-role scene makes an invisible burden visible and shares it. A small but valuable human development.
+- **Mary and Niamh:** They give Drumroe a distinct identity. Protect Mary's privacy concerns and Niamh's limits on what she can promise.
+- **Wolesley:** An effective reader surrogate, but avoid making every later chapter a tour arranged for his benefit.
+- **Andrew:** Not a villain. His desire for responsibility and backup is legitimate; the story works when he learns to adapt it to local boundaries.
+
+---
+
+# Prioritised author discussion
+
+These are discussion priorities, not authorised edits.
+
+## Priority 1 — Ending and final interlude
+The epilogue ends on Mabel choosing not to answer the internet. The final r/cork thread follows it in manifest order. Decide which note should be last. My recommendation is to preserve Mabel's action as the final emotional note, but the author should choose.
+
+## Priority 2 — Mabel's tea work
+Chapter Four gives Mabel a daily tea responsibility without asking her. Later the book exposes Gerard's invisible maintenance work. Decide whether the tea detail is intentionally showing an unnoticed burden, or whether Mabel has freely chosen it and the prose simply has not shown that choice. No need to manufacture a conflict.
+
+## Priority 3 — Chapter Four's information density
+The gathering, Board, gauge, objection, design commons, Rota and transport plan all arrive in one chapter. The scenes are individually useful, but the cumulative load is heavy. Consider only small trims or moving explanation to the appendix; protect the character moments and the decision's practical consequences.
+
+## Priority 4 — Repetition of the work-record explanation
+The boundary is well established by Chapter Five. Later chapters should rely on the reader remembering it. Review Chapters One, Two and Five together before trimming, so the first introduction remains clear.
+
+## Priority 5 — Donal's Chapter Seven scene and PR #66
+The current scene is quiet and functional, but has little dramatic turn. PR #66 proposes a moment in which Donal notices a follow-up check has not happened and is invited to take the first look at a sheet. Assess that proposal against the current scene and neighbouring scenes before merging. It should reveal Donal's growing confidence and trust, not merely add another procedural lesson.
+
+## Priority 6 — Chapter Ten repetition
+The Tuesday/Wednesday decision repeats the Chapter Four gauge-and-breakout pattern. Consider retaining the people and the outcome while reducing the repeated demonstration.
+
+## Priority 7 — Gerard and Hob
+The later conversation is valuable, but Gerard's “three sheds” fear has already been established. Let the later scene focus on his understanding of Hob's boundary and the trust between them.
+
+## Priority 8 — Technology and employment thread
+Decide how prominent the data-centre and AI employment thread should be. It raises a worthwhile question about who benefits from saved labour and who carries the costs, but should remain attached to people rather than becoming a topical essay.
+
+## Priority 9 — Drumroe's closing summary
+The first delivery trial already shows that goodwill is not enough. Consider whether the explanatory summary at the end of Chapter Eleven can be shortened, leaving the reader to draw more of the conclusion.
+
+---
+
+# Author questions
+
+1. Should Mabel's daily tea contribution in Chapter Four be understood as freely chosen hospitality, or should the story make her choice more visible?
+2. Should the final r/cork interlude remain after the epilogue, or should Mabel putting down the phone be the final note?
+3. Is the data-centre/AI employment thread intended as a continuing wider-world thread, or a brief contextual glimpse?
+4. Is the “Ines is eighteen” comment in Interlude 03 intentional online misinformation, given that Ines is twenty?
+5. Does the author want the current Chapter Seven Donal scene retained, or should PR #66's proposed follow-up-check moment be considered as a replacement?
+
+---
+
+## Audit status
+
+**First full manuscript-wide emotional audit completed against the current `main` branch and manifest reading order.** Every narrative chapter, the prologue, five separate interludes, the epilogue and appendix have been reviewed. The Aoife thread embedded in Chapter Ten has been included in that chapter's assessment.
+
+This report is diagnostic only. No story prose, canon, chapter guide or generated website output has been changed. PR #66 remains unmerged; its proposed Donal scene has been treated as a proposal and assessed separately from current `main`.
+
+The audit should be updated when an agreed scene revision is made, and new scenes should be added after author acceptance.
