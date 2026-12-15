@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This note keeps the novel's development aligned with the published INTEGRAL transition model without turning the story into a technical manual. It is an editorial reference for the author and writing agents. It does not override `STORY.md`, change established plot mechanics or authorise a new story direction.
+This note keeps the novel aligned with the published INTEGRAL transition model without turning it into a technical manual. It operationalises the author-approved direction in `STORY.md`: Ballywobble progresses from local proto-node foundations to an early real-world pilot using a complete, integrated five-system MVS. It is an editorial reference; `STORY.md` remains canon.
 
 ## Primary sources checked
 
@@ -23,39 +23,23 @@ The existing economy remains part of people's lives during this period. Money is
 
 **For the novel:** keep euros, suppliers, rent, household bills and outside employment visible. Let the village solve some problems while remaining dependent on other systems for others. Do not imply that one greenhouse, Ledger or cooperative has replaced the local economy.
 
-### 2. Stage I: proto-nodes and mutual-aid foundations
+### 2. The village's foundations: proto-node practices
 
-The transition chapter's first named stage is **proto-nodes**. It identifies familiar arrangements such as mutual-aid groups, tool libraries, repair cafés, timebanks, community kitchens and skill-sharing collectives.
+The transition chapter describes proto-nodes as familiar arrangements such as mutual-aid groups, tool libraries, repair cafés, community kitchens and skill-sharing collectives. These can contain fragments of the five systems without implementing the full architecture. They are a plausible starting point for Ballywobble's Shed, Odd Jobs, Board, Notebook, Rota, practical records and reviews.
 
-These arrangements may contain fragments of all five systems without implementing the full architecture:
+**For the novel:** these arrangements describe Ballywobble's earlier development. They are the social, practical and organisational foundations of the later pilot, not its final status. Preserve the work already done by the villagers; do not retrospectively pretend that the early Board or paper records were already full INTEGRAL systems.
 
-- informal deliberation and shared rules resemble early CDS practice;
-- task coordination and shared tools resemble early COS practice;
-- reciprocity and contribution records resemble ITC-like norms;
-- shared instructions and practical knowledge resemble OAD;
-- reflection on what worked, failed or exhausted people resembles early FRS.
+### 3. MVS, vertical slices and the real-world pilot
 
-The paper describes proto-nodes as incomplete and often fragile: they may depend on a few people, lack durable records and struggle with continuity. They do not need a formal declaration or a moment when they "switch on" INTEGRAL. They mature as the need for more coherent arrangements becomes clear.
+The published development sequence distinguishes the Minimum Viable System from later real-world deployment. The MVS is a first working node with all five systems operational at minimum scale. It is developed as a coherent whole through vertical slices rather than by building one isolated system to completion before beginning the next. Simulation and virtual testing precede deployment into real-world pilot conditions.
 
-**For the novel:** Ballywobble is best placed as a substantial proto-node, with some practices becoming more structured. It is not a fully implemented INTEGRAL node. The Shed, Odd Jobs, Board, Notebook, Ledger, Rota and reviews are real local arrangements with family resemblances to the five systems, not interchangeable names for the complete systems.
+**For the novel:** Ballywobble receives a complete, integrated MVS after it has been built and tested in simulation. It is an early real-world pilot node, not merely a proto-node and not a mature node. The architecture is complete at minimum functional level: CDS, OAD, COS, ITC and FRS can exchange the information required for an end-to-end operational loop.
 
-### 3. The five systems deepen progressively
+The first substantial vertical slices are the greenhouse and the food reserve. Each activity passes through the five systems: a decision is considered and recorded; a shared design and its constraints inform the work; COS coordinates skills, capacity, materials and tasks; verified operational events feed the ITC mechanism; and FRS examines outcomes and returns findings for human and democratic review.
 
-Section 11.3 says no node begins with all five systems fully developed. Complexity is introduced when it solves a real problem, not in advance.
+This does **not** mean all five systems are fully featured. Predictive modelling, comprehensive optimisation, automated procurement or distribution, broad inter-node coordination and mature federation are not assumed. The pilot is limited in scale, scope, data and capability, but each system must perform its essential role. Do not write five half-finished modules or portray the system as all-singing, all-dancing software.
 
-The paper gives these progressions:
-
-| System | Early practice | More developed capacity |
-|---|---|---|
-| CDS | Informal consensus | Structured facilitation, then scoped decision protocols |
-| OAD | Shared notes and instructions | Versioned designs, then a validated design commons |
-| COS | Ad hoc task coordination | Clear roles, then capacity signalling between nodes |
-| ITC | Social reciprocity | Simple ledgers, then weighted, protocol-bound recognition |
-| FRS | Anecdotal learning | Basic metrics, then modelling and thresholds |
-
-These are progressions in capability, not a rigid timetable. A group can develop one area faster than another, pause, adapt or simplify. More formality is not automatically better; it must earn its place by improving clarity, fairness or reliability.
-
-**For the novel:** show the next useful capability arising from a specific difficulty. Do not introduce a sophisticated system merely because the plot has reached another chapter. Keep the five systems connected, but do not make every scene demonstrate all five.
+The pilot does not digitise every village activity. The old Board, Notebook, Rota and work records are foundations and may remain as local interfaces, views or paper fallbacks. Their exact relationship to the platform must be handled clearly in each scene.
 
 ### 4. Scaling through use, not recruitment
 
@@ -73,7 +57,7 @@ The paper's distinction matters: an external euro payment is not an ITC transfer
 
 Section 11.6 describes a more developed **Interface Cooperative**: a COS-oriented cooperative that conducts legally compliant market-facing transactions while organising its internal work through the full INTEGRAL systems. External monetary revenue is treated as an input for shared capacity and unavoidable external costs, not as wages, profit or a reason to direct internal labour.
 
-**For the novel:** do not label Ballywobble's current Odd Jobs arrangements an Interface Cooperative. Odd Jobs is a market-facing cooperative operating within an early, incomplete proto-node. It still uses euros for external costs and transactions, while the village Ledger remains a partial local contribution record. The O'Leary job in Chapter Five is especially specific: it is paid in euros to the cooperative; after direct costs, the balance supports the greenhouse project; Sam and Piotr contribute their time to earn project income, not wages and not Ledger credits. Do not silently rewrite that transaction as full ITC-based internal labour recognition.
+**For the novel:** do not automatically label Ballywobble Odd Jobs a mature Interface Cooperative. It remains the registered cooperative responsible for existing euro-facing contracts, leases, purchases, invoices and shared assets while the pilot operates alongside it. The MVS's internal ITC process and external monetary transactions are distinct. The paid O'Leary field lease and private gutter-repair service remain euro arrangements. The existing treatment of Sam and Piotr's labour on that paid service needs a specific continuity decision during the chapter revision; do not silently relabel it as ITC-eligible shared production or alter its accounting.
 
 If the story later explores a genuine Interface Cooperative, that is a substantial development of the organisation and its systems. It should be discussed with the author before it becomes canon.
 
@@ -90,7 +74,7 @@ The full ITC model in section 7.3 is considerably more developed than a simple h
 - Essential goods remain universally accessible. A person's inability to contribute must not become a barrier to essentials.
 - Forecasting identifies future work and possible bottlenecks; it does not compel participation.
 
-**For the novel:** the Ballywobble Ledger is not this complete system. Do not imply that its current rules calculate ecological access values, contextual weighting, internodal equivalence, or the full safeguards described in the white paper. The Ledger can develop over time, but any move to those mechanics needs author approval and a scene that makes the change understandable.
+**For the novel:** Ballywobble's pilot includes a genuine minimum viable ITC implementation connected to the other four systems. It must recognise verified operational contribution contextually, not merely count hours. The implementation may have a narrow set of activity types or incomplete data, but it must preserve the core safeguards: non-transferability, decay, no ITCs for governance or creative ideation, no coercion of labour, and universal access to essentials. Do not invent formulas or advanced capabilities absent from the source specification. The pre-pilot work records remain historical/local records, not an alternative credit scheme.
 
 ## Long-term direction without a guaranteed outcome
 
@@ -111,4 +95,4 @@ Before writing a scene that advances the INTEGRAL thread, check:
 7. Have we shown the labour, skills, materials, maintenance, ecological limits and costs?
 8. Is the scene still a human story rather than a character delivering a framework lecture?
 
-When in doubt, keep the village's current mechanism partial and ask the author before changing canon.
+When in doubt, distinguish the pre-pilot local practices from the operating MVS, keep every system at minimum functional capability, and ask the author before resolving an open implementation or accounting question.
