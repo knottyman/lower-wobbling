@@ -466,9 +466,10 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** Sam needs safe equipment and must honour his earlier promise; O'Driscoll needs to know whether the village will continue to value his business.
 - **Reader gain:** Their conflict becomes more complicated, not neatly resolved.
 - **What works and must be protected:** O'Driscoll's technical knowledge, the receipt, the remembered promise and Sam's refusal to guarantee future purchases he cannot promise.
-- **What weakens it, if anything:** Nothing significant. The emotional honesty is the scene's strength.
-- **Recommendation:** Protect closely.
-- **Confidence / author question:** High confidence.
+- **What weakens it, if anything:** The original exchange named O'Driscoll's fear but left the economic mechanics mostly implicit. The revised conversation now acknowledges the direct substitution effect of shared tools, the uncertainty around future purchases and the fact that supplier custom is not guaranteed. It does not resolve whether the cooperative's growth will help or harm the shop.
+- **Revision:** The conversation gives Sam room to admit that borrowing a ladder or drill can mean a lost sale, and that the Shed should have spoken to O'Driscoll earlier. It distinguishes goods the group still needs to buy from any promise to buy them specifically from him. Sam does not offer a false reassurance or guaranteed custom.
+- **Recommendation:** Protect the revised honesty and uncertainty. Do not turn the scene into a negotiated partnership; Chapter Eight supplies the later counterpoint through actual orders and O'Driscoll's expertise.
+- **Confidence / author question:** High confidence; author approved a focused revision to this conversation.
 
 ### 7.4 — O'Driscoll gives the old oak shelves; the group installs them
 - **Label:** Protect.
