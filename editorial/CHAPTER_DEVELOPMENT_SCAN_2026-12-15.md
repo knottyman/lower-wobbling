@@ -20,8 +20,8 @@ Word counts are approximate indicators of available space, not quality scores. C
 | Chapter Seven — The Man Who Owned the Ladders | 2,425 | Good; economic tension revised in PR #76 |
 | Chapter Eight — The Supply Chain | 1,582 | Good; do not expand by length alone |
 | Chapter Nine — The Reserve, Reviewed | 2,131 | Strong |
-| Chapter Ten — The Visitors | 2,363 | Good; first resource exchange developed |
-| Chapter Eleven — The Next Village | 2,284 | Good; reciprocal exchange developed, trial remains open |
+| Chapter Ten — The Visitors | 2,568 | Good; first resource exchange developed |
+| Chapter Eleven — The Next Village | 2,496 | Good; reciprocal exchange developed, trial remains open |
 | Chapter Twelve — The Private Delivery Note | 946 | Expanded in PR #74; now working well |
 | Epilogue — The Report | 666 | Protect |
 | Appendix | 641 | Appropriate |
