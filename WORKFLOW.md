@@ -74,6 +74,11 @@ Use AI_TASK_TEMPLATE.md when preparing a focused prompt for another agent.
 - Preserve ambiguity and unresolved endings where the story has left them.
 - Do not invent a character's history, motivation or decision when canon is
   unclear. Flag the gap and ask.
+- Protect the reader's emotional bond with Ballywobble. Readers should enjoy spending time with the people before, and independently of, understanding the framework.
+- Before a substantive scene revision, identify the viewpoint/character focus, the human want or pressure, the source of friction, and the emotional or relational change. Do not manufacture sentiment where the scene calls for restraint.
+- Every significant technical idea must create a problem/conflict, reveal character/relationships, or produce a tangible improvement. Otherwise keep it in the background or appendix.
+- Preserve scenes of ordinary life that do not advance the INTEGRAL thread. Social occasions, humour, family life, idleness, disagreement and quiet companionship are part of the village, not filler to be optimised away.
+- Check the rhythm across adjacent scenes and chapters. Vary the pattern and pace; do not repeatedly stage a problem, explain a system, reach agreement and update a record.
 
 ## 4. Research and reader companion
 
