@@ -2,7 +2,7 @@
 
 ## Status and purpose
 
-**Editorial diagnostic only. No story prose or canon is changed or approved by this document.** This records the chapter-development review discussed with the author on 15 December 2026. It guides future work; it is not an instruction to expand every short chapter.
+**Historical editorial diagnostic.** This records the chapter-development review discussed with the author on 15 December 2026. A subsequent author decision on the same date supersedes its proto-node assumptions: Ballywobble is to become an early real-world pilot node operating a complete, integrated five-system MVS, built through vertical slices. The diagnostic remains useful for scene strengths and human-purpose observations, but any statement that the village does not operate the full five-system architecture is superseded by STORY.md and editorial/BALLYWOBBLE_MVS_PILOT.md. No story prose is changed by this scan.
 
 Word counts are approximate indicators of available space, not quality scores. Counts may vary with markup and counting method. Interludes were not individually re-audited.
 
@@ -50,9 +50,9 @@ Donal remains a supporting character with a genuine interest in sustainable agri
 
 **The first practical exchange is now developed in this pass.** Ballywobble lends four crates for one Saturday, bounded by its own coming harvest; Sam contributes a repair and a single delivery of equipment but cannot take on recurring work; Niamh shares a rough seasonal crop note without promising supply. The communities exchange something useful while discovering the limits of what each can spare. Drumroe remains autonomous and its trial remains open. The AI, employment and household-security thread is still unresolved and should remain character-led rather than become a detached essay.
 
-### 5. Whole-book pass — make the five systems feel like a progression
+### 5. Whole-book pass — make the five systems work as one pilot architecture
 
-Check that CDS, OAD, COS, FRS and ITC are not presented as disconnected examples or as fully implemented systems before the story has earned that development. The village's Board, Notebook, work records, rota and reviews remain local, partial practices. The wider architecture should become clearer through useful work, feedback, constraints and cooperation—not repeated lectures.
+The revised direction is not a gradual delivery of five partial modules. Ballywobble receives a complete, integrated MVS in which all five systems perform their essential functions at minimum capability. Use the greenhouse and reserve as end-to-end vertical slices. The Board, Notebook, Rota and work records are pre-pilot foundations or local views/fallbacks, not substitutes for the operating systems. Show useful work, feedback, constraints and failure—not repeated lectures.
 
 The larger ambition is to show a credible path towards coordinating more productive and distributive activity around needs, available resources and ecological limits, with less dependence on purchasing power. The current village still operates within the wider euro economy. Do not skip intermediate problems: ownership, scarcity, incentives, access, maintenance, coordination and the relationship with existing businesses and institutions.
 
@@ -80,8 +80,8 @@ The order guides investigation; it is not blanket approval to rewrite chapters. 
 - Let technical ideas earn their place by creating friction, revealing relationships or producing tangible improvement.
 - Preserve voluntary participation and the principle that everyone has their own pressures and commitments.
 - Keep real limits on money, materials, labour, skills, time and energy visible.
-- Do not turn practical work records into a personal time-credit Ledger or imply they are mature ITCs.
-- Do not make the Board a complete CDS implementation or claim the village has completed the transition.
+- Do not turn ITC into a timebank, transferable currency, raw hour balance or condition on essential access.
+- Do not mistake the pre-pilot Board for the complete CDS, or mistake the pilot MVS for a mature, fully featured node.
 - Preserve established canon, including the paid O'Leary field lease and the boundary between private paid work and shared node activity.
 - Treat every new story decision as subject to author review.
 
