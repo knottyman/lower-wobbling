@@ -1,4 +1,8 @@
-# AGENTS.md — working on The Greenhouse at Ballywobble
+# AGENTS.md
+
+> **MANDATORY STARTUP RULE — STORY WORK:** Before making any story changes, read `WORKFLOW.md`, `editorial/EDITORIAL_CHARTER.md`, and the relevant entries in `editorial/SCENE_EMOTIONAL_AUDIT.md`. Do not begin editing until these instructions have been consulted. Also follow the repository-specific reading sequence and checks below. If a required file or audit entry is missing or inaccessible, say so and resolve that gap before editing; do not silently proceed from memory.
+
+ — working on The Greenhouse at Ballywobble
 
 ## Source of truth
 - STORY.md is canon for plot, characters, timeline, themes and open decisions.
