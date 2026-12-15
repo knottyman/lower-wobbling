@@ -1,5 +1,7 @@
 # Unreleased
 
+- Reworked Donal's Chapter Seven record-keeping scene to give the learning a human stake: he hesitates before questioning Ines, notices that a completed clearing task and a later check are different things, and is invited to take the first look at the next sheet. The record detail now reveals growing confidence and trust rather than functioning as a standalone training exercise.
+
 - Strengthened the permanent editorial workflow to protect the reader's emotional bond with Ballywobble: added scene-level human-purpose checks, a three-part test for technical detail, chapter-rhythm review and a qualitative editorial self-review to agent instructions, the task template and editorial charter. No story prose or canon changed.
 
 - Added a practical capacity-planning example across Chapters Five and Six: the greenhouse glass collection is rescheduled around Sam's garage commitments, with the work plan adjusted to match confirmed availability.
