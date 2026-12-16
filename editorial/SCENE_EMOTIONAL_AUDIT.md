@@ -625,9 +625,10 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human focus:** The village's greenhouse and reserve groups, with Ines translating the system into ordinary use.
 - **Human purpose / pressure:** The village moves from familiar paper and local practices to a live integrated system without losing control of its own work.
 - **Reader gain:** The reader understands that Ballywobble has moved beyond proto-node foundations into a real-world pilot, while the limited scope and fallibility remain visible.
-- **What works and must be protected:** The pilot begins after simulation testing; all five systems are operational at minimum capability; only the greenhouse and food reserve are in scope.
-- **What weakens it, if anything:** The transition is introduced briefly rather than staged as a launch scene. That restraint suits the chapter; avoid adding a technical unveiling.
-- **Recommendation:** Keep the pilot's arrival matter-of-fact. Let the following scenes show what the connected system changes and what it cannot decide.
+- **What works and must be protected:** The pilot begins after simulation testing; all five systems are operational at minimum capability; only the greenhouse and food reserve are in scope. The greenhouse visit now gives one concrete example of the complete feedback loop: recurring maintenance evidence is noticed by FRS, interpreted with Sam's local knowledge, considered through CDS, recorded as a local OAD adaptation, coordinated through COS, and followed by verified operational contribution through ITC.
+- **What weakens it, if anything:** The loop must remain a small maintenance example, not a claim that the system diagnoses causes or automatically fixes problems. The follow-up review is provisional; fewer repeat adjustments are evidence to examine, not proof of a universal solution.
+- **Revision:** Added a short greenhouse-vent example during the visitors' tour. Sam's garage commitments remain visible; he accepts one bounded follow-up task. The system surfaces a recurring pattern, while people supply the explanation and decide what to try.
+- **Recommendation:** Keep the pilot's arrival matter-of-fact and the feedback loop practical. Do not expand it into a technical unveiling or imply the software made the decision.
 - **Confidence / author question:** High confidence.
 
 ### 10.1 — Andrew visits and the Tuesday/Wednesday repair-evening decision
