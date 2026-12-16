@@ -582,8 +582,8 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** Wolesley checks whether the reserve's records correspond to the real food and maintenance.
 - **Reader gain:** Donal's competence is shown through a practical answer; the reserve is understood as ongoing work, not just stored food.
 - **What works and must be protected:** The distinction between records and shelves; “The important thing is that the check doesn't disappear just because one person is busy.”
-- **What weakens it, if anything:** This is the third Wolesley inspection-style scene in the later chapters. It earns its place by showing a new stage of the reserve, but avoid adding more similar tours.
-- **Recommendation:** Retain, concise.
+- **What changed in the revision:** The final visit moves from a repeated inventory of the records to Wolesley's practical check and question about the software. Ines's answer still establishes that the records remain separate and are checked by people against reality.
+- **Recommendation:** Retain the inspection, concise; do not add another records tour.
 - **Confidence / author question:** High confidence.
 
 ## Interlude 05 — “Mabel's Birthday”

@@ -1,5 +1,7 @@
 # Unreleased
 
+- Tightened Chapter Nine's final Wolesley inspection by removing a repeated inventory and explanation of the separate records. Kept the practical cross-check against the reserve and Ines's clarification that the wider software remains in development. Updated the scene emotional audit and generated website output.
+
 - Reduced Chapter Five's repeated explanations of work records and private-repair accounting. Kept Wolesley's audit, Hob's concise boundary, the paid-work/euro distinction, Gerard's change of perspective and the practical greenhouse feedback loop. Updated the scene emotional audit and regenerated the website output.
 
 - Introduced Ballywobble's real-world MVS pilot between Mabel's birthday interlude and Chapter Ten. The pilot has completed simulation testing and all five systems operate together at minimum capability, initially covering only the greenhouse and food reserve. Revised Chapter Ten to show the Board as a familiar route into CDS, explain the connected workflow without a launch speech, distinguish verified ITC contribution from wages or public scoring, and replace the old work-record explainer with a clear statement of pilot scope. Updated the story timeline, chapter guide, emotional audit and pilot design note; regenerated the Chapter Ten section in the website output.
