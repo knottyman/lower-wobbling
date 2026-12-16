@@ -62,6 +62,16 @@ The final test is not whether every scene explains the framework. It is whether 
 | ITC — Integral Time Credits | A verified operational contribution in the pilot; non-wage, non-public-score and non-transferable safeguards are explained. | Understandable at the level needed for this story. Do not invent formulas or imply access to essentials is earned. |
 | FRS — Feedback and Review System | Storm and reserve learning before the pilot; the vent-maintenance loop and its provisional outcome during the pilot. | Sufficient. The outcome is already shown in Chapter Ten; no extra demonstration is required. |
 
+## Scope and economic boundary review — 16 December 2026
+
+A focused read of Chapters Ten and Eleven confirms that Drumroe is not a copy of Ballywobble. Its starting problem is distribution and access to surplus food, not local growing infrastructure. Mary protects recipients' dignity and privacy; Niamh protects the limits of her farm's capacity; Andrew's preference for clear responsibility is useful but can become over-formal. The one-Saturday crate loan, uncertain crop note and three-week trial preserve local autonomy. No Chapter Eleven rewrite is currently justified.
+
+The Chapter Ten scope review found an ambiguity: the repair-evening decision and general Shed Rota could be read as being run through the pilot's CDS/COS, despite the pilot being limited to the greenhouse and food reserve. The revised chapter makes the distinction explicit. The bounded tool-check task is now described as checking equipment used by those two pilot projects; the general Shed tool library remains outside the pilot.
+
+The economic review found the existing hybrid economy broadly coherent: euro transactions, rent, suppliers, private livelihoods and operating costs remain visible, while the pilot's ITC is not presented as wages. One earlier accounting point remains for author decision before prose is altered: Chapters Two, Three and Six describe paid Odd Jobs work (including the publican's €140 payment for Sam and Hob's work) as revenue that helps build the greenhouse fund. Chapter Two also calls it payment for their time, which could be read as personal wages. The manuscript should make clear whether those early job receipts were retained by Odd Jobs for shared project capacity or whether any labour payments were made. Do not silently decide this in an editorial pass.
+
+Drumroe's food trial is a short, voluntary experiment using surplus produce and volunteer delivery capacity. It does not claim to replace wages or guarantee a permanent free service; Chapter Twelve's continuing coordination burden remains important. Transport costs and longer-term funding need not be invented for a three-week trial, but should become visible if the arrangement is ever extended.
+
 ## Material to protect
 
 - The opening village scenes and the dry, affectionate tone.
