@@ -36,11 +36,11 @@ The reader-facing test is simple: ITC should be understood as part of the pilot'
 
 ### 3. Preserve the euro and contribution boundary
 
-The paid private gutter repair for O'Leary remains a specific accounting question: Sam and Piotr contribute their time to a paid service, the co-operative receives the euro income, and the project fund benefits after direct costs. Do not silently convert their labour into ITC-eligible pilot production or change who is paid. This remains reserved for an explicit author decision if it needs further treatment.
+Resolved in this pass. Chapter Five now states that Sam and Piotr explicitly donate their labour for this one private repair. Odd Jobs records the invoice and costs in euros; after direct costs, the surplus supports the greenhouse fund. The job is outside the shared-work records and predates the pilot, so it is not an ITC event. The pilot's ITC applies only to verified operational contribution within the activities brought into the pilot, initially the greenhouse and food reserve.
 
 ### 4. Final continuity and voice pass
 
-After the Chapter Twelve clarification, do a final read-through for:
+After the Chapter Twelve and Chapter Five clarifications, do a final read-through for:
 - the pre-pilot / operating-pilot boundary;
 - the greenhouse and food-reserve scope of the MVS;
 - the distinction between Ballywobble's system and Drumroe's independent paper trial;
@@ -77,11 +77,11 @@ Do not expand the book with another chapter, an AI subplot, or a technical expla
 
 ## Decisions still reserved for the author
 
-- The exact accounting and ownership treatment of Sam and Piotr's labour on O'Leary's paid private gutter repair.
+- No further accounting decision is outstanding for O'Leary's private gutter repair; the agreed one-off labour donation and euro treatment are now explicit in Chapter Five.
 - Any precise ITC weighting formula, access calculation or numerical example not established by the authoritative framework.
 - Privacy, access-control, dispute-resolution and outage-recovery capabilities beyond those explicitly established in the story and approved pilot design.
 - Any change to Drumroe's autonomy or its choice not to adopt the MVS.
 
 ## Conclusion
 
-The manuscript does not need another structural rewrite. The integrated pilot is visible in the story, and the greenhouse vent example gives readers a practical experience of the five systems working together and learning from an outcome. The remaining work is a narrow clarity edit, followed by a final continuity and voice check. The governing test remains whether a change makes the INTEGRAL model more convincing without making the village or its people less believable.
+The manuscript does not need another structural rewrite. The integrated pilot is visible in the story, and the greenhouse vent example gives readers a practical experience of the five systems working together and learning from an outcome. The remaining work is a final continuity and voice check, not another structural rewrite. The governing test remains whether a change makes the INTEGRAL model more convincing without making the village or its people less believable.
