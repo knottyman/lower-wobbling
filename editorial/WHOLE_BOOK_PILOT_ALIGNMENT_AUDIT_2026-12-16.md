@@ -38,18 +38,19 @@ The reader-facing test is simple: ITC should be understood as part of the pilot'
 
 Resolved in this pass. Chapter Five now states that Sam and Piotr explicitly donate their labour for this one private repair. Odd Jobs records the invoice and costs in euros; after direct costs, the surplus supports the greenhouse fund. The job is outside the shared-work records and predates the pilot, so it is not an ITC event. The pilot's ITC applies only to verified operational contribution within the activities brought into the pilot, initially the greenhouse and food reserve.
 
-### 4. Final continuity and voice pass
+### 4. Final continuity and voice pass — completed 16 December 2026
 
-After the Chapter Twelve and Chapter Five clarifications, do a final read-through for:
-- the pre-pilot / operating-pilot boundary;
-- the greenhouse and food-reserve scope of the MVS;
-- the distinction between Ballywobble's system and Drumroe's independent paper trial;
-- the five-system loop and the limited claims made about its performance;
-- voluntary participation and finite capacity;
-- euro transactions, private livelihoods and project funding;
-- character knowledge, chronology, and the ordinary village tone.
+A focused final sweep was made against the current chapter order, the story canon, the current pilot-alignment audit, the scene-emotional audit and the character-voice guidance.
 
-Do not expand the book with another chapter, an AI subplot, or a technical explanation. Do not revise scenes merely for stylistic novelty.
+Two narrow corrections were justified:
+- **Chapter One:** corrected a doubled closing quotation mark in Sam's line and restored the established spelling **Christy**.
+- **Chapter Four:** clarified the Wolesley flash-forward as a later visit, rather than saying he visited only when he eventually arrived. This avoids implying that the scene is his first visit after his earlier appearances.
+
+The sweep found no reason for another structural rewrite or explanatory scene. The manuscript's key boundaries remain consistent: the early village arrangements precede the integrated pilot; the MVS is limited to the greenhouse and food reserve; ITC does not turn contribution into a condition for essential goods; euro-facing business remains separate; Sam's garage and family commitments remain real constraints; Michael remains independent; participation is voluntary; and Drumroe's paper trial remains its own arrangement.
+
+Wolesley's visits are still presented as a series of brief narrative references rather than a dated itinerary. No additional visit dates or exact sequence have been invented to make the prose appear more precise than the story establishes.
+
+The final test is not whether every scene explains the framework. It is whether the village remains believable while the reader can see the connected pilot at work. The current manuscript meets that test; further changes should be driven by a specific reader-facing problem, not stylistic novelty.
 
 ## Five-system reader check
 
@@ -84,4 +85,4 @@ Do not expand the book with another chapter, an AI subplot, or a technical expla
 
 ## Conclusion
 
-The manuscript does not need another structural rewrite. The integrated pilot is visible in the story, and the greenhouse vent example gives readers a practical experience of the five systems working together and learning from an outcome. The remaining work is a final continuity and voice check, not another structural rewrite. The governing test remains whether a change makes the INTEGRAL model more convincing without making the village or its people less believable.
+The final continuity and voice sweep is complete. The integrated pilot is visible in the story, and the greenhouse vent example gives readers a practical experience of the five systems working together and learning from an outcome. The manuscript does not need another structural rewrite. The governing test remains whether a change makes the INTEGRAL model more convincing without making the village or its people less believable.
