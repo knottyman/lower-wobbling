@@ -231,6 +231,17 @@
     display: block;
   }
 
+  figure.village-map {
+    max-width: 52rem;
+    margin: 0 auto 4rem;
+  }
+
+  figure.village-map img {
+    box-shadow: none;
+    border: 1px solid var(--rule);
+    background: #edf0df;
+  }
+
   @media (prefers-color-scheme: dark) {
     figure img {
       filter: brightness(0.85) contrast(1.05);
@@ -493,6 +504,11 @@
       <li><a href="#appendix"><span class="num">◆</span>A Note on the Concepts</a></li>
     </ol>
   </nav>
+
+  <figure class="village-map">
+    <img src="images/ballywobble-village-map.svg" alt="Illustrative map of Ballywobble showing Sam's house and four sheds, Mrs Kavanagh across the road, the lane to Michael's farm and Mabel's house, the village centre, community hall, O'Leary's lower field beside the river, and O'Leary's farmhouse farther along the main road." loading="lazy">
+    <figcaption>Ballywobble and the surrounding lanes. An illustrative map, not to scale.</figcaption>
+  </figure>
 
   <section id="prologue">
     <p class="kicker">Prologue</p>
