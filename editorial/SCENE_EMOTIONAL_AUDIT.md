@@ -657,7 +657,8 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** Ines wants to know whether the work in Ballywobble can be useful elsewhere without assuming every place is the same.
 - **Reader gain:** A thoughtful question about transferability is answered in Mabel's grounded language.
 - **What works and must be protected:** “We can lend Drumroe a plan without lending them our opinions”; the greenhouse-and-watering analogy; Mabel's refusal to make a religion of it.
-- **What weakens it, if anything:** The explanation now confirms that the five systems are operational, so it risks becoming a second framework briefing.
+- **What weakens it, if anything:** The explanation could become a second framework briefing after the visitors have already seen the loop in action.
+- **Revision:** Shortened Ines's explanation to the practical idea that decisions, work and review can be followed together; removed the second list of system functions. Also shortened the post-demonstration summary so it no longer repeats the inventory of screens and records.
 - **Recommendation:** Protect the conversation; let Mabel's questions carry the explanation and keep the distinction between a working minimum system and a mature network clear.
 - **Confidence / author question:** High confidence.
 
