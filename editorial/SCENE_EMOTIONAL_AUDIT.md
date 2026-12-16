@@ -751,8 +751,8 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** They want to deliver food successfully while discovering the practical and personal limits of the arrangement.
 - **Reader gain:** The trial is imperfect in believable ways; the reader sees a small two-way exchange of equipment and local knowledge alongside the delivery work.
 - **What works and must be protected:** The potato disagreement, the household that declines, the back-door request, the prescription delay, the wrong delivery, Niamh leaving for her own work, the crates being returned after one Saturday, and the crop note being shared without a promise of quantities.
-- **What weakens it, if anything:** The remaining explanation still risks stating what the scene has shown, so keep the ending concise.
-- **Recommendation:** Preserve the trial's imperfections and the one-day resource boundary. Let the exchanged crop note carry the reciprocal learning; do not add a neat success summary.
+- **Revision:** Trimmed the drive-home recap of the crate loan and shared crop note, which the scene has already shown. Kept Drumroe's freedom to decide its own future explicit, while preserving Ines's final reflection on what scaling means.
+- **Recommendation:** Protect the imperfect trial, its one-day resource boundary and the final thought. Do not add a neat success summary.
 - **Confidence / author question:** High confidence.
 
 ## Chapter Twelve — “The Private Delivery Note”
