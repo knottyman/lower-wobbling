@@ -69,7 +69,7 @@ The chapter revisions must decide scene by scene which existing artefacts remain
 
 Ballywobble's pilot runs alongside the existing economy. Odd Jobs remains the registered cooperative and handles its existing euro-facing contracts, leases, purchases, invoices and shared assets. Do not automatically call it a mature Interface Cooperative. External monetary transactions and internal ITC processes are distinct and must comply with relevant legal and accounting obligations.
 
-The paid O'Leary field lease and paid private gutter-repair service remain euro arrangements in current canon. The treatment of labour on that paid service needs a specific continuity decision during the chapter revision; do not silently convert it into ITC-eligible shared production or alter its accounting.
+The paid O'Leary field lease and paid private gutter-repair service remain distinct euro arrangements. In Chapter Five, Sam and Piotr agree to donate their labour for that one repair; Odd Jobs records the invoice and direct costs, and the surplus supports the greenhouse fund. The job is outside the Shed's shared-work records and predates the pilot, so it is not an ITC event. Pilot ITC applies only to verified operational contribution within activities brought into the pilot, initially the greenhouse and food reserve; do not treat private paid services or earlier donated labour as ITC-eligible by default.
 
 Sam's garage remains his livelihood. O'Driscoll remains an independent hardware business. The pilot does not absorb private businesses, private household work or every neighbourly favour.
 
