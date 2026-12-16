@@ -21,7 +21,7 @@ The aim is to show Ballywobble becoming an early real-world pilot node after the
 - The five-system architecture exists independently of the villagers' local arrangements. The Board, Notebook, Rota, task sheets and work folder predate the pilot and may remain as local views, historical records or paper fallbacks; they are not themselves the complete systems.
 - The Shed is the informal workshop and volunteer network. Ballywobble Odd Jobs is the registered, euro-facing co-operative that holds contracts, leases and shared assets.
 - The existing economy remains present. External euro transactions and internal shared contribution are not interchangeable.
-- O'Leary's lower field is offered under a paid lease, not donated. His private gutter repair is a paid Odd Jobs service. The euro payment enters the co-operative account and, after direct costs, supports the greenhouse project; Sam and Piotr contribute time, not wages or personal work credits.
+- O'Leary's lower field is offered under a paid lease, not donated. His private gutter repair is a paid Odd Jobs service. For that one pre-pilot job, Sam and Piotr explicitly donate their labour; Odd Jobs records the invoice and direct costs in euros, and the surplus supports the greenhouse project. The repair is outside the shared-work records and is not an ITC event.
 - Participation is voluntary. No household rounds, unsolicited welfare checks, pressure to join or assumption that silence means consent.
 - Hob's reluctance to be placed on a standing list remains understated; in Chapter Ten he accepts one bounded maintenance task.
 - The birthday celebration is not conditional on recorded work. Social and cultural life has real costs and deserves a place in planning.
