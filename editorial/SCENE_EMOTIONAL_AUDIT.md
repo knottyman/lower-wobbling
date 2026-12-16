@@ -578,44 +578,44 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 
 ## Interlude 05 — “Mabel's Birthday”
 
-### I5.1 — Sam and Ines plan a dinner
+### I5.1 — Sam and Ines decide to share the month's birthdays
 - **Label:** Quiet / earns its place.
 - **Human focus:** Sam and Ines.
-- **Human purpose / pressure:** They want to celebrate Mabel while anticipating that she will object to the cost and fuss.
-- **Reader gain:** A warm, affectionate setup.
-- **What works and must be protected:** Their shared understanding of Mabel and the recognition that she might enjoy something she would never arrange for herself.
+- **Human purpose / pressure:** They want to celebrate Mabel, while Ines's own twenty-first is only a few weeks away. Ines proposes one monthly supper so she can be included without becoming the sole focus.
+- **Reader gain:** A warm setup that reveals Ines's thoughtfulness and her slight discomfort with being the centre of attention.
+- **What works and must be protected:** The shared understanding of Mabel; Ines's honest reason for suggesting a combined supper; the idea grows from her character rather than appearing as a convenient tradition.
 - **What weakens it, if anything:** Nothing significant.
 - **Recommendation:** Protect.
 - **Confidence / author question:** High confidence.
 
-### I5.2 — Ines's parents price the evening and the group agrees how to pay
+### I5.2 — The first supper is priced and agreed
 - **Label:** Protect.
 - **Human focus:** Ines and her parents, then the group.
-- **Human purpose / pressure:** They want to celebrate Mabel without making Stella's subsidise the occasion or creating an unlimited promise for future events.
+- **Human purpose / pressure:** They want to celebrate both birthdays without making Stella's subsidise the occasion or creating an unlimited promise for future events.
 - **Reader gain:** Hospitality is shown as skilled work with real costs; the village can value a celebration without pretending it is free.
 - **What works and must be protected:** Ines's initial discomfort about payment, her father's “And we have a restaurant,” the full price for food, room and work, and the bounded one-evening agreement.
 - **What weakens it, if anything:** The resource-planning discussion is detailed, but it is rooted in a real social occasion and a potential unfair burden on the café.
 - **Recommendation:** Protect closely.
 - **Confidence / author question:** High confidence.
 
-### I5.3 — The birthday dinner
-- **Label:** Protect.
-- **Human focus:** Mabel, Hob, Ines and the wider group.
-- **Human purpose / pressure:** Mabel is allowed to enjoy an evening without organising, serving or worrying about everyone else.
-- **Reader gain:** This is one of the book's strongest emotional payoffs. It shows what a village is for, not only what it can produce.
-- **What works and must be protected:** Mabel's reaction at the door, her parents' hospitality, the carved wooden bird, Mabel being able to sit and enjoy the evening, and the full payment to Stella's.
+### I5.3 — Mabel and Ines share the birthday supper
+- **Label:** Protect very closely.
+- **Human focus:** Mabel and Ines, with Hob and the wider group.
+- **Human purpose / pressure:** Mabel is allowed to enjoy an evening without organising, serving or worrying about everyone else; Ines is included without being made the sole centre of attention.
+- **Reader gain:** The shared celebration shows what a village is for, not only what it can produce. It also lets Ines experience the hospitality she helped arrange.
+- **What works and must be protected:** Mabel's reaction at the door, her parents' hospitality, Hob's carved wooden bird, the birthday cake and Mabel's dry exchange with Ines, and the full payment to Stella's.
 - **What weakens it, if anything:** Nothing significant.
 - **Recommendation:** Protect very closely.
 - **Confidence / author question:** High confidence.
 
-### I5.4 — The proposed shared birthday supper
-- **Label:** Sound, could deepen.
-- **Human focus:** Ines and the group.
-- **Human purpose / pressure:** Ines wants shared social life to be considered without turning it into an obligation or unpaid labour.
-- **Reader gain:** The book explicitly recognises celebration, welcome and enjoyment as part of community life.
-- **What works and must be protected:** The limits on cost, the choice not to attend, and the line that the work sheets do not decide who deserves a celebration.
-- **What weakens it, if anything:** The scene shifts from the birthday's emotional afterglow into a fairly extended explanation of future social planning. The insight is important, but it risks explaining the point after the reader has already felt it.
-- **Recommendation:** Keep the principle; discuss whether the concluding reflection can be shortened.
+### I5.4 — The evening's afterglow
+- **Label:** Quiet / earns its place.
+- **Human focus:** Ines and her mother, then Ines and Mabel.
+- **Human purpose / pressure:** Ines has to stop organising long enough to receive the care she helped make possible.
+- **Reader gain:** The scene makes clear that shared social life needs practical arrangements, but its value is the people being together.
+- **What works and must be protected:** Her mother's confirmation that the café chose the work with its costs understood; Ines's acceptance that she can be celebrated too; the understated walk home with Mabel.
+- **What weakens it, if anything:** Avoid adding a further explanation of the principle after the evening has already demonstrated it.
+- **Recommendation:** Keep concise; end on the walk home.
 - **Confidence / author question:** High confidence.
 
 ## Chapter Ten — “The Visitors”
