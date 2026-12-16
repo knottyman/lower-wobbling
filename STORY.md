@@ -87,7 +87,7 @@ The pilot operates alongside the existing economy. Euros, suppliers, rent, house
 
 The pilot coordinates the activities the community has chosen to organise through it. It does not absorb Sam's private garage, O'Driscoll's independent hardware business, private household work or every ordinary favour. Participation remains voluntary. People may decline, retain privacy or use outside services without being treated as obstacles to the system.
 
-The paid O'Leary field lease and the paid private gutter-repair service remain distinct euro arrangements. The previous treatment of Sam and Piotr's labour on that paid service must be checked during the chapter revision so that it is not casually relabelled as ITC-eligible shared production. Do not silently change its accounting, payment or ownership implications while revising the pilot scenes; bring any necessary change back for an explicit author decision.
+The paid O'Leary field lease and the paid private gutter-repair service remain distinct euro arrangements. In Chapter Five, Sam and Piotr explicitly agree to donate their labour for that one repair; Odd Jobs records the invoice and costs in its euro accounts, and the surplus supports the greenhouse fund. The repair is outside the Shed's shared-work records and predates the pilot, so it is not an ITC event. During the pilot, ITC applies only to verified operational contribution within activities brought into the pilot, initially the greenhouse and food reserve. Do not treat private paid services or earlier donated labour as ITC-eligible by default.
 
 ### Transition, neighbouring communities and federation
 
