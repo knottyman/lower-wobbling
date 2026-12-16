@@ -1,5 +1,7 @@
 # Unreleased
 
+- Reduced repeated accounting and work-record explanations in Chapter Two. Kept the pub repair's fair-payment question, Mrs Kavanagh's practical two-box envelope, Mabel's concern about conditional access, the naming scene and the first payment. Updated the scene emotional audit and generated website output.
+
 - Tightened Chapter Nine's final Wolesley inspection by removing a repeated inventory and explanation of the separate records. Kept the practical cross-check against the reserve and Ines's clarification that the wider software remains in development. Updated the scene emotional audit and generated website output.
 
 - Reduced Chapter Five's repeated explanations of work records and private-repair accounting. Kept Wolesley's audit, Hob's concise boundary, the paid-work/euro distinction, Gerard's change of perspective and the practical greenhouse feedback loop. Updated the scene emotional audit and regenerated the website output.

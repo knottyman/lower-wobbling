@@ -130,18 +130,18 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** The publican wants a working cooling system and insists that the time spent repairing it should be paid for; Sam is uncomfortable accepting payment.
 - **Reader gain:** A practical success creates a real organisational problem: who receives the money, pays costs and accounts for the work?
 - **What works and must be protected:** Hob correctly diagnoses the pump; the publican refuses to let the work go unpaid; Sam's discomfort; Mrs Kavanagh separates the supplier's bill from the repair payment.
-- **What weakens it, if anything:** The explanation of accounts and work records is lengthy and partly repeated in the following scene. The human disagreement is stronger than the bookkeeping exposition.
-- **Recommendation:** Preserve the problem and character positions; consider reducing duplicated explanation across 2.3 and 2.4.
+- **What changed in the revision:** The later two-box conversation no longer repeats the explanation of the repair payment and supplier bill. The first scene keeps the practical accounting problem; the next scene turns to the purpose of the shared-work records.
+- **Recommendation:** Preserve the publican's insistence on fair payment and Mrs Kavanagh's separation of the two bills. Let the following scene build on that understanding rather than restate it.
 - **Confidence / author question:** High confidence.
 
 ### 2.4 — The envelope diagram and the decision to register Odd Jobs
-- **Label:** Over-explained.
+- **Label:** Sound, could deepen.
 - **Human focus:** Mrs Kavanagh, Mabel, Ines, Sam and Hob.
 - **Human purpose / pressure:** They need a legitimate way to receive and spend the repair income without confusing paid work with shared activity.
 - **Reader gain:** The Shed/Odd Jobs distinction becomes concrete; the name “Ballywobble Odd Jobs” is a good collective character moment.
 - **What works and must be protected:** Mrs Kavanagh's two boxes; Mabel's “we're a group of people who need a greenhouse and have a hundred and forty euro”; the post-office joke; the kitchen clock and cold tea.
-- **What weakens it, if anything:** The chapter explains the same boundary several times in close succession. The registration scene is enjoyable, but the exposition around it can feel like a second lesson.
-- **Recommendation:** Retain the registration and naming scene; discuss a modest trim of repeated explanation rather than removing the practical detail.
+- **What changed in the revision:** The two-box envelope remains, but the conversation now moves directly from the shared-work question to Mabel's concern about conditional access. Repeated explanations of the pub payment, supplier bill and favour records have been condensed.
+- **Recommendation:** Keep the two-box diagram and the naming scene. Their practical and comic details carry the distinction more naturally than a second full explanation.
 - **Confidence / author question:** High confidence.
 
 ### 2.5 — The first payment, the unaffordable glass and Mrs Kavanagh's new Thursday routine
