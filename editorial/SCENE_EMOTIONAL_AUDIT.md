@@ -669,8 +669,8 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** Gerard wants to share what he has learned without pressuring Hob; Hob wants to understand whether a bounded task is safe from becoming a standing obligation.
 - **Reader gain:** Their relationship develops through a private, careful conversation.
 - **What works and must be protected:** The kettle repair, the rain, Gerard's brass screw, and “You can do what you like with that.”
-- **What weakens it, if anything:** Gerard's “three sheds” and fear of being caught short repeat material already established in Chapters Five and Six. This can feel like the same revelation being played again.
-- **Recommendation:** Preserve the quiet conversation, but consider whether it should focus more on what Gerard now understands about Hob, rather than retelling Gerard's own earlier change.
+- **Revision:** Removed the repeated “three sheds”/“caught short” explanation. Gerard's first response is now simply recognition and an offer to speak to Hob; in the shed, he shares the evidence of his changed outlook and explains the bounded nature of a recorded task.
+- **Recommendation:** Preserve the quiet conversation, the kettle repair, the rain, the brass screw and “You can do what you like with that.” Keep Hob's decision his own.
 - **Confidence / author question:** High confidence.
 
 ### 10.5 — Hob accepts one bounded maintenance task
