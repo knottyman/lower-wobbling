@@ -482,6 +482,16 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Recommendation:** Protect.
 - **Confidence / author question:** High confidence.
 
+### 7.5 — A Thursday at Stella's
+- **Label:** New; strengthens the chapter's emotional range.
+- **Human focus:** Mabel, with the wider table as a small ensemble.
+- **Human purpose / pressure:** Mabel wants company without having to attend a meeting, join a club or take responsibility for an organised activity. Other people arrive and leave around their own commitments.
+- **Reader gain:** The reader sees community as something available through ordinary shared spaces and repeated low-pressure encounters, not only through formal affiliation or project work.
+- **What works and must be protected:** Mabel chooses to stay; the café remains a real business; a passing customer can share a table without being recruited or treated as a project participant; Sam leaves for home without guilt.
+- **What weakens it, if anything:** Keep the scene modest. Do not turn Stella's into a free community centre, imply everyone is lonely, or make the group responsible for drawing people into activities.
+- **Recommendation:** Retain as a quiet social scene. It gives the chapter room to breathe and supports the book's emotional purpose without adding an INTEGRAL explanation.
+- **Confidence / author decision:** Proposed in PR for author review.
+
 ### 7.5 — Wolesley inspects the tool library
 - **Label:** Quiet / earns its place.
 - **Human focus:** Wolesley, Sam and Hob.
