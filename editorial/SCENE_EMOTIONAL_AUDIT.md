@@ -269,7 +269,6 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Reader gain:** The practical records and ownership boundary become visible; Wolesley's notebook remains a useful comic device.
 - **What works and must be protected:** The unnamed task, the refusal to list people merely because they might be useful, the ownership page and Wolesley's two uncrossed notes.
 - **What changed in the revision:** The opening still shows the task sheet, the unnamed job, responsibility and the ownership note, but removes the repeated explanation of hours and personal balances. Hob's later exchange now carries the privacy boundary in action.
-- **What works and must be protected:** The unnamed task, the refusal to list people merely because they might be useful, the ownership page and Wolesley's two uncrossed notes.
 - **Recommendation:** Keep the shorter inspection. The practical examples do more work than a full tour of every record rule.
 - **Confidence / author question:** High confidence.
 
@@ -310,7 +309,6 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Reader gain:** The euro boundary is tested rather than merely stated; Gerard's question leads into his own relationship with stored materials.
 - **What works and must be protected:** The agreed scope and price, the payment into the co-op account after direct costs, and the explicit distinction that O'Leary is renting the field rather than donating it.
 - **What changed in the revision:** The invoice and use of the surplus are stated once; Gerard's question now distinguishes paid private work from shared work without repeating the account mechanics.
-- **What works and must be protected:** The agreed scope and price, payment into the co-op account after direct costs, and the explicit distinction that O'Leary is renting the field rather than donating it.
 - **Recommendation:** Preserve the economic boundary, but let the invoice and Gerard's brief exchange carry it.
 - **Confidence / author question:** High confidence.
 
