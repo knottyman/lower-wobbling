@@ -2,7 +2,22 @@
 
 ## Status and purpose
 
-**Historical editorial diagnostic.** This records the chapter-development review discussed with the author on 15 December 2026. A subsequent author decision on the same date supersedes its proto-node assumptions: Ballywobble is to become an early real-world pilot node operating a complete, integrated five-system MVS, built through vertical slices. The diagnostic remains useful for scene strengths and human-purpose observations, but any statement that the village does not operate the full five-system architecture is superseded by STORY.md and editorial/BALLYWOBBLE_MVS_PILOT.md. No story prose is changed by this scan.
+**Historical editorial diagnostic.** This records the chapter-development
+review discussed with the author on 15 December 2026. The subsequent
+author-approved pilot direction supersedes its earlier proto-node assumptions:
+Ballywobble becomes an early real-world pilot node operating a complete,
+integrated five-system MVS, built through vertical slices. The diagnostic
+remains useful for scene strengths and human-purpose observations, but its
+earlier whole-book status descriptions are superseded by STORY.md and
+editorial/BALLYWOBBLE_MVS_PILOT.md.
+
+**Update — 16 December 2026:** the Chapter Ten pilot revision is merged and
+the whole-book alignment audit is complete
+([WHOLE_BOOK_PILOT_ALIGNMENT_AUDIT_2026-12-16.md](WHOLE_BOOK_PILOT_ALIGNMENT_AUDIT_2026-12-16.md)).
+Use that audit for the current cross-document issue list and next steps. This
+scan remains a historical developmental diagnostic, not the current
+description of the manuscript's pilot status. No story prose is changed by
+this scan.
 
 Word counts are approximate indicators of available space, not quality scores. Counts may vary with markup and counting method. Interludes were not individually re-audited.
 
@@ -58,7 +73,15 @@ The larger ambition is to show a credible path towards coordinating more product
 
 ## Agreed working order
 
-The agreed development sequence has now moved through the Drumroe follow-through (PR #74), the Chapter Seven economic tension (PR #76), and the first practical inter-community exchange in Chapters Ten and Eleven (this pass). Donal's future remains open rather than being assigned a business arc. The next substantial task is a whole-book pass to check that CDS, OAD, COS, ITC and FRS form a coherent progression without implying that Ballywobble or Drumroe has implemented the mature architecture.
+The earlier sequence recorded here has since advanced. The Chapter Ten
+revision now establishes Ballywobble's integrated five-system MVS pilot, and
+the whole-book alignment audit (16 December 2026) has checked that status
+against the manuscript's reading order. The remaining development questions
+are narrower: reconcile stale canon and reference wording; resolve the
+epilogue's software-status contradiction; then decide whether an existing
+scene can make one post-pilot feedback loop more tangible. Drumroe remains
+autonomous and has not adopted the MVS. Donal's future remains open rather
+than being assigned a business arc.
 
 The order guides investigation; it is not blanket approval to rewrite chapters. Any further substantive prose change still needs a defined purpose and author approval.
 
