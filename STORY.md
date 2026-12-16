@@ -608,9 +608,17 @@ Roughly two years, plus a prologue frame and an epilogue frame.
   A later discussion considers a modest, visible allowance for shared
   social and cultural occasions, without making attendance compulsory or
   treating hospitality as unpaid work.
-- Ch10: visitors; Andrew's first visit; Hob accepts one bounded maintenance
-  task (after Gerard talks to him); Aoife is stung by the "she's 34" thread
-  (i4) and shares the contact role; the work-record explainer is pinned up.
+- Between i5 and Ch10: after completing simulation testing, the integrated
+  MVS begins its first real-world pilot in Ballywobble. All five systems
+  operate together at minimum functional level. The initial scope is the
+  greenhouse and food reserve only; the pilot does not absorb private work,
+  independent businesses or ordinary village life.
+- Ch10: six weeks into the pilot, Drumroe visitors arrive. Andrew sees the
+  Board as a familiar route into CDS; the group demonstrates the connected
+  systems without claiming they can be copied unchanged. Hob accepts one
+  bounded maintenance task through the pilot's work coordination; Aoife is
+  stung by the "she's 34" thread (i4) and shares the contact role; a pilot
+  scope explainer is pinned up.
 - Ch11: Drumroe; Mary; Niamh; the first Saturday.
 - Ch12: the private delivery note; scaling ≠ copying.
 - Epilogue: Wolesley files the report; the internet moves on; the
@@ -629,7 +637,7 @@ ch8, *after* confrontation in ch3. Gerard gives things away in ch6, *after*
 hoarding in ch1–3, and talks to Hob in ch10. Donal starts training on the
 work records *after* ch6, not before. Aoife shares the contact role *after* i4,
 not before. The ownership note exists from between ch4 and ch5 onward.
-The work-record explainer exists from ch10 onward. Mabel turns 72 in the birthday interlude between ch9 and ch10.
+The pilot begins after the birthday interlude and before ch10; by the visitors' arrival it has been operating for six weeks. The work-record explainer is replaced by a pilot-scope explainer in ch10. Mabel turns 72 in the birthday interlude between ch9 and ch10.
 
 ## Recurring motifs (use sparingly; they are seasoning, not structure)
 
