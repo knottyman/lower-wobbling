@@ -492,7 +492,7 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Recommendation:** Retain as a quiet social scene. It gives the chapter room to breathe and supports the book's emotional purpose without adding an INTEGRAL explanation.
 - **Confidence / author decision:** Proposed in PR for author review.
 
-### 7.5 — Wolesley inspects the tool library
+### 7.6 — Wolesley inspects the tool library
 - **Label:** Quiet / earns its place.
 - **Human focus:** Wolesley, Sam and Hob.
 - **Human purpose / pressure:** Wolesley wants to understand ownership and responsibility where tools are shared.
