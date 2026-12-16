@@ -842,7 +842,13 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 4. **Ordinary social life has real value.** The tea scenes, McKenna's shop, the harvest, Mabel's birthday and the closing moments are not decorative. The birthday dinner is especially important because Mabel gets to enjoy an evening without organising it.
 5. **The economic world remains present.** Euros, invoices, rent, suppliers, household bills, Sam's garage and O'Driscoll's mortgage keep the village from floating free of material reality.
 6. **The outsider perspectives are varied.** Wolesley, O'Driscoll, Andrew, McKenna, the online commenters and Drumroe each see different aspects. The story is strongest when their questions are allowed to be partly right.
-7. **The transition remains incomplete.** The Board, Notebook, Rota, work folder and reviews are partial local practices, not a claim that Ballywobble has implemented all five systems or mature ITC.
+7. **The wider transition remains incomplete, but Ballywobble's local status
+changes during the novel.** In the pre-pilot chapters, the Board, Notebook,
+Rota, work folder and reviews are partial local practices, not the complete
+INTEGRAL systems. After the pilot begins, Ballywobble operates the integrated
+five-system MVS at minimum functional capability, initially for the
+greenhouse and food reserve. This is not a mature node or mature ITC
+implementation, and it does not mean Drumroe has adopted the system.
 
 ## Main rhythm risks
 
