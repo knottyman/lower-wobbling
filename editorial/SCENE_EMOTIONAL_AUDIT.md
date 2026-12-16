@@ -637,8 +637,9 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** Andrew wants to understand who is responsible; the group needs to choose a time that fits the people who actually keep the repair benches running.
 - **Reader gain:** A different outsider's assumptions are tested against a small practical decision; Aoife's distinction between answering the phone and being in charge is useful.
 - **What works and must be protected:** The Tuesday decision is based on actual availability; the Board remains a familiar human-facing route into CDS; “It told Mabel”; Sam accepts responsibility for the faulty door.
-- **What weakens it, if anything:** The gauge/small-group sequence repeats the Chapter Four pattern. It is a useful variation, but the scene should not feel like a second demonstration of the same mechanism. Keep the system in the background once the practical choice is clear.
-- **Recommendation:** Retain the human conflict and Andrew's changed perspective; consider reducing the repeated mechanics.
+- **What weakens it, if anything:** The original wording made the gauge appear to advance automatically, and the escalating sequence repeated the Chapter Four demonstration.
+- **Revision:** Mabel now manually marks the discussion ANNOYED after the same points continue to repeat. The scene does not replay the timer-driven escalation; the availability check carries the practical decision.
+- **Recommendation:** Retain the human conflict and Andrew's changed perspective. Keep the gauge as a facilitator-operated prompt, not an automatic measurement or decision.
 - **Confidence / author question:** High confidence.
 
 ### 10.2 — The data-centre discussion
