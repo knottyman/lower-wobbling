@@ -132,15 +132,22 @@ coordination or federation. `STORY.md` remains the authority for canon.
 Any change to established mechanics or unresolved story decisions requires
 the author's approval.
 
-**Where Ballywobble sits in the transition:** the Shed and Odd Jobs are best
-understood as a substantial **proto-node**, not a completed INTEGRAL node or
-a miniature version of the finished system. The village has moved beyond
-informal mutual aid: it has a cooperative, a Board, shared designs and
+**Where Ballywobble sits in the transition:** the novel follows two distinct
+stages. Before the pilot, the Shed and Odd Jobs develop substantial
+**proto-node foundations**: a cooperative, a Board, shared designs and
 records, work groups, practical task and maintenance records, and reviews.
-But these are local, partial arrangements. They do not yet provide the full
-protocols, interoperability, context-weighted ITC valuation or integrated
-feedback architecture described in the white paper. Do not assign Ballywobble a later formal stage
-or imply that it has switched systems.
+At that stage these are local, partial arrangements. They do not yet provide
+the full protocols, interoperability, context-weighted ITC valuation or
+integrated feedback architecture described in the white paper.
+
+After the MVS has been built and tested in simulation, the village enters an
+early real-world pilot. From that point, Ballywobble operates a complete,
+integrated five-system MVS at minimum functional capability. It is an early
+pilot node, not a mature or fully developed node. The first operational scope
+is the greenhouse and food reserve; the pilot does not absorb every village
+activity or replace the surrounding economy. Preserve the distinction
+between the pre-pilot foundations in the early chapters and the integrated
+system operating later in the novel.
 
 The transition is gradual and function-led. Each system becomes more
 structured only when the work creates a real need for it; the group can
