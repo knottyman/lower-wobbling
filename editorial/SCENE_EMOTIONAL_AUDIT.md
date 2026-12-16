@@ -263,7 +263,7 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 ## Chapter Five — “The Work Records”
 
 ### 5.1 — Wolesley examines the work folder and ownership note
-- **Label:** Over-explained.
+- **Label:** Sound, could deepen.
 - **Human focus:** Wolesley, Ines and Mrs Kavanagh.
 - **Human purpose / pressure:** Wolesley needs to establish what is recorded, who is responsible and whether the cooperative's arrangements are accountable.
 - **Reader gain:** The practical records and ownership boundary become visible; Wolesley's notebook remains a useful comic device.
