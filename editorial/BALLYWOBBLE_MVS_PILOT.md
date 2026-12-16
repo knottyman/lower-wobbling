@@ -39,6 +39,16 @@ The two activities share relevant information. The reserve depends on growing an
 
 Not every village activity is digitised. Private work, ordinary favours, social conversation and independent businesses remain outside the pilot unless a specific activity is freely and legitimately brought into its scope.
 
+## Node organisation and scope
+
+The MVS supports Ballywobble as a node, not merely two isolated projects.
+
+- The **Shed** is part of the node's working organisation: its shared workshop, tool library, repair evenings and agreed shared tasks sit within the node's cooperative activity. CDS supports decisions affecting that activity; COS helps coordinate agreed work and shared resources. Familiar paper surfaces such as the Board and Rota can remain useful interfaces or handover views.
+- **Ballywobble Odd Jobs** is the co-operative's euro-facing organisation. It handles contracts, purchases, invoices, leases and common operating costs. Income from its work supports the Shed, greenhouse, food reserve and other shared node activity after direct costs and ordinary expenses. Euro income is not ITC and must remain separately accounted for.
+- The **greenhouse and food reserve** are the first substantial activities to exercise the complete five-system loop together. They are the first full operational vertical slices, not the only activities that belong to the node.
+- Node-level decisions and coordination can support other shared Shed activity without pretending every activity has the same data coverage or maturity. Governance and deliberation do not earn ITCs; verified operational contribution in agreed cooperative activity may be recognised under the ITC rules.
+- Independent businesses, private household work, ordinary favours and social conversation remain distinct unless a specific activity is freely and legitimately brought into cooperative work. The MVS is not a mandate to digitise every part of village life.
+
 ## ITC safeguards and limits
 
 The pilot uses genuine ITC principles, not a renamed timebank or a personal work ledger:

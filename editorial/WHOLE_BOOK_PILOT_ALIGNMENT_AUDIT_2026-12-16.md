@@ -62,6 +62,18 @@ The final test is not whether every scene explains the framework. It is whether 
 | ITC — Integral Time Credits | A verified operational contribution in the pilot; non-wage, non-public-score and non-transferable safeguards are explained. | Understandable at the level needed for this story. Do not invent formulas or imply access to essentials is earned. |
 | FRS — Feedback and Review System | Storm and reserve learning before the pilot; the vent-maintenance loop and its provisional outcome during the pilot. | Sufficient. The outcome is already shown in Chapter Ten; no extra demonstration is required. |
 
+## Node scope and economic boundary review — 16 December 2026
+
+A focused read of Chapters Ten and Eleven confirms that Drumroe is not a copy of Ballywobble. Its starting problem is distribution and access to surplus food, not local growing infrastructure. Mary protects recipients' dignity and privacy; Niamh protects the limits of her farm's capacity; Andrew's preference for clear responsibility is useful but can become over-formal. The one-Saturday crate loan, uncertain crop note and three-week trial preserve local autonomy. No Chapter Eleven rewrite is currently justified.
+
+The Chapter Ten scope correction distinguishes the **node** from its first **operational vertical slices**. The MVS supports Ballywobble as a node. The Shed is part of its working organisation: its workshop, shared tools, repair evenings and agreed shared tasks are not outside the MVS. The Board provides a familiar route into CDS for node-level decisions; the Shed's paper Rota is a practical view of work coordinated through COS. Odd Jobs is the co-operative's euro-facing organisation, handling contracts, purchases, invoices and common costs. Its income supports the Shed, greenhouse, food reserve and other shared node activity after direct costs and ordinary operating expenses.
+
+The greenhouse and food reserve remain the first substantial activities to exercise the complete five-system loop together. This does not mean every conversation, favour, household activity or independent business is digitised or brought into cooperative production. Governance and deliberation do not earn ITCs; verified operational contribution in shared cooperative activity may be recognised under the agreed ITC rules. Private household work, independent businesses and ordinary favours remain distinct unless a specific activity is freely and legitimately brought into the node's cooperative work.
+
+The economic boundary is now clear enough for the current manuscript. Chapter Two explicitly has the publican's €140 offered towards the Shed, and the later accounting discussion places cooperative job income in the co-op's account for shared work and costs, not in Sam's or Hob's pockets as personal wages. Odd Jobs' euro income is distinct from ITC; the two must not be conflated. The greenhouse fund is one use of the co-operative's surplus, not the only purpose of Odd Jobs income.
+
+Drumroe's food trial remains a short, voluntary experiment using surplus produce and volunteer delivery capacity. It does not claim to replace wages or guarantee a permanent free service; Chapter Twelve's continuing coordination burden remains important. Transport costs and longer-term funding need not be invented for a three-week trial, but should become visible if the arrangement is ever extended.
+
 ## Material to protect
 
 - The opening village scenes and the dry, affectionate tone.
