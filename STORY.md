@@ -255,7 +255,7 @@ meetings and is, by ch4, effectively chairing them; the gap between what
 she says and what she does is deliberate and is a running joke. Do not
 resolve it by having her admit it.
 
-**Ines Pereira** (20, environmental science student, Portuguese-West Cork, parents
+**Ines Pereira** (20 at the start of the story; turns 21 in the birthday interlude; environmental science student, Portuguese-West Cork, parents
 run Stella's café). The systems mind. Fairly attractive in an understated,
 natural way, with an observant, knowing expression and a persuasive look
 that can make someone feel their arm has been twisted before they quite
@@ -610,11 +610,12 @@ Roughly two years, plus a prologue frame and an epilogue frame.
   backup and training to the Rota, and records the local design changes.
   Wolesley's final visit examines how stock, work and maintenance records
   are checked against the actual reserve before he files his report.
-- Interlude i5: Mabel turns 72. Her birthday dinner at Stella's is paid for
-  collectively by those attending; Stella's receives its full agreed price.
-  A later discussion considers a modest, visible allowance for shared
-  social and cultural occasions, without making attendance compulsory or
-  treating hospitality as unpaid work.
+- Interlude i5: Mabel turns 72 and Ines turns 21 a few weeks later.
+  Ines suggests one monthly birthday supper so the attention is shared rather
+  than focused solely on her; the first gathering celebrates both of them at
+  Stella's. Those attending share the cost and Stella's receives its full
+  agreed price. The event is voluntary and bounded, not an automatic promise
+  that every birthday will become a restaurant night.
 - Between i5 and Ch10: after completing simulation testing, the integrated
   MVS begins its first real-world pilot in Ballywobble. All five systems
   operate together at minimum functional level. The initial scope is the
@@ -644,7 +645,7 @@ ch8, *after* confrontation in ch3. Gerard gives things away in ch6, *after*
 hoarding in ch1–3, and talks to Hob in ch10. Donal starts training on the
 work records *after* ch6, not before. Aoife shares the contact role *after* i4,
 not before. The ownership note exists from between ch4 and ch5 onward.
-The pilot begins after the birthday interlude and before ch10; by the visitors' arrival it has been operating for six weeks. The work-record explainer is replaced by a pilot-scope explainer in ch10. Mabel turns 72 in the birthday interlude between ch9 and ch10.
+The pilot begins after the birthday interlude and before ch10; by the visitors' arrival it has been operating for six weeks. The work-record explainer is replaced by a pilot-scope explainer in ch10. Mabel turns 72 and Ines turns 21 in the shared birthday supper between ch9 and ch10.
 
 ## Recurring motifs (use sparingly; they are seasoning, not structure)
 
