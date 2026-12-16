@@ -263,13 +263,13 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 ## Chapter Five — “The Work Records”
 
 ### 5.1 — Wolesley examines the work folder and ownership note
-- **Label:** Over-explained.
+- **Label:** Sound, could deepen.
 - **Human focus:** Wolesley, Ines and Mrs Kavanagh.
 - **Human purpose / pressure:** Wolesley needs to establish what is recorded, who is responsible and whether the cooperative's arrangements are accountable.
 - **Reader gain:** The practical records and ownership boundary become visible; Wolesley's notebook remains a useful comic device.
 - **What works and must be protected:** The unnamed task, the refusal to list people merely because they might be useful, the ownership page and Wolesley's two uncrossed notes.
-- **What weakens it, if anything:** The scene is largely a question-and-answer tour of the records. It repeats several distinctions already established in Chapters One and Two.
-- **Recommendation:** Retain the audit encounter, but discuss reducing repeated explanation and allowing a practical incident or disagreement to carry more of the information.
+- **What changed in the revision:** The opening still shows the task sheet, the unnamed job, responsibility and the ownership note, but removes the repeated explanation of hours and personal balances. Hob's later exchange now carries the privacy boundary in action.
+- **Recommendation:** Keep the shorter inspection. The practical examples do more work than a full tour of every record rule.
 - **Confidence / author question:** High confidence.
 
 ### 5.2 — Hob declines a standing list
@@ -308,8 +308,8 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** They need to price and deliver O'Leary's private repair without misrepresenting it as a shared contribution; Gerard questions what the arrangement means.
 - **Reader gain:** The euro boundary is tested rather than merely stated; Gerard's question leads into his own relationship with stored materials.
 - **What works and must be protected:** The agreed scope and price, the payment into the co-op account after direct costs, and the explicit distinction that O'Leary is renting the field rather than donating it.
-- **What weakens it, if anything:** The distinction is explained several times, and the scene carries a heavy load of accounting exposition.
-- **Recommendation:** Keep the economic arrangement intact; consider whether one explanation can do the work of several.
+- **What changed in the revision:** The invoice and use of the surplus are stated once; Gerard's question now distinguishes paid private work from shared work without repeating the account mechanics.
+- **Recommendation:** Preserve the economic boundary, but let the invoice and Gerard's brief exchange carry it.
 - **Confidence / author question:** High confidence.
 
 ### 5.6 — The trailer commitment, Sam's garage and Gerard's stores
