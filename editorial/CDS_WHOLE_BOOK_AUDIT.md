@@ -2,15 +2,15 @@
 
 ## Status and purpose
 
-**Audit complete; recommendations only. No story prose or canon is changed by this document.**
+**Historical diagnostic — 14 December 2026. Recommendations only; no story prose or canon is changed by this document.** The subsequent author-approved pilot direction, chapter revisions and 16 December whole-book pilot-alignment audit supersede this document as a description of current manuscript status. Its framework notes and scene observations may still be useful, but its gaps, priorities and revision sequence are not a live task list. Check `STORY.md` for canon and `editorial/WHOLE_BOOK_PILOT_ALIGNMENT_AUDIT_2026-12-16.md` for the latest whole-book checkpoint before proposing further changes.
 
-This review examines how *The Greenhouse at Ballywobble* currently depicts the Collaborative Decision System (CDS) described by INTEGRAL. It is intended to guide the next author-approved revision. It is not a proposal to turn every village conversation into a formal decision procedure.
+This review examines how *The Greenhouse at Ballywobble* depicts the Collaborative Decision System (CDS) described by INTEGRAL. It is not a proposal to turn every village conversation into a formal decision procedure.
 
 The governing editorial test remains:
 
 > Does this change make the INTEGRAL model more convincing without making the village or its people less believable?
 
-Ballywobble is a substantial but incomplete proto-node. Its Board and local practices should show recognisable beginnings of CDS, not a fully implemented version.
+Ballywobble is now an early real-world pilot node with a complete, integrated five-system MVS at minimum capability. The Board and earlier local practices belong to the pre-pilot history; they should not be mistaken for the operating CDS.
 
 ## Overall assessment
 
