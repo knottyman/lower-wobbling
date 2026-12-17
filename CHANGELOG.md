@@ -1,5 +1,8 @@
 # Unreleased
 
+- Updated the INTEGRAL ideas register to distinguish Ballywobble's pre-pilot proto-node foundations, current early real-world pilot and mature/federated stages. Corrected stale wording implying the current story remains only a proto-node, and clarified that minimum viable ITC is already part of the pilot while housing remains beyond its capacity. No story prose or canon changed.
+
+
 - Completed an ordinary-life visibility review across the manuscript, checking family, paid work, education, local businesses, rest and social life outside the cooperative. Confirmed Sam's garage/family balance is already well grounded; identified one light-touch future opportunity to make Ines's college life concrete. No story prose or generated website output changed.
 
 
