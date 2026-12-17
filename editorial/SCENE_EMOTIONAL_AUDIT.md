@@ -944,3 +944,8 @@ These are deliberately modest additions. Sam's garage and family commitments, Mr
 ## Relationship interaction follow-up — Chapter Four
 
 A small exchange was added between Piotr and Gerard during the greenhouse design review. Gerard's two salvaged windows are treated as useful material with their own condition and dimensions, not as anonymous stock. Piotr asks to inspect the frames before deciding how they might be used; Gerard is willing to show them but does not surrender them before the assessment. The exchange gives both men a distinct position—Piotr's buildability and maintenance judgement, Gerard's attachment to sound materials—without turning their difference into a quarrel or changing ownership, permission or project commitments.
+
+
+## Relationship interaction follow-up — Chapter Ten
+
+The contact-phone discussion now includes Piotr and Tunde directly. They make the limits of their availability explicit, agree that the phone should be handed over rather than treating one person as permanently on call, and clarify that the contact number is not an emergency service. Aoife retains agency in the arrangement and contributes the practical boundary about messages. The exchange gives the shared role a human handover without turning it into a formal management subplot.
