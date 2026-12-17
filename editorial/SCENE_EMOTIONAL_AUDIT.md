@@ -80,14 +80,14 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Confidence / author question:** High confidence.
 
 ### 1.5 — The first work grid and the later conversation at Stella's
-- **Label:** Sound, could deepen.
-- **Human focus:** Ines, Mabel and Sam, with two other women joining the conversation.
-- **Human purpose / pressure:** Ines wants a practical way to organise agreed work without turning ordinary favours into obligations; Sam wants to know whether a list will interfere with his family and garage commitments.
-- **Reader gain:** The work-record idea emerges from the raised beds, and the women at the next table show that useful connections can arise without formal enrolment.
-- **What works and must be protected:** “It isn't a promise that your life has to move out of the way”; the sewing machine and Bandon lift; Mabel's relief that no form is needed for the coat. Hob is correctly not entered as a volunteer merely because he repaired a toaster.
-- **What weakens it, if anything:** The framework reference can briefly interrupt the warm, intimate scene if it reads like a technical briefing.
-- **Revision:** The explanation has been reduced to a short account of what the five connected systems link together. Ines's interest in the developing software now gives the reader a quiet forward glance, while Ballywobble's bucket, notebook and agreed tasks remain clearly pre-pilot foundations.
-- **Recommendation:** Protect the scene and keep the framework reference brief. Do not introduce the working MVS or pilot mechanics this early; they belong to the later transition in the story.
+- **Label:** Strengthened.
+- **Human focus:** Mabel, Sam and Ines, with two other women joining the conversation.
+- **Human purpose / pressure:** Mabel wants the remembered habit of practical neighbourly help to feel possible again without pretending people have unlimited time. Sam sees value in helping Mabel and Ines get their food-growing effort started, but needs his garage and family commitments respected. Ines wants a practical way to track agreed work without turning ordinary favours into obligations.
+- **Reader gain:** The reader sees the idea of mutual help pass naturally from remembered village life into a small present-day possibility. The café regulars respond with offers that suit their own circumstances, rather than appearing as recruits to a scheme.
+- **What works and must be protected:** The renewed reference to Christy and the woman who mended coats; Sam's plain recognition that growing some food is worth helping with; the sewing-machine owner's wish to use a neglected skill again; the Bandon lift as company for the driver as well as transport for a passenger; “It isn't a promise that your life has to move out of the way”; Mabel's relief that no form is needed for the coat. Hob is correctly not entered as a volunteer merely because he repaired a toaster.
+- **What weakened the earlier version:** The café scene moved from thanking Sam to explaining the list before the emotional idea from the tea conversation had been carried forward. The two offers could consequently feel convenient rather than prompted by the conversation.
+- **Revision:** Mabel and Sam briefly recall Christy and the sewing woman, acknowledge that people are busy, and make room for help that is offered when someone can manage it. Sam's reason for helping is kept modest and specific: he thinks growing some of their own food is worthwhile. The sewing-machine owner has her own reason to use the machine again; the Bandon driver benefits from company. Ines's list remains a record of agreed bed jobs, not a list of people available to be called upon.
+- **Recommendation:** Protect the modest scale. Do not turn these first offers into a formal village network or imply that Sam has agreed to regular growing work.
 - **Confidence / author question:** High confidence.
 
 ## Interlude 01 — Ballywobble Noticeboard
