@@ -8,8 +8,8 @@ Retain ideas without forcing them into the manuscript. The village and its peopl
 
 For each idea, assess:
 - **Need:** What real need, frustration or opportunity does it address?
-- **INTEGRAL connection:** Which systems might be involved—CDS (decision-making), OAD (open and shared design), ITC (the mature contribution/access model), COS (production coordination) and FRS (feedback and review)?
-- **Transition stage:** Is it plausible for Ballywobble as an early proto-node, a later node, or only a mature federated network?
+- **INTEGRAL connection:** Which systems might be involved—CDS (decision-making), OAD (open and shared design), ITC (verified contribution/access signals, implemented at minimum capability in the pilot), COS (production coordination) and FRS (feedback and review)?
+- **Transition stage:** Is it plausible for Ballywobble's pre-pilot proto-node foundations, its early real-world pilot at minimum capability, or only a mature federated network?
 - **Human story:** Who cares? Who might disagree, benefit, be inconvenienced or bear a cost?
 - **Constraints:** Time, skills, money, ownership, insurance, energy, materials, maintenance, privacy, accessibility and ecological effects.
 - **Story footprint:** Full scene, short exchange, passing detail, background, appendix/companion, or leave out.
@@ -23,7 +23,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 2. **No magic abundance.** Shared organisation does not remove scarcity, difficult choices, maintenance, delays or physical limits.
 3. **Voluntary participation.** Cooperation should be useful, not compulsory. People may decline, prefer privacy or choose an independent route without punishment or exclusion from essentials.
 4. **Respect ordinary preferences.** Efficiency is not the only human value. Convenience, privacy, quiet, autonomy, family commitments and pleasure matter.
-5. **Keep the transition credible.** Ballywobble is an early, hybrid proto-node alongside the ordinary euro economy and public services. Do not portray it as a complete implementation of the five systems.
+5. **Keep the transition credible.** Ballywobble progresses from substantial proto-node foundations to an early real-world pilot with a complete, integrated five-system MVS at minimum functional capability. The pilot operates alongside the ordinary euro economy and public services; do not mistake minimum viable completeness for a mature node or a completed wider transition.
 6. **Distinguish shared from private activity.** Clarify who owns assets, pays costs, carries risk, does the work and decides how any surplus is used.
 7. **Show trade-offs honestly.** Private business, public service, cooperative and shared arrangements each have advantages and limitations.
 8. **Do not overclaim efficiency.** Coordination may reduce duplication, but results depend on good information, competent organisation, accountability and context.
@@ -174,7 +174,7 @@ Entries are exploratory prompts, not approved plot decisions. Do not silently co
 4. What does it cost in money, time, skill, energy, maintenance or attention?
 5. Who owns it, maintains it, decides access and carries risk?
 6. Could an independent person or business reasonably choose a different arrangement?
-7. Are we showing a partial proto-node practice or claiming a mature INTEGRAL capability?
+7. Are we showing a pre-pilot proto-node practice, the early real-world pilot at minimum capability, or claiming a mature/federated capability?
 8. Would a brief background detail do the job better than a scene?
 9. Does this repeat a system explanation or problem-agreement-record pattern used nearby?
 10. Would removing it make the village or the reader's understanding poorer?
