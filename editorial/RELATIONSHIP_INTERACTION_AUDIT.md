@@ -71,6 +71,30 @@ The audit favours existing dynamics over manufactured pairings. It does not requ
 
 **Keep:** Let Andrew remain capable of learning without making him a convert or a fool. His preference for clear responsibility can sometimes expose a genuine weakness, especially around handovers and continuity.
 
+## Drumroe relationships to protect
+
+A later read of Chapters Eleven and Twelve found several relationships that already work well. They should be treated as strengths to preserve, not invitations to add more dialogue.
+
+### Mary and Andrew — care and accountability in productive tension
+
+Mary protects the dignity and privacy of people receiving deliveries. Andrew wants clear responsibility, reliable handovers and a record of what has happened. Neither position is a caricature: Mary's concern could leave too much dependent on her memory, while Andrew's wish for clarity could expose information that does not belong on a public rota.
+
+Their best moments are where each adjusts without surrendering the underlying concern. Mary acknowledges that Andrew's sheet is useful; Andrew crosses out a name he had begun to add before agreement. In Chapter Twelve, he recognises that the private-note process must not depend on Mary alone.
+
+**Keep:** Their ability to challenge and learn from each other. Do not turn Andrew into a bureaucrat or Mary into an opponent of records. The remaining handover burden is intentionally unresolved.
+
+### Mary and Niamh — two different boundaries
+
+Mary is concerned about how help is offered and how recipients are treated. Niamh is willing to contribute produce but does not want that contribution to become an unpaid coordinating role or a fixed supply promise. Their boundaries are different but compatible: one protects the people receiving food; the other protects the grower and the reality of seasonal work.
+
+**Keep:** The arrangement that lets Niamh contribute without joining the rota, and Mary's insistence that households choose for themselves. There is no need to invent a disagreement between them.
+
+### Ines and Niamh — local knowledge travels both ways
+
+Ines brings design and growing information gathered through wider networks. Niamh brings situated knowledge of what actually comes ready on her ground, and is frank that advice is plentiful while time to test it is not. Ines accepts a rough crop note without turning it into a guaranteed supply schedule.
+
+**Keep:** The exchange as mutual learning, not an expert teaching a novice. Niamh is not a data source for Ballywobble; Drumroe decides what it shares and what it does with the information.
+
 ## Wider pattern
 
 The strongest relationships in the manuscript are those where practical work reveals something personal:
@@ -81,7 +105,7 @@ The strongest relationships in the manuscript are those where practical work rev
 - Aoife realises that a public-facing role can become an unasked-for identity.
 - Sam's repair knowledge and Ines's design knowledge correct one another.
 
-The thinner relationships are not necessarily bad; several simply have fewer opportunities to interact directly. Piotr and Gerard are the clearest case where a small exchange could add texture. Tunde and Aoife have a meaningful shared responsibility, but the handover itself is mostly offstage.
+The earlier follow-up targets have now been addressed in focused scene revisions: Piotr and Gerard's materials discussion has a practical continuation; Aoife, Piotr and Tunde share the contact-phone handover on the page; and Sam and Ines learn from one another during the greenhouse build. Chapters Eleven and Twelve also contain strong Drumroe relationships, documented above. There is no obvious need to manufacture another pairing simply to fill the audit.
 
 ## Editorial guardrails for the next scene pass
 
@@ -95,6 +119,6 @@ The thinner relationships are not necessarily bad; several simply have fewer opp
 
 ## Recommended next work
 
-The best next step is a **small interaction pass**, not a manuscript-wide rewrite. Start with Piotr and Gerard in a scene where materials or maintenance are already under discussion, and let their different practical instincts meet directly. Then revisit the Aoife/Piotr/Tunde contact arrangement only if the story naturally returns to it. Leave Mabel/Ines, Gerard/Hob and Mrs Kavanagh/Mabel largely alone; those relationships already carry emotional weight.
+The first relationship pass is now complete. The next useful step is not another round of added dialogue, but a **whole-book relationship rhythm review**: check that these moments are spaced naturally, that no character becomes the automatic teacher or problem-spotter, and that ordinary family, work and social life remain visible. Protect the established Mabel/Ines, Gerard/Hob, Mrs Kavanagh/Mabel and Drumroe dynamics unless a later scene creates a genuine need to revisit them.
 
 The test for each change is simple: does the interaction make both people more particular, and does it leave the village feeling more inhabited? If it merely adds dialogue, leave it out.
