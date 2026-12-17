@@ -4,7 +4,7 @@
 
 ## Overall finding
 
-The manuscript now presents a coherent progression from Ballywobble's early local arrangements to an early real-world pilot of a complete, integrated five-system Minimum Viable System (MVS). The pilot is deliberately limited to the greenhouse and food reserve, and all five systems operate together at minimum functional capability. The surrounding village economy and ordinary community life remain outside its scope.
+The manuscript now presents a coherent progression from Ballywobble's early local arrangements to an early real-world pilot of a complete, integrated five-system Minimum Viable System (MVS). The MVS supports the node's shared cooperative organisation, including the Shed's workshop, tool library, repair evenings and agreed shared tasks. The greenhouse and food reserve are the first substantial activities to exercise the complete five-system loop together. Private work, household activity, ordinary favours, social conversation and independent businesses remain outside the pilot unless a specific activity is freely and legitimately brought into cooperative work; the wider euro economy and public services remain in place.
 
 The earlier version of this audit identified contradictions that have since been corrected in the canon, chapter guide, epilogue and appendix. Those findings should not be carried forward as current defects. The remaining work is a restrained clarity and continuity pass, not another structural rewrite.
 
@@ -20,13 +20,11 @@ The earlier version of this audit identified contradictions that have since been
 - The data-centre and employment concerns remain a brief, unresolved glimpse of wider pressures, not a competing AI plot.
 - The understated ending leaves practical questions open rather than declaring the model a success everywhere.
 
-## Remaining work
+## Final checks and completed clarifications
 
-### 1. Clarify the Drumroe software reference in Chapter Twelve
+### 1. Drumroe software reference — completed
 
-The paper delivery trial is clear and grounded. The phrase "unfinished project" could nevertheless be read as suggesting that Ballywobble's MVS itself is unfinished, when the pilot is already operating. The small prose clarification in Chapter Twelve states that any future software for Drumroe would need appropriate privacy controls, while Ballywobble's existing MVS remains in use for its own two projects and has not been adopted by Drumroe.
-
-This is a clarification of scope, not a new privacy capability or a change to Drumroe's decision.
+Chapter Twelve now states that any software Drumroe might choose to use would need appropriate privacy controls, while Ballywobble's MVS is already operating for its greenhouse and food reserve and has not been adopted by Drumroe. The paper trial remains Drumroe's own arrangement. This is a clarification of scope, not a new privacy capability or a change to Drumroe's decision.
 
 ### 2. Confirm ITC remains understandable without a lecture
 
@@ -36,7 +34,7 @@ The reader-facing test is simple: ITC should be understood as part of the pilot'
 
 ### 3. Preserve the euro and contribution boundary
 
-Resolved in this pass. Chapter Five now states that Sam and Piotr explicitly donate their labour for this one private repair. Odd Jobs records the invoice and costs in euros; after direct costs, the surplus supports the greenhouse fund. The job is outside the shared-work records and predates the pilot, so it is not an ITC event. The pilot's ITC applies only to verified operational contribution within the activities brought into the pilot, initially the greenhouse and food reserve.
+Resolved in this pass. Chapter Five now states that Sam and Piotr explicitly donate their labour for this one private repair. Odd Jobs records the invoice and costs in euros; after direct costs, the surplus supports the greenhouse fund. The job is outside the shared-work records and predates the pilot, so it is not an ITC event. The pilot's ITC applies to verified operational contribution within shared cooperative activity brought into the node's MVS. The greenhouse and food reserve are the first substantial full vertical slices; the Shed's agreed shared operational work is also within the node-level organisation. Private services and earlier donated labour are not ITC events.
 
 ### 4. Final continuity and voice pass — completed 16 December 2026
 
@@ -46,7 +44,7 @@ Two narrow corrections were justified:
 - **Chapter One:** corrected a doubled closing quotation mark in Sam's line and restored the established spelling **Christy**.
 - **Chapter Four:** clarified the Wolesley flash-forward as a later visit, rather than saying he visited only when he eventually arrived. This avoids implying that the scene is his first visit after his earlier appearances.
 
-The sweep found no reason for another structural rewrite or explanatory scene. The manuscript's key boundaries remain consistent: the early village arrangements precede the integrated pilot; the MVS is limited to the greenhouse and food reserve; ITC does not turn contribution into a condition for essential goods; euro-facing business remains separate; Sam's garage and family commitments remain real constraints; Michael remains independent; participation is voluntary; and Drumroe's paper trial remains its own arrangement.
+The sweep found no reason for another structural rewrite or explanatory scene. The manuscript's key boundaries remain consistent: the early village arrangements precede the integrated pilot; the MVS supports the node's shared cooperative organisation, with the greenhouse and food reserve as its first substantial end-to-end vertical slices; ITC does not turn contribution into a condition for essential goods; euro-facing business remains separate; Sam's garage and family commitments remain real constraints; Michael remains independent; participation is voluntary; and Drumroe's paper trial remains its own arrangement.
 
 Wolesley's visits are still presented as a series of brief narrative references rather than a dated itinerary. No additional visit dates or exact sequence have been invented to make the prose appear more precise than the story establishes.
 
