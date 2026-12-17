@@ -1,5 +1,8 @@
 # Unreleased
 
+- Completed an ordinary-life visibility review across the manuscript, checking family, paid work, education, local businesses, rest and social life outside the cooperative. Confirmed Sam's garage/family balance is already well grounded; identified one light-touch future opportunity to make Ines's college life concrete. No story prose or generated website output changed.
+
+
 - Completed a whole-book relationship rhythm review across the manuscript and interludes. Recorded what is working, protected relationship dynamics, checked the recent Chapter Six additions, and identified Sam's family life and Ines's college/future as light-touch areas to keep in view. No story prose, canon or generated website output changed.
 
 
