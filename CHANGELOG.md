@@ -1,5 +1,7 @@
 # Unreleased
 
+- Extended the relationship interaction audit with the established Mary–Andrew, Mary–Niamh and Ines–Niamh dynamics in Drumroe. Updated the next-step recommendation to close the first focused interaction pass and favour a whole-book relationship rhythm review over manufactured pairings.
+
 - Followed through on Gerard's offer of two salvaged windows in Chapter Six: Piotr checks and fits the old frames with Gerard's help, giving their Chapter Four exchange a practical payoff. Updated the scene emotional audit.
 
 - Added a brief Chapter Six exchange in which Sam's garage experience helps Ines account for future maintenance access in the greenhouse design. Updated the scene emotional audit. Website build and generated output still need verification.
