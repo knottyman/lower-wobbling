@@ -500,8 +500,9 @@ be reflected in the prose, not just the interludes):
   shared volunteer activity; they do not replace accounts or wages. O'Leary's
   private gutter repair remains a paid Odd Jobs service, with income entering
   the co-operative account and the balance after direct costs supporting
-  the greenhouse project. Sam and Piotr contribute time to earn project
-  income, not wages or ITCs. O'Leary's lower field is leased for euros, not
+  the greenhouse project. For this one private repair, Sam and Piotr explicitly
+  donate their labour; the payment is not wages to them or an ITC event.
+  O'Leary's lower field is leased for euros, not
   donated. If he contributed the land rent-free to the shared project, he
   would be contributing a resource to the node and would be part of it.
 - **Odd Jobs** (Ballywobble Odd Jobs) — the registered cooperative and
