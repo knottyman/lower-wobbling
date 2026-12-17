@@ -1,3 +1,5 @@
+- Completed a whole-book reader-value audit, distinct from the technical pilot-alignment review. Found that the manuscript already demonstrates the value of connected decision-making, shared design, work coordination, feedback, local-business exchange and bounded inter-community cooperation. Identified ITC's contribution/access function as the one area explained more than experienced; recommended no immediate prose change and no further structural rewrite.
+
 # Unreleased
 
 - Updated the INTEGRAL ideas register to distinguish Ballywobble's pre-pilot proto-node foundations, current early real-world pilot and mature/federated stages. Corrected stale wording implying the current story remains only a proto-node, and clarified that minimum viable ITC is already part of the pilot while housing remains beyond its capacity. No story prose or canon changed.
