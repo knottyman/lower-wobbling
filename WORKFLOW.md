@@ -18,7 +18,9 @@ It records how we work; it does not replace the story canon.
    editorial/VOICE_AND_DIALOGUE_GUIDANCE.md.
 8. When exploring possible community developments or retrieving a previously raised idea, consult
    editorial/INTEGRAL_IDEAS_REGISTER.md. It is a backlog, not story canon or
-   approval to add every idea.
+   approval to add every idea. When assessing character arcs or the human
+   consequences of the transition, also consult
+   editorial/HUMAN_TRANSITION_FRAMEWORK.md; it is an editorial lens, not canon.
 9. When the task touches INTEGRAL principles, one of the five systems,
    community technology, resource coordination or federation, read
    editorial/BALLYWOBBLE_MVS_PILOT.md and the relevant parts of
@@ -139,6 +141,7 @@ subject they may be curious about.
 - Use editorial/VOICE_AND_DIALOGUE_GUIDANCE.md for the agreed direction on
   character knowledge, dialogue rhythm and humour.
 - Use editorial/INTEGRAL_IDEAS_REGISTER.md to retrieve and assess ideas without treating them as canon.
+- Use editorial/HUMAN_TRANSITION_FRAMEWORK.md when developing character arcs or assessing how the transition affects livelihoods, autonomy, interdependence and relationships. Treat its character prompts as hypotheses, not assigned arcs or canon.
 - Use editorial/CHAPTER_DEVELOPMENT_SCAN_2026-12-15.md and editorial/WHOLE_BOOK_REVISION_PLAN.md for chapter-level development priorities; the scan is diagnostic, not canon or blanket approval to revise.
 - Use editorial/BALLYWOBBLE_MVS_PILOT.md for the approved pilot design,
   editorial/INTEGRAL_IN_STORY.md for system functions, and STORY.md for what
