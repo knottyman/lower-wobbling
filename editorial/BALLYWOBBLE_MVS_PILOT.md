@@ -79,7 +79,7 @@ The chapter revisions must decide scene by scene which existing artefacts remain
 
 Ballywobble's pilot runs alongside the existing economy. Odd Jobs remains the registered cooperative and handles its existing euro-facing contracts, leases, purchases, invoices and shared assets. Do not automatically call it a mature Interface Cooperative. External monetary transactions and internal ITC processes are distinct and must comply with relevant legal and accounting obligations.
 
-The paid O'Leary field lease and paid private gutter-repair service remain distinct euro arrangements. In Chapter Five, Sam and Piotr agree to donate their labour for that one repair; Odd Jobs records the invoice and direct costs, and the surplus supports the greenhouse fund. The job is outside the Shed's shared-work records and predates the pilot, so it is not an ITC event. Pilot ITC applies only to verified operational contribution within activities brought into the pilot, initially the greenhouse and food reserve; do not treat private paid services or earlier donated labour as ITC-eligible by default.
+The paid O'Leary field lease and paid private gutter-repair service remain distinct euro arrangements. In Chapter Five, Sam and Piotr agree to donate their labour for that one repair; Odd Jobs records the invoice and direct costs, and the surplus supports the greenhouse fund. The job is outside the Shed's shared-work records and predates the pilot, so it is not an ITC event. Pilot ITC applies to verified operational contribution within shared cooperative activity brought into the node's MVS. The greenhouse and food reserve are the first substantial full vertical slices; agreed Shed operational work is also within the node-level organisation. Do not treat private paid services or earlier donated labour as ITC-eligible by default.
 
 Sam's garage remains his livelihood. O'Driscoll remains an independent hardware business. The pilot does not absorb private businesses, private household work or every neighbourly favour.
 
@@ -99,9 +99,11 @@ The pilot can be awkward, incomplete in its data, wrong about a practical assump
 
 ## Narrative use
 
-In the novel's chronology, the MVS pilot begins after Mabel's birthday interlude and before Chapter Ten. Chapter Ten opens six weeks into live operation. The greenhouse and food reserve are the first vertical slices; the other village activities remain outside the pilot unless they are separately and voluntarily brought into scope.
+In the novel's chronology, the MVS pilot begins after Mabel's birthday interlude and before Chapter Ten. Chapter Ten opens six weeks into live operation. The MVS supports the node's shared cooperative organisation, including agreed Shed activity. The greenhouse and food reserve are the first substantial end-to-end vertical slices; private work, independent businesses, household activity and ordinary favours remain outside unless a specific activity is freely brought into cooperative work.
 
 The systems enter scenes because a human or practical need makes them useful. A technical detail earns its place by creating friction, revealing a relationship or producing a tangible improvement. Do not stage five demonstrations in a row.
+
+The MVS supports node-level shared activity, including the Shed workshop, tool library, repair evenings and agreed shared tasks. The greenhouse and food reserve are the first substantial activities to exercise the complete five-system loop together; they are not the only activities within the node. Private work, ordinary favours, social conversation and independent businesses remain outside the pilot unless a specific activity is freely and legitimately brought into cooperative work.
 
 Protect the ordinary village story: Mabel's scepticism, Sam's garage and family, Hob's caution, Gerard's quiet work, O'Driscoll's livelihood, the café, celebrations and Drumroe's independence. The technology should make cooperation more capable, not make the villagers seem perfect.
 

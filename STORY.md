@@ -87,7 +87,7 @@ The pilot operates alongside the existing economy. Euros, suppliers, rent, house
 
 The pilot coordinates the activities the community has chosen to organise through it. It does not absorb Sam's private garage, O'Driscoll's independent hardware business, private household work or every ordinary favour. Participation remains voluntary. People may decline, retain privacy or use outside services without being treated as obstacles to the system.
 
-The paid O'Leary field lease and the paid private gutter-repair service remain distinct euro arrangements. In Chapter Five, Sam and Piotr explicitly agree to donate their labour for that one repair; Odd Jobs records the invoice and costs in its euro accounts, and the surplus supports the greenhouse fund. The repair is outside the Shed's shared-work records and predates the pilot, so it is not an ITC event. During the pilot, ITC applies only to verified operational contribution within activities brought into the pilot, initially the greenhouse and food reserve. Do not treat private paid services or earlier donated labour as ITC-eligible by default.
+The paid O'Leary field lease and the paid private gutter-repair service remain distinct euro arrangements. In Chapter Five, Sam and Piotr explicitly agree to donate their labour for that one repair; Odd Jobs records the invoice and costs in its euro accounts, and the surplus supports the greenhouse fund. The repair is outside the Shed's shared-work records and predates the pilot, so it is not an ITC event. During the pilot, ITC applies to verified operational contribution within shared cooperative activity brought into the node's MVS. The greenhouse and food reserve are the first substantial full vertical slices; agreed Shed operational work is also within the node-level organisation. Do not treat private paid services or earlier donated labour as ITC-eligible by default.
 
 ### Transition, neighbouring communities and federation
 
@@ -143,9 +143,11 @@ integrated feedback architecture described in the white paper.
 After the MVS has been built and tested in simulation, the village enters an
 early real-world pilot. From that point, Ballywobble operates a complete,
 integrated five-system MVS at minimum functional capability. It is an early
-pilot node, not a mature or fully developed node. The first operational scope
-is the greenhouse and food reserve; the pilot does not absorb every village
-activity or replace the surrounding economy. Preserve the distinction
+pilot node, not a mature or fully developed node. The MVS supports node-level
+shared cooperative activity, including the Shed's workshop, tool library,
+repair evenings and agreed shared tasks. The greenhouse and food reserve are
+the first substantial end-to-end operational slices. The pilot does not absorb
+every village activity or replace the surrounding economy. Preserve the distinction
 between the pre-pilot foundations in the early chapters and the integrated
 system operating later in the novel.
 
@@ -500,8 +502,9 @@ be reflected in the prose, not just the interludes):
   shared volunteer activity; they do not replace accounts or wages. O'Leary's
   private gutter repair remains a paid Odd Jobs service, with income entering
   the co-operative account and the balance after direct costs supporting
-  the greenhouse project. Sam and Piotr contribute time to earn project
-  income, not wages or ITCs. O'Leary's lower field is leased for euros, not
+  the greenhouse project. For this one private repair, Sam and Piotr explicitly
+  donate their labour; the payment is not wages to them or an ITC event.
+  O'Leary's lower field is leased for euros, not
   donated. If he contributed the land rent-free to the shared project, he
   would be contributing a resource to the node and would be part of it.
 - **Odd Jobs** (Ballywobble Odd Jobs) — the registered cooperative and
@@ -618,9 +621,10 @@ Roughly two years, plus a prologue frame and an epilogue frame.
   that every birthday will become a restaurant night.
 - Between i5 and Ch10: after completing simulation testing, the integrated
   MVS begins its first real-world pilot in Ballywobble. All five systems
-  operate together at minimum functional level. The initial scope is the
-  greenhouse and food reserve only; the pilot does not absorb private work,
-  independent businesses or ordinary village life.
+  operate together at minimum functional level. The MVS supports the node's
+  shared cooperative organisation, including agreed Shed activity; the
+  greenhouse and food reserve are its first substantial end-to-end slices.
+  Private work, independent businesses and ordinary village life remain outside.
 - Ch10: six weeks into the pilot, Drumroe visitors arrive. Andrew sees the
   Board as a familiar route into CDS; the group demonstrates the connected
   systems without claiming they can be copied unchanged. Hob accepts one
