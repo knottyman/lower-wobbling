@@ -77,6 +77,8 @@
 # Changelog
 
 ## Unreleased
+- Strengthened Chapter One's café conversation so Mabel and Sam reconnect the raised beds with remembered everyday mutual help. Sam's support remains limited and motivated by the value of growing food; two café regulars offer small, personally plausible forms of help. The work list remains a record of agreed jobs, not a roster of available people. Updated the chapter guide and scene emotional audit; regenerated the website output.
+
 - Clarified that Stella's is the café, not a person: Chapter Four now attributes the seed display, counter arrangement and café costs to Ines's parents; the emotional audit heading has been corrected.
 
 
