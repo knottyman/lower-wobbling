@@ -1,5 +1,8 @@
 # Unreleased
 
+- Completed a whole-book relationship rhythm review across the manuscript and interludes. Recorded what is working, protected relationship dynamics, checked the recent Chapter Six additions, and identified Sam's family life and Ines's college/future as light-touch areas to keep in view. No story prose, canon or generated website output changed.
+
+
 - Extended the relationship interaction audit with the established Mary–Andrew, Mary–Niamh and Ines–Niamh dynamics in Drumroe. Updated the next-step recommendation to close the first focused interaction pass and favour a whole-book relationship rhythm review over manufactured pairings.
 
 - Followed through on Gerard's offer of two salvaged windows in Chapter Six: Piotr checks and fits the old frames with Gerard's help, giving their Chapter Four exchange a practical payoff. Updated the scene emotional audit.
