@@ -4,7 +4,7 @@
 
 **Historical pre-pilot mechanism — superseded for the pilot by the author-approved decision of 15 December 2026.** This note records the replacement for the former personal time-credit Ledger and the practical work-record arrangement used before the INTEGRAL MVS arrives. That history remains relevant to earlier chapters. Once Ballywobble becomes a real-world pilot node, the integrated MVS includes a genuine minimum viable ITC implementation. For current pilot canon, consult [BALLYWOBBLE_MVS_PILOT.md](BALLYWOBBLE_MVS_PILOT.md) and [STORY.md](../STORY.md).
 
-The aim is to remove the local currency/timebank impression while making the village's development towards the actual INTEGRAL Time Credit (ITC) system more credible.
+The aim of this historical note was to remove the local currency/timebank impression while making the village's development towards the actual INTEGRAL Time Credit (ITC) system more credible. The recommendations below preserve the earlier pre-pilot design discussion; any statements that ITC is future, unavailable or not yet implemented describe that earlier stage only. They are superseded for the current pilot by `STORY.md`, `BALLYWOBBLE_MVS_PILOT.md` and `INTEGRAL_IN_STORY.md`.
 
 
 ## Superseding pilot decision — 15 December 2026
@@ -17,7 +17,7 @@ The old work records may remain as historical evidence, local views, handover no
 
 Replace the personal credit Ledger with ordinary, connected project records that show **what shared work needs doing, what resources it needs, who has freely agreed to do it, what was actually done, and what the group learned** — without awarding balances, pricing goods in minutes or making access depend on contribution.
 
-The records are an early COS/FRS capability and a source of reliable operational information that a future ITC system could use. They are **not themselves ITCs**.
+The pre-pilot records were an early source of operational information that a later ITC system could use. They are **not themselves ITCs**. This sentence describes the historical pre-pilot arrangement, not the current pilot architecture.
 
 ## Why the current Ledger needs to go
 
