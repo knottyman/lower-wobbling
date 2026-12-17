@@ -939,3 +939,8 @@ The following small revisions were made to existing scenes. They add individual 
 - **Chapter Ten — Ines:** During the data-centre discussion, Ines notices her reflex to defend the whole technology when the visitor has asked a narrower question. This reinforces her curiosity and commitment while allowing a flash of defensiveness and self-correction.
 
 These are deliberately modest additions. Sam's garage and family commitments, Mrs Kavanagh's fixed-point role, Hob's boundaries, Aoife's shared contact role and O'Driscoll's independent business are already well established; this pass does not manufacture new arcs for them.
+
+
+## Relationship interaction follow-up — Chapter Four
+
+A small exchange was added between Piotr and Gerard during the greenhouse design review. Gerard's two salvaged windows are treated as useful material with their own condition and dimensions, not as anonymous stock. Piotr asks to inspect the frames before deciding how they might be used; Gerard is willing to show them but does not surrender them before the assessment. The exchange gives both men a distinct position—Piotr's buildability and maintenance judgement, Gerard's attachment to sound materials—without turning their difference into a quarrel or changing ownership, permission or project commitments.
