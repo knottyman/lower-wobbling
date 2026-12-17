@@ -1,37 +1,15 @@
-# Loose Ends & Revision Queue
+# Retired loose-ends list
 
-Pick up one item per session. Mark status as OPEN, IN PROGRESS, or DONE.
+**Status: superseded, 17 December 2026.**
 
-## LE-01: One-Way Valve vs. Ledger Credits Buying Goods
-- Status: DONE
-- Locations: Chapter 2 ("The Money"), Chapter 5 ("The Ledger")
-- Resolution: Clarified the strict separation in Chapter 2 (Mrs Prewitt explicitly states "Credits circulate only what we produce or repair here. The moment a thing requires pounds... it is not a Ledger item"). In Chapter 5, changed Ines's list to internal items (produce, repaired bikes) and added a short exchange where Pennyfeather pushes on the loophole ("What if I want something you can't make?"), confirming that pounds and credits cannot be exchanged.
+The entries formerly kept here belong to an earlier draft of the novel. Several refer to superseded character names, the removed personal-credit Ledger, the former chapel setting, and chapter problems that have since been revised. They are retained in the file's Git history but should not be treated as open work or used to guide new edits.
 
-## LE-02: Dangling Supermarket "Market Garden" Letter
-- Status: DONE
-- Locations: End of Chapter 3 ("People Who Weren't Convinced"), start of Chapter 4 ("The Greenhouse")
-- Resolution: Added a brief, funny resolution at the start of Chapter 4. Mrs Prewitt replies to the supermarket chain's letter in her characteristic red pen, defending the phrase "Market Garden" and inviting them to visit on a Thursday. No reply is received; the notice remains unchanged.
+For current work:
 
-## LE-03: Timeline & Investigation Duration Across Chapters
-- Status: OPEN
-- Locations: Prologue, Chapter 2, Chapter 4, Chapter 5, Chapter 8, Epilogue
-- Issue: Prologue mentions the bank account being ordinary for two years and Pennyfeather arriving Thursday after a Tuesday broadcast; later chapters jump forward to Pennyfeather visiting across several weeks while the TV host moves on in four days and Chapter 8 is in the second year.
-- Target Fix: Standardize the timeline markers so flash-forwards to Pennyfeather's visit are clearly framed as later checks (e.g., after the viral spike passes) and the multi-year arc of the Shed/greenhouse reads smoothly.
+- `STORY.md` is the authority for canon and unresolved author decisions.
+- `CHAPTER_GUIDE.md` is the current chapter navigation aid.
+- `editorial/CONTINUITY_REGISTER.md` records continuity matters.
+- `editorial/WHOLE_BOOK_PILOT_ALIGNMENT_AUDIT_2026-12-16.md` is the latest whole-book pilot and continuity checkpoint.
+- `editorial/INTEGRAL_IDEAS_REGISTER.md` holds approved future directions and parked ideas.
 
-## LE-04: Mr. Thwaite & Commercial Supply Link with Wobbling Odd Jobs
-- Status: OPEN
-- Locations: Chapter 3, Chapter 7 ("The Man Who Owned the Ladders")
-- Issue: Chapter 7 captures real tension over Mr. Thwaite's hardware shop and ends with him giving old wooden shelves for the chapel larder. Making Wobbling Odd Jobs a paying customer for everyday hardware/bolts/supplies creates a stronger ongoing economic bridge.
-- Target Fix: Show how Odd Jobs (operating with real pounds) buys supplies from Thwaite even as the Shed lends shared tools, deepening the realistic trade-off rather than offering an easy fix.
-
-## LE-05: Ines's Scaling Worry & Concrete Test in Chapter 8
-- Status: OPEN
-- Locations: Chapter 8 ("The Visitors")
-- Issue: Ines asks "What if it doesn't scale?" and Mabel replies with a great line ("we're not building a religion"), but the scene relies mostly on talk.
-- Target Fix: Anchor Ines's worry in a concrete moment with a visitor (like Andrew) or a real bottleneck in year two before Mabel's grounded reply lands.
-
-## LE-06: Draft "A Note on the Concepts" (Appendix)
-- Status: OPEN
-- Locations: Appendix (A Note on the Concepts)
-- Issue: Listed in the Table of Contents but not yet written.
-- Target Fix: Write a clear, accessible companion note mapping the story's practical devices (commons, non-monetary accounting/demurrage, objection-based consent, open blueprints, local resilience) back to real-world ideas—without lecturing inside the fiction.
+Do not revive an item from the old list unless a fresh read of the current manuscript establishes a specific reader-facing problem and the author approves the change.
