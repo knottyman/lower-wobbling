@@ -928,3 +928,14 @@ There are no outstanding questions from the first full emotional audit. The auth
 This audit records the author decisions and revisions completed since the first pass: Mabel's tea assignment is voluntary; the two-years-later r/cork thread remains a postscript; PR #66's revised Donal scene is merged; the data-centre/AI employment material remains a brief glimpse of wider pressures; and the Interlude 03 age reference is corrected to twenty. Chapter Four's information-flow revision is recorded above. The generated website must be rebuilt from the manifest and checked against the source before the revision is ready for review.
 
 The audit should be updated when further agreed scene revisions are made, and new scenes should be added after author acceptance.
+
+
+## Character-depth pass — 17 December 2026
+
+The following small revisions were made to existing scenes. They add individual texture without assigning new backstories or changing the characters' established arcs.
+
+- **Chapter Four — Tunde and Piotr:** Tunde's attention to the overflow and the path is given a little more individual shape; he is alert to the consequences of a design detail for the people using the place. Ines's omission is allowed to irritate her rather than being instantly absorbed as another clever question. Piotr's affection for the cupola is retained alongside his willingness to reject it on maintenance grounds: he can admire a design without pretending it is the right one to build.
+- **Chapter Nine — Gerard and Tunde:** Gerard's satisfaction in keeping the reserve in order is set beside his discomfort at becoming its assumed caretaker. Tunde's offer to cover an occasional Sunday includes a small indication that he values uncommitted time too. His availability remains conditional on his shifts.
+- **Chapter Ten — Ines:** During the data-centre discussion, Ines notices her reflex to defend the whole technology when the visitor has asked a narrower question. This reinforces her curiosity and commitment while allowing a flash of defensiveness and self-correction.
+
+These are deliberately modest additions. Sam's garage and family commitments, Mrs Kavanagh's fixed-point role, Hob's boundaries, Aoife's shared contact role and O'Driscoll's independent business are already well established; this pass does not manufacture new arcs for them.
