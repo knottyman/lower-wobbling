@@ -4,6 +4,8 @@
 
 # Unreleased
 
+- Reworked Chapter One's café exchange so the sewing offer follows Mabel's own wish to mend a coat, and the Bandon lift follows Sam's practical need to collect a van part. The offers now arise from the characters' circumstances rather than a roll-call of available skills. Sam accepts help without taking on a broader commitment. Updated the scene emotional audit and generated website page.
+
 - Updated the INTEGRAL ideas register to distinguish Ballywobble's pre-pilot proto-node foundations, current early real-world pilot and mature/federated stages. Corrected stale wording implying the current story remains only a proto-node, and clarified that minimum viable ITC is already part of the pilot while housing remains beyond its capacity. No story prose or canon changed.
 
 
