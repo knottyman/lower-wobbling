@@ -103,6 +103,8 @@ In the novel's chronology, the MVS pilot begins after Mabel's birthday interlude
 
 The systems enter scenes because a human or practical need makes them useful. A technical detail earns its place by creating friction, revealing a relationship or producing a tangible improvement. Do not stage five demonstrations in a row.
 
+The MVS supports node-level shared activity, including the Shed workshop, tool library, repair evenings and agreed shared tasks. The greenhouse and food reserve are the first substantial activities to exercise the complete five-system loop together; they are not the only activities within the node. Private work, ordinary favours, social conversation and independent businesses remain outside the pilot unless a specific activity is freely and legitimately brought into cooperative work.
+
 Protect the ordinary village story: Mabel's scepticism, Sam's garage and family, Hob's caution, Gerard's quiet work, O'Driscoll's livelihood, the café, celebrations and Drumroe's independence. The technology should make cooperation more capable, not make the villagers seem perfect.
 
 ## Open continuity questions for the prose pass
