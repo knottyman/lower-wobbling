@@ -1,5 +1,7 @@
 # Unreleased
 
+- Added a brief Chapter Six exchange in which Sam's garage experience helps Ines account for future maintenance access in the greenhouse design. Updated the scene emotional audit. Website build and generated output still need verification.
+
 - Added `editorial/HUMAN_TRANSITION_FRAMEWORK.md` as an author-facing guide to the human consequences of Ballywobble's transition. It covers livelihood and security, autonomy and choice, interdependence, conflict and adaptation, and changing expectations; adds exploratory character prompts and a test for the possible independent odd-jobs storyline; and explicitly keeps all arcs and plot outcomes unapproved until agreed. Linked it from `WORKFLOW.md` and `AGENTS.md`. No story prose or canon changed.
 
 

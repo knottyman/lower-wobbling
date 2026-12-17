@@ -363,8 +363,9 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Reader gain:** The greenhouse is earned through paid work, permissions and practical coordination; Sam's garage remains his main livelihood.
 - **What works and must be protected:** The explicit euro funding, the lease, O'Driscoll's supply role and the Friday glass collection after Sam finishes at the garage.
 - **What weakens it, if anything:** Much of this is compressed summary. The reader is told that people learned skills and that work was coordinated, but has limited time inside the actual build.
-- **Recommendation:** Keep the efficient transition unless the build feels emotionally absent elsewhere. If expanded, use one human complication, not a construction manual.
-- **Confidence / author question:** Medium-high.
+- **Revision:** Added a short exchange in which Sam explains why a valve and pipe joint must remain reachable after the greenhouse is in use. Ines recognises that her drawing accounted for the pipe but not the future person who would need to maintain it; she revises the drawing and records the access requirement. Sam's garage experience contributes a design principle, while Ines turns it into shared design knowledge.
+- **Recommendation:** Keep the addition brief. It gives the build one lived-in moment without turning the chapter into a construction manual.
+- **Confidence / author decision:** Author approved the relationship pass; the precise scene revision is in PR review.
 
 ### 6.2 — The first harvest
 - **Label:** Protect.
