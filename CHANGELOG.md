@@ -1,5 +1,8 @@
 # Unreleased
 
+- Added `editorial/HUMAN_TRANSITION_FRAMEWORK.md` as an author-facing guide to the human consequences of Ballywobble's transition. It covers livelihood and security, autonomy and choice, interdependence, conflict and adaptation, and changing expectations; adds exploratory character prompts and a test for the possible independent odd-jobs storyline; and explicitly keeps all arcs and plot outcomes unapproved until agreed. Linked it from `WORKFLOW.md` and `AGENTS.md`. No story prose or canon changed.
+
+
 - Reduced repeated accounting and work-record explanations in Chapter Two. Kept the pub repair's fair-payment question, Mrs Kavanagh's practical two-box envelope, Mabel's concern about conditional access, the naming scene and the first payment. Updated the scene emotional audit and generated website output.
 
 - Tightened Chapter Nine's final Wolesley inspection by removing a repeated inventory and explanation of the separate records. Kept the practical cross-check against the reserve and Ines's clarification that the wider software remains in development. Updated the scene emotional audit and generated website output.
