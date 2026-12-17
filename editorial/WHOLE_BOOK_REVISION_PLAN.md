@@ -2,7 +2,7 @@
 
 ## Status
 
-**Revised planning baseline — 15 December 2026.** The author has approved a change in story direction: Ballywobble progresses from local proto-node foundations to an early real-world pilot using a complete, integrated five-system MVS. This document updates the canon and revision sequence; it does not itself authorise rewriting every chapter.
+**Historical planning baseline — 15 December 2026.** The author approved the change in story direction recorded here: Ballywobble progresses from local proto-node foundations to an early real-world pilot using a complete, integrated five-system MVS. The subsequent chapter revisions, info-dump pass and 16 December pilot-alignment/continuity audit have advanced this plan. Treat the priorities and sequence below as a record of how the work was organised, not as a current open-task list. `STORY.md` remains canon; use `editorial/WHOLE_BOOK_PILOT_ALIGNMENT_AUDIT_2026-12-16.md` for the current editorial checkpoint.
 
 This plan follows the whole-story alignment review completed on 14 December 2026. It is a working sequence, not permission to rewrite every flagged passage at once. The author approves substantive canon and story changes at each stage.
 
@@ -34,7 +34,7 @@ These are revision targets, not a verdict that the scenes are bad.
 
 ### Priority 1 — Replace the Ledger and establish the path towards ITC
 
-**Pre-pilot work completed; pilot redesign now required.** The personal time-credit Ledger was removed and replaced with practical records for shared tasks, resources, voluntary commitments, completion, maintenance and outcomes. Those records remain part of the village's pre-pilot history. The author has now approved a later transition to a genuine minimum viable ITC implementation as part of the integrated MVS. The relevant story scenes must be revised so that the pilot's ITC is not confused with the earlier work records, and so its connection to CDS, OAD, COS and FRS is visible without inventing unsupported formulas or turning it into a timebank.
+**Completed.** The personal time-credit Ledger was removed and replaced with practical records for shared tasks, resources, voluntary commitments, completion, maintenance and outcomes in the pre-pilot period. The later pilot now includes a genuine minimum viable ITC implementation integrated with CDS, OAD, COS and FRS. The manuscript distinguishes the earlier records from pilot ITC without inventing unsupported formulas or turning ITC into a timebank.
 
 ### Priority 2 — Strengthen voluntary participation and expose hidden burdens
 
@@ -63,7 +63,7 @@ Drumroe should not simply copy Ballywobble or be treated as another pilot node. 
 
 ### Priority 6 — Revisit the economic boundary and project funding
 
-Keep the existing O'Leary arrangement and the distinction between private paid work and shared node activity. Review other external jobs, purchases, rent, wages and project funds for consistency. Do not call Odd Jobs a mature Interface Cooperative unless the story deliberately develops the internal systems required for that claim.
+**Core boundary resolved in the current manuscript.** O'Leary's field lease and private gutter repair remain euro arrangements; Sam and Piotr donate their labour for the one repair, and the surplus after direct costs supports the greenhouse fund. Odd Jobs' euro income supports shared node activity after direct costs and ordinary operating expenses; it is not personal wages or ITC. Do not call Odd Jobs a mature Interface Cooperative unless the story deliberately develops the internal systems required for that claim.
 
 ### Priority 7 — Protect the novel during technical revision
 
