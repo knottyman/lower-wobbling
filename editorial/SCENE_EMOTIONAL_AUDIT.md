@@ -46,48 +46,71 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Reader gain:** An immediate relationship, a vivid village and a practical grievance that is larger than one vegetable.
 - **What works and must be protected:** Mabel's dry exchanges with McKenna; the café's warmth and history; the detail that Mabel's visits to Ines have become a standing arrangement; Ines's curiosity and fallibility.
 - **What weakens it, if anything:** The village description is generous, but it earns its space by giving readers somewhere to want to return to.
-- **Recommendation:** Protect.
+- **Recommendation:** Protect. The revision focus begins after this established opening; do not keep adding scenery here.
 - **Confidence / author question:** High confidence.
 
 ### 1.2 — The bucket, the slugs and the failed first crop
-- **Label:** Protect.
+- **Label:** Strengthened.
 - **Human focus:** Mabel and Ines.
 - **Human purpose / pressure:** They want to grow something better, then have to absorb a small, irritating failure.
-- **Reader gain:** The first shared experiment, a little comedy and a believable reason to try again.
-- **What works and must be protected:** Ines records what happened; Mabel would rather have had the lettuce. Their different reactions are affectionate without being sentimental.
-- **What weakens it, if anything:** Nothing substantial. The small scale is the point.
-- **Recommendation:** Protect.
+- **Reader gain:** The first shared experiment becomes something the reader spends time alongside, rather than a short summary between conversations.
+- **What works and must be protected:** Ines records what happened; Mabel would rather have had the lettuce. Their different reactions remain affectionate without becoming sentimental.
+- **Revision:** Added the small physical business of preparing the bucket, Mabel's habit of checking it, the wet West Cork weather, Ines's disappointment and Mabel's irritation at losing the crop. Their decision to try again grows from the failure.
+- **Guardrail:** Keep the experiment modest. Do not turn a few slugs into a major setback or a lesson delivered to the reader.
 - **Confidence / author question:** High confidence.
 
 ### 1.3 — Mabel recruits Sam and the timber changes hands
-- **Label:** Protect.
+- **Label:** Strengthened.
 - **Human focus:** Mabel and Sam.
 - **Human purpose / pressure:** Mabel needs materials; Sam is clearing family clutter and has not volunteered for a new project.
-- **Reader gain:** Sam's garage and inherited outbuildings are grounded in his life; the village project grows through a slightly lopsided exchange rather than a recruitment speech.
-- **What works and must be protected:** Mabel's cheerful commandeering of the timber, Sam's reluctance, the trampoline detail and his dry humour.
-- **What weakens it, if anything:** The brief family context is useful and should not be expanded into an unnecessary family subplot.
-- **Recommendation:** Protect.
+- **Reader gain:** Sam's yard feels like a working place with a history and competing uses, while his garage, family and inherited outbuildings remain part of his life.
+- **Revision:** Added the wet road, the stuck shed door, the scattered yard contents and the work of clearing space for the children's trampoline. Sam's reluctance remains comic and intact.
+- **Guardrail:** Do not expand the inheritance tension into a new family subplot or imply that Sam's garage is being absorbed into the Shed.
 - **Confidence / author question:** High confidence.
 
-### 1.4 — Hob repairs the toaster; tea and memories of Christy's shed
-- **Label:** Protect.
+### 1.4 — The raised beds, Hob's toaster repair and tea
+- **Label:** Strengthened.
+- **Human focus:** Sam, Ines, Mabel and Hob.
+- **Human purpose / pressure:** Sam intends only to deliver timber; Ines wants to make the beds work in local conditions; Hob arrives for a private repair and finds himself drawn into the afternoon.
+- **Reader gain:** The work has a physical setting and sequence. Sam's practical knowledge changes the design; Hob's help grows naturally from the job in front of him.
+- **Revision:** Grounded the wet-soil exchange in Sam checking the ground and Ines recognising a point she had missed. Added the timber work, the kitchen, the repaired toaster and the fading afternoon. Hob stays for tea because he wants the company, not because he has accepted a standing role.
+- **Confidence / author question:** High confidence.
+
+### 1.5 — Hob remembers Christy's shed
+- **Label:** Protect, with added texture.
 - **Human focus:** Hob, Mabel, Ines and Sam.
-- **Human purpose / pressure:** Hob arrives for a private repair and finds himself drawn into the work and conversation; the group is trying to understand what they miss about village life.
+- **Human purpose / pressure:** The group is trying to understand what they miss about village life; Hob unexpectedly reconnects with a formative memory.
 - **Reader gain:** The emotional seed of the book: remembered practical kindness, skill passed between people and the pleasure of an ordinary afternoon together.
-- **What works and must be protected:** Hob's memory of Christy, Mabel's sewing example, the pause after Hob remembers, and Ines's “It felt like a village.” This is one of the strongest statements of the book's purpose because it is earned through memory and companionship.
-- **What weakens it, if anything:** Mabel's line about how things used to be risks sounding like a general verdict if overemphasised. Its force currently comes from the specific memories around it.
-- **Recommendation:** Protect closely.
+- **Revision:** Added a small physical pause around Hob's memory and a clearer sense of the place he remembers. Ines and Mabel's closing exchange now has a little more quiet space.
+- **Guardrail:** Mabel's view of the past must not become a general claim that everything was better. Sam's bills and responsibilities remain a necessary counterweight.
 - **Confidence / author question:** High confidence.
 
-### 1.5 — The first work grid and the later conversation at Stella's
+### 1.6 — The first work grid and the later conversation at Stella's
 - **Label:** Strengthened.
 - **Human focus:** Mabel, Sam and Ines, with two other women at the café.
-- **Human purpose / pressure:** Mabel wants the remembered habit of practical neighbourly help to feel possible again without pretending people have unlimited time. Sam values helping Mabel and Ines get food growing, but has a garage and family commitments of his own. Ines wants to keep track of agreed work without turning ordinary favours into obligations.
-- **Reader gain:** The memory of everyday mutual help becomes a present-day possibility through specific needs and a naturally arising offer, rather than a sequence of convenient volunteer announcements.
-- **What works and must be protected:** Mabel and Sam reconnect the conversation to Christy and the woman who mended coats; Mabel admits she wishes she had learned to sew; the café regular's sewing machine becomes relevant because there is an actual coat to mend; Sam's broken van creates the reason for the Bandon lift, and the other woman's husband is already making the journey with their daughter. Sam's modest acceptance gives him a practical benefit without recruiting him to a wider role.
-- **What weakened the earlier version:** The earlier sewing and lift offers sounded like characters listing services for the benefit of the project. Their personal reasons were stated before any need had arisen.
-- **Revision:** Mabel mentions the coat she cannot mend, prompting the sewing-machine owner to offer to look at it. Later, Sam explains that his van is in pieces and he needs a part from Bandon. The other woman offers a lift because her husband is already taking their daughter to a swimming lesson there. Sam initially declines out of politeness, then accepts. His parting “You could be onto something here” is a small recognition that ordinary needs and journeys can line up.
-- **Recommendation:** Keep the exchange grounded in these particular circumstances. Do not turn either woman into a standing service or imply Sam has agreed to regular growing work.
+- **Human purpose / pressure:** Mabel wants practical neighbourly help to feel possible again without pretending people have unlimited time. Sam values helping with the beds but has a garage and family commitments. Ines wants to keep track of agreed work without turning ordinary favours into obligations.
+- **Reader gain:** The memory of everyday mutual help becomes a present-day possibility through specific needs and a naturally arising offer.
+- **What works and must be protected:** The sewing-machine offer follows Mabel's actual need for a coat repair; the Bandon lift follows Sam's broken van and the other family's existing journey. Sam's acceptance is modest and does not recruit him to regular growing work.
+- **Revision:** Added a little café activity and Sam's private hesitation when he sees his name beside a task. His question about what happens when family or garage work intervenes is allowed to matter.
+- **Guardrail:** Keep the exchange grounded in these particular circumstances. Do not turn either woman into a standing service.
+- **Confidence / author question:** High confidence.
+
+### 1.7 — The first repair evening and the move to the Shed
+- **Label:** Strengthened; continuity corrected.
+- **Human focus:** The first group of neighbours, then Sam as the gatherings outgrow the café room.
+- **Human purpose / pressure:** People are testing whether they enjoy working together; Sam is willing to store tools but is not automatically comfortable opening his yard to everyone.
+- **Reader gain:** The reader sees the social life forming: the crowded back room, the small sounds of repairs, the food and the gradual accumulation of tools.
+- **Revision:** Added modest physical activity and reactions to the first evening. The flyer now advertises “Repair Evenings” at Stella's rather than naming the group “The Shed” before the move. The group takes its name only after the gatherings move to Sam's shed.
+- **Continuity:** Sam's agreement is his own. Sarah prompts him to say what would make the arrangement workable; she does not consent on his behalf.
+- **Confidence / author question:** High confidence.
+
+### 1.8 — Piotr, Aoife, Tunde and Gerard
+- **Label:** Strengthened lightly.
+- **Human focus:** Newcomers finding a place in an already-forming group, and Gerard watching from outside.
+- **Human purpose / pressure:** Piotr recognises useful work; Aoife sees a practical communications gap; Tunde is unsure how to enter a room where people already know one another; Gerard is uncertain what to make of the activity.
+- **Reader gain:** New people arrive through ordinary routes and particular interests rather than a recruitment drive. Tunde's first visit includes the ordinary awkwardness of joining a group.
+- **Revision:** Added small arrival beats and Tunde's hesitation without making his background the explanation for his character. Gerard's suspicion remains unresolved.
+- **Guardrail:** Do not turn the newcomers into a parade of useful skills or make Gerard's eventual development happen too quickly.
 - **Confidence / author question:** High confidence.
 
 ## Interlude 01 — Ballywobble Noticeboard
