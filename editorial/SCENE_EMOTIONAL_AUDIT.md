@@ -222,24 +222,23 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Confidence / author question:** High confidence.
 
 ### 4.3 — The gathering at Stella's and the arrival of the participants
-- **Label:** Sound, could deepen.
+- **Label:** Strengthened.
 - **Human focus:** The group, especially Mabel, Ines, Sam, Mrs Kavanagh, Piotr, Tunde, Gerard, Donal and O'Driscoll.
 - **Human purpose / pressure:** People arrive with different levels of commitment, knowledge and suspicion; they need to understand what is actually being proposed.
-- **Reader gain:** A strong sense of a real gathering: tea, sandwiches, seed packets, people arriving late, Gerard's windows and Donal's uncertainty.
+- **Reader gain:** The gathering now feels like an evening spent in the café rather than a list of people and concepts arriving in sequence.
 - **What works and must be protected:** The café details, Tunde's overflow question, Gerard's reluctance, Donal being invited to sit and hear the argument, and O'Driscoll suspecting the furniture.
-- **What weakens it, if anything:** The chapter carries substantial information, but the main risk was repeated explanation and several concepts arriving before the scene needed them.
-- **Revision:** The opening summary has been removed; the Board is introduced through Sam's practical question; the gauge's manual operation is explained once; the objection marker and Shed/Odd Jobs distinction are clearer in context. Design criteria sit alongside the cupola example, and the framework/software explanation is broken into Donal's questions.
-- **Recommendation:** Retain the full practical and conceptual content. The aim is better sequencing and less restatement, not a reduction in the chapter's underlying information.
-- **Confidence / author decision:** Author approved improving flow while preserving information.
+- **Revision:** Added the warmth and damp of the room, the wet coats and Ines's private uncertainty about whether her carefully prepared diagram has missed something. These details sit around the existing dialogue rather than interrupting it.
+- **Recommendation:** Keep the new setting and Ines's small moment of uncertainty. Do not add more explanation or additional arrivals.
+- **Confidence / author decision:** High confidence.
 
 ### 4.4 — The greenhouse argument, smaller groups and the gauge
-- **Label:** Protect.
+- **Label:** Protect, with a more tangible assessment beat.
 - **Human focus:** Mabel, Sam, Piotr, O'Driscoll and the group.
-- **Human purpose / pressure:** They disagree about siting, water, glass, cost and risk; the discussion is going in circles.
-- **Reader gain:** A memorable conflict in which the tool helps people notice a stuck discussion but cannot solve the practical problem.
+- **Human purpose / pressure:** They disagree about siting, water, glass, cost and risk; the discussion is going in circles and the field has not yet been assessed properly.
+- **Reader gain:** The smaller groups now do visible work. The field is not a neat rectangle on a drawing: access, slope, wet ground and the route for materials all matter, and the first inspection produces questions rather than a false verdict.
 - **What works and must be protected:** The ladder joke, the gauge being manually controlled, Mabel breaking the room into smaller groups, O'Driscoll being invited to criticise without being forced to work, and the red-pen exchange.
-- **What weakens it, if anything:** The scene is long, but the length is supported by a real change in the room and several character-specific moments.
-- **Recommendation:** Protect the conflict and its outcome. Do not add a technical explanation of CDS.
+- **Revision:** Expanded the existing field walk with Sam, Piotr and Donal, and showed Hob and Ines tracing the water route on the drawing. No construction or ground work begins; the visit is an assessment permitted by arrangement, and the group returns with matters still to check.
+- **Recommendation:** Protect the conflict and its outcome. The added activity should make the limits of what they know clearer, not resolve the site assessment or accelerate construction.
 - **Confidence / author question:** High confidence.
 
 ### 4.5 — Mrs Kavanagh's objection and the revised proposal
