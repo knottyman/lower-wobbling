@@ -190,13 +190,13 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Confidence / author question:** High confidence.
 
 ### 3.2 — O'Driscoll sees the tool library as a threat
-- **Label:** Protect.
+- **Label:** Strengthened.
 - **Human focus:** O'Driscoll and Sam.
-- **Human purpose / pressure:** O'Driscoll wants his business and his father's legacy to survive; Sam sees the usefulness of sharing but cannot honestly promise that it will not affect sales.
-- **Reader gain:** The central economic tension is made personal and credible. O'Driscoll's fear is not dismissed.
-- **What works and must be protected:** The falling ladder sales, the father's shop, the mortgage, Sam's awkward silence and Sarah's question about whether O'Driscoll has a point.
-- **What weakens it, if anything:** The scene ends on a strong unresolved note. Do not rush to reconcile them.
-- **Recommendation:** Protect closely.
+- **Human purpose / pressure:** O'Driscoll wants his independent business and his father's legacy to survive. He can see that borrowing occasional-use tools may replace some sales, but he cannot know how the Shed's future purchasing habits will develop. Sam values sharing and cannot promise that every future order will come from O'Driscoll.
+- **Reader gain:** The economic tension is personal without falsely implying that the shop is already in decline. Local trade continues alongside shared access: the village and the Shed still need materials, supplies and specialist goods.
+- **What works and must be protected:** O'Driscoll's father's shop, the mortgage, his uncertainty about future demand, Sam's awkward honesty and the unresolved question of how an independent business fits alongside the Shed.
+- **What weakens it, if anything:** Avoid suggesting that the village has stopped buying hardware or that the tool library has already caused a measurable fall in business. Chapter Eight later shows Odd Jobs becoming a substantial customer.
+- **Recommendation:** Keep the concern unresolved; do not rush to reconcile them.
 - **Confidence / author question:** High confidence.
 
 ## Chapter Four — “The Greenhouse”
