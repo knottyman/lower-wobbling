@@ -153,8 +153,9 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** The publican wants a working cooling system and insists that the time spent repairing it should be paid for; Sam is uncomfortable accepting payment.
 - **Reader gain:** A practical success creates a real organisational problem: who receives the money, pays costs and accounts for the work?
 - **What works and must be protected:** Hob correctly diagnoses the pump; the publican refuses to let the work go unpaid; Sam's discomfort; Mrs Kavanagh separates the supplier's bill from the repair payment.
-- **What changed in the revision:** The later two-box conversation no longer repeats the explanation of the repair payment and supplier bill. The first scene keeps the practical accounting problem; the next scene turns to the purpose of the shared-work records.
-- **Recommendation:** Preserve the publican's insistence on fair payment and Mrs Kavanagh's separation of the two bills. Let the following scene build on that understanding rather than restate it.
+- **Opening-chunk revision:** Condensed Mrs Kavanagh's explanation after the offer. The scene still establishes that Hob and Sam did the work, the pub pays its own supplier bill, the €140 is for their labour, and the unregistered Shed cannot simply receive or spend it without a responsible legal and accounting arrangement. The later two-box conversation now has room to focus on the different purpose of shared-work records rather than re-explain the pump payment.
+- **Continuity protected:** The publican's offer, Hob's diagnosis, Sam's fitting work, O'Driscoll's direct invoice to the pub, the need to register Ballywobble Odd Jobs, and the distinction between paid cooperative work and agreed shared tasks all remain. The later bank transfer still closes the transaction, while Sam's reflection on the time involved is retained.
+- **Recommendation:** Preserve the publican's insistence on fair payment and Mrs Kavanagh's separation of the two bills.
 - **Confidence / author question:** High confidence.
 
 ### 2.4 — The envelope diagram and the decision to register Odd Jobs
