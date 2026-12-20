@@ -196,7 +196,7 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** O'Driscoll wants his independent business and his father's legacy to survive. He can see that borrowing occasional-use tools may replace some sales, but he cannot know how the Shed's future purchasing habits will develop. Sam values sharing and cannot promise that every future order will come from O'Driscoll.
 - **Reader gain:** The economic tension is personal without falsely implying that the shop is already in decline. Local trade continues alongside shared access: the village and the Shed still need materials, supplies and specialist goods.
 - **What works and must be protected:** O'Driscoll's father's shop, the mortgage, his uncertainty about future demand, Sam's awkward honesty and the unresolved question of how an independent business fits alongside the Shed.
-- **What weakens it, if anything:** Avoid suggesting that the village has stopped buying hardware or that the tool library has already caused a measurable fall in business. Chapter Eight later shows Odd Jobs becoming a substantial customer.
+- **What weakens it, if anything:** The sales comparison establishes why O'Driscoll is worried, but it cannot prove the Shed caused the difference. The narration must not state that his business is already declining because of the tool library. Chapters Seven and Eight preserve the uncertainty, show ordinary trade continuing and later establish Odd Jobs as a substantial customer.
 - **Recommendation:** Keep the concern unresolved; do not rush to reconcile them.
 - **Confidence / author question:** High confidence.
 
