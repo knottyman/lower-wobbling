@@ -1,0 +1,51 @@
+name: Build story page on working branches
+
+on:
+  push:
+    branches:
+      - "story-work/**"
+    paths:
+      - "story/**"
+      - "template.html"
+      - "tools/build.py"
+      - "tools/check_story.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: story-page-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build, validate and commit generated page
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out working branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Build generated website
+        run: python3 tools/build.py
+
+      - name: Validate generated chapter sections
+        run: python3 tools/check_story.py
+
+      - name: Commit generated page when changed
+        run: |
+          if ! git diff --quiet -- index.html; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.html
+            git commit -m "Build generated story page"
+            git push
+          else
+            echo "Generated page is already current."
+          fi
