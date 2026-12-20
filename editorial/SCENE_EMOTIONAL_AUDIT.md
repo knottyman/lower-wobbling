@@ -267,7 +267,7 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human focus:** The group, particularly Piotr, Sam, Mabel and Gerard.
 - **Human purpose / pressure:** They need a design they can afford, repair and maintain, and a practical way to prepare the build.
 - **Reader gain:** A beautiful design loses to local suitability; the Rota shows a community organising without a manager.
-- **What works and must be protected:** Piotr's affection for the cupola, “making the greenhouse less greedy,” the tea task and the transport plan waiting for permission.
+- **What works and must be protected:** Piotr's affection for the cupola, “making the greenhouse less greedy,” the tea task and the transport plan waiting for permission. The Notebook's material and environmental comparisons complement Mrs Kavanagh's euro quotations; neither replaces the other.
 - **What weakens it, if anything:** The original rota quietly assigns Mabel tea every day without asking. The revised scene now lets her notice, challenge the assumption and choose one day herself; the remaining slots stay open rather than being silently filled on her behalf.
 - **Recommendation:** Keep the correction small and matter-of-fact. It establishes an important distinction between being present and accepting a task, and gives the later reserve-maintenance discussion a consistent principle: recurring work must be visible, but nobody's availability can be presumed.
 - **Confidence / author question:** High confidence; author approved addressing the unasked-for assignment.
