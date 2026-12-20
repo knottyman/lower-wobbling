@@ -248,3 +248,5 @@ Every agent handing work to another agent should provide:
 The next agent must check the current repository state before applying a patch
 or continuing work. Treat external agent output as a proposal until reviewed
 and reconciled with the latest main.
+
+For work on the reader's early understanding of what distinguishes Ballywobble from an ordinary community hub, also read `editorial/EARLY_DIFFERENTIATION_FRAMEWORK.md`. It defines continuity safeguards, the opening-chapter priorities and the staged revision sequence. It is an editorial guide, not canon or blanket permission to remove material. Identify the information a passage carries and where it is preserved before shortening or deleting it.
