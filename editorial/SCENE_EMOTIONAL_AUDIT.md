@@ -534,7 +534,8 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** O'Driscoll wants reliable business; Sam needs materials and learns that the co-op's euro purchases can support a local supplier.
 - **Reader gain:** The economic relationship changes without requiring O'Driscoll to join the Shed.
 - **What works and must be protected:** The repeated orders, the procurement-committee joke and O'Driscoll's relief that the shop still gets paid in euros.
-- **What weakens it, if anything:** The opening inventory of orders is a short montage; avoid adding more routine purchasing detail.
+- **What weakens it, if anything:** The opening inventory of orders is a short montage; avoid adding more routine purchasing detail. The closing paragraph previously repeated the euro-account route and separation of shared-work records already established in the opening; the physical stock and shelves carry the ending without that recap.
+- **Revision:** Removed the repeated Odd Jobs payment clause from the opening summary (the next paragraph gives the exact arrangement) and removed the repeated accounting summary at the end. The orders, euro invoices, supplier relationship and separate work records remain established in the scene and earlier chapters.
 - **Recommendation:** Retain.
 - **Confidence / author question:** High confidence.
 
