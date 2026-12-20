@@ -291,7 +291,7 @@ No numerical scores are used. Quiet scenes are not treated as defects.
 - **Human purpose / pressure:** Wolesley needs to establish what is recorded, who is responsible and whether the cooperative's arrangements are accountable.
 - **Reader gain:** The practical records and ownership boundary become visible; Wolesley's notebook remains a useful comic device.
 - **What works and must be protected:** The unnamed task, the refusal to list people merely because they might be useful, the ownership page and Wolesley's two uncrossed notes.
-- **What changed in the revision:** The opening still shows the task sheet, the unnamed job, responsibility and the ownership note, but removes the repeated explanation of hours and personal balances. Hob's later exchange now carries the privacy boundary in action.
+- **What changed in the revision:** The opening still shows the task sheet, the unnamed job, responsibility and the ownership note, but removes the repeated explanation of hours and personal balances. A later paragraph that restated the voluntary-recording rules has also been removed because the opening questions already establish them; Hob's exchange now carries his personal boundary in action. The bridge about how the work sheets arose has been shortened without losing the social-network context.
 - **Recommendation:** Keep the shorter inspection. The practical examples do more work than a full tour of every record rule.
 - **Confidence / author question:** High confidence.
 
